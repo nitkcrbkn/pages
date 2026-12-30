@@ -2,7 +2,7 @@
 <area shape="rect" id="node1" title=" " alt="" coords="460,411,512,436"/>
 <area shape="rect" id="node2" href="$d4/d2e/classDJI_1_1ESC.html#af488713d799bed458d1cf011303dda31" title="全チャンネルのデバッグ情報を表示する関数" alt="" coords="227,5,406,31"/>
 <area shape="rect" id="node3" href="$d7/d78/classTickMonitor.html#a0c0f0e6570277be0b0fee0780a10ac35" title="減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する" alt="" coords="231,55,402,80"/>
-<area shape="rect" id="node4" href="$d0/dc3/classTelemSender.html#a1c786874c330acc50a8f59930722e38f" title="タイムスタンプとバージョンを注入した TelemetryT を返す" alt="" coords="245,104,388,129"/>
+<area shape="rect" id="node4" href="$d0/dc3/classTelemSender.html#ade5fba311c349d8e1b5c507ab4c94645" title="タイムスタンプとバージョンを注入した TelemetryT を新規に返す" alt="" coords="245,104,388,129"/>
 <area shape="rect" id="node6" href="$d2/deb/classproto__can_1_1Device.html#ad33778b61710bf2e0fca9fa065ca4c69" title="直近に受信した Command をキャッシュから取得する（ポーリング） キャッシュは Messenger が保持し、新しいフレームが来るたびに上書きされる。 未受信の場合は nullopt を返す。" alt="" coords="251,154,382,194"/>
 <area shape="rect" id="node7" href="$d3/da4/classproto__can_1_1Master.html#ad60b32f09a9e2dc7921153a042eda447" title="指定デバイスの直近 Data をキャッシュから取得する（ポーリング）" alt="" coords="251,218,382,258"/>
 <area shape="rect" id="node8" href="$d4/d2e/classDJI_1_1ESC.html#a1f7f55cfce5bf196de2edee6968c3323" title=" " alt="" coords="249,282,384,322"/>
@@ -15,7 +15,7 @@
 <area shape="rect" id="node15" href="$db/d2a/classled_1_1NeoPixelBase.html#a4a8d94a2ea7ac85bd5f257fd55f2956b" title="バッファをLEDへ送出する" alt="" coords="235,689,399,715"/>
 <area shape="rect" id="node17" href="$db/d2a/classled_1_1NeoPixelBase.html#a747b3effca27208469a76fd079686c14" title="一定周期でのみ送出する。メインループから毎周期呼ぶ用途。" alt="" coords="23,730,156,770"/>
 <area shape="rect" id="node18" href="$d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="262,792,371,817"/>
-<area shape="rect" id="node5" href="$d0/dc3/classTelemSender.html#a37ae8f5165db6c4f0c2ec4772a545737" title="ログ文字列を format + send する" alt="" coords="11,104,168,129"/>
+<area shape="rect" id="node5" href="$d0/dc3/classTelemSender.html#a9e2820288e4a27a2d95e6f75afd30015" title="ログ文字列を format + send する" alt="" coords="11,104,168,129"/>
 <area shape="rect" id="node16" href="$db/d2a/classled_1_1NeoPixelBase.html#ab781bee707721e19b806cbc32c11530e" title="変更があるときだけ送出する" alt="" coords="23,666,156,706"/>
 <area shape="rect" id="node19" href="$d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a" title="角速度に基づいて回転方向を返します。" alt="" coords="5,795,173,820"/>
 </map>

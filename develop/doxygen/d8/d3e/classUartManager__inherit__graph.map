@@ -1,0 +1,4 @@
+<map id="UartManager" name="UartManager">
+<area shape="rect" id="node1" title="UARTごとに個別のmanager" alt="" coords="15,79,112,104"/>
+<area shape="rect" id="node2" href="$d7/d4a/classICommunication.html" title="バイト列通信を抽象化するインターフェース" alt="" coords="5,5,121,31"/>
+</map>

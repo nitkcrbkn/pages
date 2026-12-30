@@ -1,0 +1,3 @@
+<map id="TelemSender::send_log" name="TelemSender::send_log">
+<area shape="rect" id="node1" title="ログ文字列を format + send する" alt="" coords="5,29,163,55"/>
+</map>

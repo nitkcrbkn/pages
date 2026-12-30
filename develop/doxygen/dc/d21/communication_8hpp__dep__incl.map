@@ -1,0 +1,8 @@
+<map id="modules/interface/communication.hpp" name="modules/interface/communication.hpp">
+<area shape="rect" id="node1" title="バイト列の送受信を抽象化するインターフェース" alt="" coords="52,5,293,31"/>
+<area shape="rect" id="node2" href="$d3/d96/telemetry__pc_8hpp.html" title="ホストPCとのTelemetry/Command送受信を行うクラス群" alt="" coords="5,79,164,119"/>
+<area shape="rect" id="node3" href="$d3/d78/uart__manager_8h.html" title=" " alt="" coords="188,79,336,119"/>
+<area shape="rect" id="node4" href="$d6/d81/IM920sL_8h.html" title="IM920sLを操作するためのクラス" alt="" coords="169,167,355,192"/>
+<area shape="rect" id="node5" href="$d9/dc2/Dualsense_8h.html" title="IM920sL経由でDualSense入力を受信するクラス" alt="" coords="163,240,361,265"/>
+<area shape="rect" id="node6" href="$d5/d0e/DualsenseMonitor_8h.html" title="DualSenseのSTREAMデバッグ表示" alt="" coords="152,313,372,339"/>
+</map>

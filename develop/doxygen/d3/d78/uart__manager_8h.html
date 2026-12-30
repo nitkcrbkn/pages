@@ -98,6 +98,7 @@ $(document).ready(function(){initNavTree('d3/d78/uart__manager_8h.html','../../'
 <div class="textblock"><code>#include &quot;main.h&quot;</code><br />
 <code>#include &quot;config.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d5/d60/utils_8h.html">utils.h</a>&quot;</code><br />
+<code>#include &lt;<a class="el" href="../../dc/d93/communication_8hpp.html">interface/communication.hpp</a>&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
 <code>#include &lt;atomic&gt;</code><br />
@@ -111,18 +112,20 @@ uart_manager.h の依存先関係図:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d76/uart__manager_8h__incl.png" border="0" usemap="#amodules_2platform_2uart__manager_8h" alt=""/></div>
 <map name="amodules_2platform_2uart__manager_8h" id="amodules_2platform_2uart__manager_8h">
-<area shape="rect" title=" " alt="" coords="307,5,455,45"/>
-<area shape="rect" title=" " alt="" coords="5,167,65,192"/>
-<area shape="rect" title=" " alt="" coords="250,93,317,119"/>
-<area shape="rect" href="../../d5/d60/utils_8h.html" title="Arduino互換関数 + HALラッパー / g++対応" alt="" coords="119,93,175,119"/>
-<area shape="rect" title=" " alt="" coords="91,167,153,192"/>
-<area shape="rect" title=" " alt="" coords="179,167,244,192"/>
-<area shape="rect" title=" " alt="" coords="341,93,420,119"/>
-<area shape="rect" title=" " alt="" coords="444,93,491,119"/>
-<area shape="rect" title=" " alt="" coords="515,93,577,119"/>
-<area shape="rect" title=" " alt="" coords="601,93,659,119"/>
-<area shape="rect" title=" " alt="" coords="683,93,745,119"/>
-<area shape="rect" title=" " alt="" coords="769,93,824,119"/>
+<area shape="rect" title=" " alt="" coords="396,5,544,45"/>
+<area shape="rect" title=" " alt="" coords="6,167,66,192"/>
+<area shape="rect" title=" " alt="" coords="25,93,92,119"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html" title="Arduino互換関数 + HALラッパー / g++対応" alt="" coords="116,93,172,119"/>
+<area shape="rect" title=" " alt="" coords="229,167,290,192"/>
+<area shape="rect" title=" " alt="" coords="124,167,190,192"/>
+<area shape="rect" href="../../dc/d93/communication_8hpp.html" title="バイト列の送受信を抽象化するインターフェース" alt="" coords="298,93,486,119"/>
+<area shape="rect" title=" " alt="" coords="510,93,588,119"/>
+<area shape="rect" title=" " alt="" coords="612,93,659,119"/>
+<area shape="rect" title=" " alt="" coords="684,93,745,119"/>
+<area shape="rect" title=" " alt="" coords="770,93,827,119"/>
+<area shape="rect" title=" " alt="" coords="852,93,913,119"/>
+<area shape="rect" title=" " alt="" coords="938,93,992,119"/>
+<area shape="rect" title=" " alt="" coords="359,167,424,192"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -130,11 +133,10 @@ uart_manager.h の依存先関係図:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d3/dde/uart__manager_8h__dep__incl.png" border="0" usemap="#amodules_2platform_2uart__manager_8hdep" alt=""/></div>
 <map name="amodules_2platform_2uart__manager_8hdep" id="amodules_2platform_2uart__manager_8hdep">
-<area shape="rect" title=" " alt="" coords="140,5,288,45"/>
-<area shape="rect" href="../../d6/d81/IM920sL_8h.html" title="IM920sLを操作するためのクラス" alt="" coords="22,101,209,126"/>
-<area shape="rect" href="../../da/d5f/telem__controller_8hpp.html" title=" " alt="" coords="233,93,392,133"/>
-<area shape="rect" href="../../d9/dc2/Dualsense_8h.html" title="IM920sL経由でDualSense入力を受信するクラス" alt="" coords="17,181,214,207"/>
-<area shape="rect" href="../../d5/d0e/DualsenseMonitor_8h.html" title="DualSenseのSTREAMデバッグ表示" alt="" coords="5,255,225,280"/>
+<area shape="rect" title=" " alt="" coords="41,5,189,45"/>
+<area shape="rect" href="../../d6/d81/IM920sL_8h.html" title="IM920sLを操作するためのクラス" alt="" coords="22,93,209,119"/>
+<area shape="rect" href="../../d9/dc2/Dualsense_8h.html" title="IM920sL経由でDualSense入力を受信するクラス" alt="" coords="17,167,214,192"/>
+<area shape="rect" href="../../d5/d0e/DualsenseMonitor_8h.html" title="DualSenseのSTREAMデバッグ表示" alt="" coords="5,240,225,265"/>
 </map>
 </div>
 </div><table class="memberdecls">

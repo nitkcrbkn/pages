@@ -104,12 +104,34 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
  <a href="../../dd/d1a/classUartManager.html#details">[詳解]</a></p>
 
 <p><code>#include &lt;uart_manager.h&gt;</code></p>
+<div class="dynheader">
+UartManager の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d8/d3e/classUartManager__inherit__graph.png" border="0" usemap="#aUartManager_inherit__map" alt="Inheritance graph"/></div>
+<map name="aUartManager_inherit__map" id="aUartManager_inherit__map">
+<area shape="rect" title="UARTごとに個別のmanager" alt="" coords="15,79,112,104"/>
+<area shape="rect" href="../../d7/d4a/classICommunication.html" title="バイト列通信を抽象化するインターフェース" alt="" coords="5,5,121,31"/>
+</map>
+<center><span class="legend">[<a target="top" href="../../graph_legend.html">凡例</a>]</span></center></div>
+<div class="dynheader">
+UartManager 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d5/d9d/classUartManager__coll__graph.png" border="0" usemap="#aUartManager_coll__map" alt="Collaboration graph"/></div>
+<map name="aUartManager_coll__map" id="aUartManager_coll__map">
+<area shape="rect" title="UARTごとに個別のmanager" alt="" coords="15,79,112,104"/>
+<area shape="rect" href="../../d7/d4a/classICommunication.html" title="バイト列通信を抽象化するインターフェース" alt="" coords="5,5,121,31"/>
+</map>
+<center><span class="legend">[<a target="top" href="../../graph_legend.html">凡例</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 公開型</h2></td></tr>
 <tr class="memitem:aa534f2a12d939f08913adb015048cddc"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d1a/classUartManager.html#aa534f2a12d939f08913adb015048cddc">ContextCallback</a> = void(*)(void *owner, uint8_t *data, size_t length)</td></tr>
 <tr class="memdesc:aa534f2a12d939f08913adb015048cddc"><td class="mdescLeft">&#160;</td><td class="mdescRight">登録元のオブジェクトを受け取るUART受信コールバックです。  <a href="../../dd/d1a/classUartManager.html#aa534f2a12d939f08913adb015048cddc">[詳解]</a><br /></td></tr>
 <tr class="separator:aa534f2a12d939f08913adb015048cddc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_types_classICommunication"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classICommunication')"><img src="../../closed.png" alt="-"/>&#160;基底クラス <a class="el" href="../../d7/d4a/classICommunication.html">ICommunication</a> に属する継承公開型</td></tr>
+<tr class="memitem:ae0c121a729e982e445bba8366e02fa32 inherit pub_types_classICommunication"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#ae0c121a729e982e445bba8366e02fa32">RxCallback</a> = void(*)(void *handler, uint8_t *data, size_t length)</td></tr>
+<tr class="memdesc:ae0c121a729e982e445bba8366e02fa32 inherit pub_types_classICommunication"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信コールバック  <a href="../../d7/d4a/classICommunication.html#ae0c121a729e982e445bba8366e02fa32">[詳解]</a><br /></td></tr>
+<tr class="separator:ae0c121a729e982e445bba8366e02fa32 inherit pub_types_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
@@ -161,6 +183,21 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
 <tr class="memitem:a2730e3b9d4de32e61203182a1d470675"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d1a/classUartManager.html#a2730e3b9d4de32e61203182a1d470675">write</a> (const std::string &amp;str)</td></tr>
 <tr class="memdesc:a2730e3b9d4de32e61203182a1d470675"><td class="mdescLeft">&#160;</td><td class="mdescRight">フォーマットなしで文字列をそのまま送信します。  <a href="../../dd/d1a/classUartManager.html#a2730e3b9d4de32e61203182a1d470675">[詳解]</a><br /></td></tr>
 <tr class="separator:a2730e3b9d4de32e61203182a1d470675"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classICommunication"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classICommunication')"><img src="../../closed.png" alt="-"/>&#160;基底クラス <a class="el" href="../../d7/d4a/classICommunication.html">ICommunication</a> に属する継承公開メンバ関数</td></tr>
+<tr class="memitem:a5628f18d6cdc581191f698730c3c044a inherit pub_methods_classICommunication"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#a5628f18d6cdc581191f698730c3c044a">~ICommunication</a> ()=default</td></tr>
+<tr class="separator:a5628f18d6cdc581191f698730c3c044a inherit pub_methods_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac110d5774f412036b8a83090606f9710 inherit pub_methods_classICommunication"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#ac110d5774f412036b8a83090606f9710">send</a> (const uint8_t *data, uint16_t size, uint32_t timeout=100)=0</td></tr>
+<tr class="memdesc:ac110d5774f412036b8a83090606f9710 inherit pub_methods_classICommunication"><td class="mdescLeft">&#160;</td><td class="mdescRight">バイト列を送信する  <a href="../../d7/d4a/classICommunication.html#ac110d5774f412036b8a83090606f9710">[詳解]</a><br /></td></tr>
+<tr class="separator:ac110d5774f412036b8a83090606f9710 inherit pub_methods_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07f4985920d0dceaae5c62becaf1f9ca inherit pub_methods_classICommunication"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#a07f4985920d0dceaae5c62becaf1f9ca">receive</a> (size_t len)=0</td></tr>
+<tr class="memdesc:a07f4985920d0dceaae5c62becaf1f9ca inherit pub_methods_classICommunication"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信を開始する  <a href="../../d7/d4a/classICommunication.html#a07f4985920d0dceaae5c62becaf1f9ca">[詳解]</a><br /></td></tr>
+<tr class="separator:a07f4985920d0dceaae5c62becaf1f9ca inherit pub_methods_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9585b7f915909b65634870410cae880 inherit pub_methods_classICommunication"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#ae9585b7f915909b65634870410cae880">set_callback</a> (void *handler, <a class="el" href="../../d7/d4a/classICommunication.html#ae0c121a729e982e445bba8366e02fa32">RxCallback</a> cb)=0</td></tr>
+<tr class="memdesc:ae9585b7f915909b65634870410cae880 inherit pub_methods_classICommunication"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信コールバックを登録する  <a href="../../d7/d4a/classICommunication.html#ae9585b7f915909b65634870410cae880">[詳解]</a><br /></td></tr>
+<tr class="separator:ae9585b7f915909b65634870410cae880 inherit pub_methods_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8932813db12c9a2384964edea810f63f inherit pub_methods_classICommunication"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d4a/classICommunication.html#a8932813db12c9a2384964edea810f63f">clear_callback</a> (void *handler)=0</td></tr>
+<tr class="memdesc:a8932813db12c9a2384964edea810f63f inherit pub_methods_classICommunication"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定したハンドラの受信コールバックを解除する  <a href="../../d7/d4a/classICommunication.html#a8932813db12c9a2384964edea810f63f">[詳解]</a><br /></td></tr>
+<tr class="separator:a8932813db12c9a2384964edea810f63f inherit pub_methods_classICommunication"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静的公開メンバ関数</h2></td></tr>
@@ -299,7 +336,7 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -312,6 +349,8 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
   </dd>
 </dl>
 <dl class="section return"><dt>戻り値</dt><dd>指定した登録元のコールバックを解除した場合はtrue </dd></dl>
+
+<p><a class="el" href="../../d7/d4a/classICommunication.html#a8932813db12c9a2384964edea810f63f">ICommunication</a>を実装しています。</p>
 <div class="dynheader">
 被呼び出し関係図:</div>
 <div class="dyncontent">
@@ -492,7 +531,7 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -506,14 +545,15 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
 </dl>
 <dl class="section return"><dt>戻り値</dt><dd>受信を開始できた場合はtrue </dd></dl>
 <dl class="section note"><dt>覚え書き</dt><dd>受信完了時はISRから <a class="el" href="../../dd/d1a/classUartManager.html#aab2ce645a9f0b439c6b245c828aa678b" title="UART受信完了割り込みから呼び出すdispatcher。">dispatch()</a> 経由で <a class="el" href="../../dd/d1a/classUartManager.html#a0dcb91ce28bd91cd50e89aa22c28fa13" title="受信完了時にcallbackを呼び出します。">on_complete()</a> が呼ばれます。 </dd></dl>
+
+<p><a class="el" href="../../d7/d4a/classICommunication.html#a07f4985920d0dceaae5c62becaf1f9ca">ICommunication</a>を実装しています。</p>
 <div class="dynheader">
 被呼び出し関係図:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../dd/d1a/classUartManager_ae7369256d9f03490ff3e4db34fd66d3b_icgraph.png" border="0" usemap="#add/d1a/classUartManager_ae7369256d9f03490ff3e4db34fd66d3b_icgraph" alt=""/></div>
 <map name="add/d1a/classUartManager_ae7369256d9f03490ff3e4db34fd66d3b_icgraph" id="add/d1a/classUartManager_ae7369256d9f03490ff3e4db34fd66d3b_icgraph">
-<area shape="rect" title="割り込みでUART受信を開始します。" alt="" coords="213,35,359,60"/>
-<area shape="rect" href="../../d0/d45/classCommandReceiver.html#a7c8867cea0db7ab4651456bac1bf810a" title=" " alt="" coords="8,5,163,31"/>
-<area shape="rect" href="../../d7/dd8/classIM920sL_1_1BaseIM920sL.html#af1b92bb7209be0d52c95c9915222ec9f" title="1バイトのUART割り込み受信を開始します。" alt="" coords="5,55,165,95"/>
+<area shape="rect" title="割り込みでUART受信を開始します。" alt="" coords="213,13,359,38"/>
+<area shape="rect" href="../../d7/dd8/classIM920sL_1_1BaseIM920sL.html#af1b92bb7209be0d52c95c9915222ec9f" title="1バイトのUART割り込み受信を開始します。" alt="" coords="5,5,165,45"/>
 </map>
 </div>
 
@@ -600,7 +640,7 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -615,6 +655,8 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
   </dd>
 </dl>
 <dl class="section return"><dt>戻り値</dt><dd>送信成功時はtrue </dd></dl>
+
+<p><a class="el" href="../../d7/d4a/classICommunication.html#ac110d5774f412036b8a83090606f9710">ICommunication</a>を実装しています。</p>
 <div class="dynheader">
 被呼び出し関係図:</div>
 <div class="dyncontent">
@@ -670,9 +712,8 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
 <div class="dyncontent">
 <div class="center"><img src="../../dd/d1a/classUartManager_ae36576242fde860d2aa1cc6a4f4ee0ae_icgraph.png" border="0" usemap="#add/d1a/classUartManager_ae36576242fde860d2aa1cc6a4f4ee0ae_icgraph" alt=""/></div>
 <map name="add/d1a/classUartManager_ae36576242fde860d2aa1cc6a4f4ee0ae_icgraph" id="add/d1a/classUartManager_ae36576242fde860d2aa1cc6a4f4ee0ae_icgraph">
-<area shape="rect" title="UART受信コールバックを登録します。" alt="" coords="213,42,389,67"/>
+<area shape="rect" title="UART受信コールバックを登録します。" alt="" coords="213,13,389,38"/>
 <area shape="rect" href="../../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a8432e03024beca9f356aeef056313be8" title="IM920sLをUARTへ関連付けます。" alt="" coords="5,5,165,45"/>
-<area shape="rect" href="../../d0/d45/classCommandReceiver.html#a7c8867cea0db7ab4651456bac1bf810a" title=" " alt="" coords="8,70,163,95"/>
 </map>
 </div>
 
@@ -946,7 +987,7 @@ $(document).ready(function(){initNavTree('dd/d1a/classUartManager.html','../../'
 <b>初期値:</b><div class="fragment"><div class="line">= (<span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../dd/d1a/classUartManager.html#a8cdb4b12ee16c0356ed691ce0774528e">len</a>) &gt;= <span class="keyword">sizeof</span>(buffer))</div>
 <div class="line">                              ? <span class="keyword">sizeof</span>(buffer) - 1</div>
 <div class="line">                              : <span class="keyword">static_cast&lt;</span><span class="keywordtype">size_t</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="../../dd/d1a/classUartManager.html#a8cdb4b12ee16c0356ed691ce0774528e">len</a>)</div>
-<div class="ttc" id="aclassUartManager_html_a8cdb4b12ee16c0356ed691ce0774528e"><div class="ttname"><a href="../../dd/d1a/classUartManager.html#a8cdb4b12ee16c0356ed691ce0774528e">UartManager::len</a></div><div class="ttdeci">int len</div><div class="ttdef"><b>Definition:</b> uart_manager.h:206</div></div>
+<div class="ttc" id="aclassUartManager_html_a8cdb4b12ee16c0356ed691ce0774528e"><div class="ttname"><a href="../../dd/d1a/classUartManager.html#a8cdb4b12ee16c0356ed691ce0774528e">UartManager::len</a></div><div class="ttdeci">int len</div><div class="ttdef"><b>Definition:</b> uart_manager.h:207</div></div>
 </div><!-- fragment -->
 </div>
 </div>

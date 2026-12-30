@@ -91,6 +91,7 @@ $(document).ready(function(){initNavTree('d0/d45/classCommandReceiver.html','../
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
 <a href="#pub-methods">公開メンバ関数</a> &#124;
 <a href="../../de/d78/classCommandReceiver-members.html">全メンバ一覧</a>  </div>
   <div class="headertitle"><div class="title">CommandReceiver&lt; MAX_SIZE &gt; クラステンプレート</div></div>
@@ -100,26 +101,35 @@ $(document).ready(function(){initNavTree('d0/d45/classCommandReceiver.html','../
 <p>UART受信コールバックの所有・フレーム解析・Commandデシリアライズを行うクラス  
  <a href="../../d0/d45/classCommandReceiver.html#details">[詳解]</a></p>
 
-<p><code>#include &lt;telem_controller.hpp&gt;</code></p>
+<p><code>#include &lt;telemetry_pc.hpp&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
-<tr class="memitem:a40b44377614b2b192555076121644d62"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a40b44377614b2b192555076121644d62">CommandReceiver</a> (<a class="el" href="../../dd/d1a/classUartManager.html">UartManager</a> &amp;u)</td></tr>
-<tr class="separator:a40b44377614b2b192555076121644d62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9b4c58652ab5146802d4bc8974cb660"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#ad9b4c58652ab5146802d4bc8974cb660">CommandReceiver</a> (<a class="el" href="../../d7/d4a/classICommunication.html">ICommunication</a> &amp;u)</td></tr>
+<tr class="separator:ad9b4c58652ab5146802d4bc8974cb660"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b3a96305bf2e724c073da09bfef02b4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a3b3a96305bf2e724c073da09bfef02b4">CommandReceiver</a> (const <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a> &amp;)=delete</td></tr>
+<tr class="separator:a3b3a96305bf2e724c073da09bfef02b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8d6d0476802cf30ec775b9b68ca9f90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#af8d6d0476802cf30ec775b9b68ca9f90">operator=</a> (const <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a> &amp;)=delete</td></tr>
+<tr class="separator:af8d6d0476802cf30ec775b9b68ca9f90"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2621666525aa7488dbb1c1e5f892ae5e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a2621666525aa7488dbb1c1e5f892ae5e">~CommandReceiver</a> ()</td></tr>
+<tr class="separator:a2621666525aa7488dbb1c1e5f892ae5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c8867cea0db7ab4651456bac1bf810a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a7c8867cea0db7ab4651456bac1bf810a">init</a> ()</td></tr>
 <tr class="separator:a7c8867cea0db7ab4651456bac1bf810a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a791d59602d2fdfd2d19855ba7a1d0dce"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a791d59602d2fdfd2d19855ba7a1d0dce">has_received</a> () const</td></tr>
-<tr class="memdesc:a791d59602d2fdfd2d19855ba7a1d0dce"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信済み Command があれば true  <a href="../../d0/d45/classCommandReceiver.html#a791d59602d2fdfd2d19855ba7a1d0dce">[詳解]</a><br /></td></tr>
-<tr class="separator:a791d59602d2fdfd2d19855ba7a1d0dce"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a46d59f00cb168c8fc92c1635dffec2ae"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="../../da/d5f/telem__controller_8hpp.html#ac69bd031ae7d2c30a5f8ede6c5e2dd1b">CommandT</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a46d59f00cb168c8fc92c1635dffec2ae">received</a> ()</td></tr>
-<tr class="memdesc:a46d59f00cb168c8fc92c1635dffec2ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">デコード済みの受信 Command を取得 <a class="el" href="../../d0/d45/classCommandReceiver.html#a791d59602d2fdfd2d19855ba7a1d0dce" title="受信済み Command があれば true">has_received()</a> が true のときのみ有効。呼び出し後フラグはクリアされる。  <a href="../../d0/d45/classCommandReceiver.html#a46d59f00cb168c8fc92c1635dffec2ae">[詳解]</a><br /></td></tr>
-<tr class="separator:a46d59f00cb168c8fc92c1635dffec2ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c1d5f61a9592c4888eeb72d8361911e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a9c1d5f61a9592c4888eeb72d8361911e">has_error</a> () const</td></tr>
+<tr class="memdesc:a9c1d5f61a9592c4888eeb72d8361911e"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信が停止していないかを確認する  <a href="../../d0/d45/classCommandReceiver.html#a9c1d5f61a9592c4888eeb72d8361911e">[詳解]</a><br /></td></tr>
+<tr class="separator:a9c1d5f61a9592c4888eeb72d8361911e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a00f1c3aeb28f8cbdf915dacbacab0f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a8a00f1c3aeb28f8cbdf915dacbacab0f">poll</a> ()</td></tr>
+<tr class="memdesc:a8a00f1c3aeb28f8cbdf915dacbacab0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信済みフレームのデコードを行う  <a href="../../d0/d45/classCommandReceiver.html#a8a00f1c3aeb28f8cbdf915dacbacab0f">[詳解]</a><br /></td></tr>
+<tr class="separator:a8a00f1c3aeb28f8cbdf915dacbacab0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1154e0d440294d72910bbc11a130d8e4"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="../../d3/d96/telemetry__pc_8hpp.html#ac69bd031ae7d2c30a5f8ede6c5e2dd1b">CommandT</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d45/classCommandReceiver.html#a1154e0d440294d72910bbc11a130d8e4">try_receive</a> ()</td></tr>
+<tr class="memdesc:a1154e0d440294d72910bbc11a130d8e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">デコード済みの受信 Command を取得  <a href="../../d0/d45/classCommandReceiver.html#a1154e0d440294d72910bbc11a130d8e4">[詳解]</a><br /></td></tr>
+<tr class="separator:a1154e0d440294d72910bbc11a130d8e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;size_t MAX_SIZE = 256&gt;<br />
 class CommandReceiver&lt; MAX_SIZE &gt;</div><p >UART受信コールバックの所有・フレーム解析・Commandデシリアライズを行うクラス </p>
 <p >フレームフォーマット: [0xDE][0xFA] + [len_lo][len_hi] + [protobuf data...]</p>
-<p >コンストラクタで uart.set_callback() と uart.receive(1) を登録・開始する。</p>
+<p ><a class="el" href="../../d0/d45/classCommandReceiver.html#a7c8867cea0db7ab4651456bac1bf810a">init()</a> 呼び出しで uart.set_callback() と uart.receive(1) を登録・開始する。</p>
 <dl class="tparams"><dt>テンプレート引数</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">MAX_SIZE</td><td>受信バッファの最大サイズ(デフォルト: 256バイト) </td></tr>
@@ -127,8 +137,8 @@ class CommandReceiver&lt; MAX_SIZE &gt;</div><p >UART受信コールバックの
   </dd>
 </dl>
 </div><h2 class="groupheader">構築子と解体子</h2>
-<a id="a40b44377614b2b192555076121644d62" name="a40b44377614b2b192555076121644d62"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40b44377614b2b192555076121644d62">&#9670;&#160;</a></span>CommandReceiver()</h2>
+<a id="ad9b4c58652ab5146802d4bc8974cb660" name="ad9b4c58652ab5146802d4bc8974cb660"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9b4c58652ab5146802d4bc8974cb660">&#9670;&#160;</a></span>CommandReceiver() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -141,7 +151,7 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;<a class="el" href="../../d0/d45/classCommandReceiver.html">::CommandReceiver</a> </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="../../dd/d1a/classUartManager.html">UartManager</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="../../d7/d4a/classICommunication.html">ICommunication</a> &amp;&#160;</td>
           <td class="paramname"><em>u</em></td><td>)</td>
           <td></td>
         </tr>
@@ -155,9 +165,8 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
 
 </div>
 </div>
-<h2 class="groupheader">関数詳解</h2>
-<a id="a791d59602d2fdfd2d19855ba7a1d0dce" name="a791d59602d2fdfd2d19855ba7a1d0dce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a791d59602d2fdfd2d19855ba7a1d0dce">&#9670;&#160;</a></span>has_received()</h2>
+<a id="a3b3a96305bf2e724c073da09bfef02b4" name="a3b3a96305bf2e724c073da09bfef02b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b3a96305bf2e724c073da09bfef02b4">&#9670;&#160;</a></span>CommandReceiver() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -168,7 +177,72 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::has_received </td>
+          <td class="memname"><a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;<a class="el" href="../../d0/d45/classCommandReceiver.html">::CommandReceiver</a> </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2621666525aa7488dbb1c1e5f892ae5e" name="a2621666525aa7488dbb1c1e5f892ae5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2621666525aa7488dbb1c1e5f892ae5e">&#9670;&#160;</a></span>~CommandReceiver()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t MAX_SIZE = 256&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::~<a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a> </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d0/d45/classCommandReceiver_a2621666525aa7488dbb1c1e5f892ae5e_cgraph.png" border="0" usemap="#ad0/d45/classCommandReceiver_a2621666525aa7488dbb1c1e5f892ae5e_cgraph" alt=""/></div>
+<map name="ad0/d45/classCommandReceiver_a2621666525aa7488dbb1c1e5f892ae5e_cgraph" id="ad0/d45/classCommandReceiver_a2621666525aa7488dbb1c1e5f892ae5e_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,209,45"/>
+<area shape="rect" href="../../d7/d4a/classICommunication.html#a8932813db12c9a2384964edea810f63f" title="指定したハンドラの受信コールバックを解除する" alt="" coords="257,5,408,45"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a9c1d5f61a9592c4888eeb72d8361911e" name="a9c1d5f61a9592c4888eeb72d8361911e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c1d5f61a9592c4888eeb72d8361911e">&#9670;&#160;</a></span>has_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t MAX_SIZE = 256&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::has_error </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -181,7 +255,9 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>受信済み Command があれば true </p>
+<p>受信が停止していないかを確認する </p>
+<dl class="section return"><dt>戻り値</dt><dd>trueなら uart.receive() が失敗し受信が停止している</dd></dl>
+<p><a class="el" href="../../d0/d45/classCommandReceiver.html#a7c8867cea0db7ab4651456bac1bf810a">init()</a> の再呼び出しで復帰を試みること。 </p>
 
 </div>
 </div>
@@ -214,16 +290,16 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
 <div class="dyncontent">
 <div class="center"><img src="../../d0/d45/classCommandReceiver_a7c8867cea0db7ab4651456bac1bf810a_cgraph.png" border="0" usemap="#ad0/d45/classCommandReceiver_a7c8867cea0db7ab4651456bac1bf810a_cgraph" alt=""/></div>
 <map name="ad0/d45/classCommandReceiver_a7c8867cea0db7ab4651456bac1bf810a_cgraph" id="ad0/d45/classCommandReceiver_a7c8867cea0db7ab4651456bac1bf810a_cgraph">
-<area shape="rect" title=" " alt="" coords="5,31,160,56"/>
-<area shape="rect" href="../../dd/d1a/classUartManager.html#ae7369256d9f03490ff3e4db34fd66d3b" title="割り込みでUART受信を開始します。" alt="" coords="223,5,369,31"/>
-<area shape="rect" href="../../dd/d1a/classUartManager.html#ae36576242fde860d2aa1cc6a4f4ee0ae" title="UART受信コールバックを登録します。" alt="" coords="208,55,384,80"/>
+<area shape="rect" title=" " alt="" coords="5,35,160,60"/>
+<area shape="rect" href="../../d7/d4a/classICommunication.html#a07f4985920d0dceaae5c62becaf1f9ca" title="受信を開始する" alt="" coords="208,5,372,31"/>
+<area shape="rect" href="../../d7/d4a/classICommunication.html#ae9585b7f915909b65634870410cae880" title="受信コールバックを登録する" alt="" coords="220,55,360,95"/>
 </map>
 </div>
 
 </div>
 </div>
-<a id="a46d59f00cb168c8fc92c1635dffec2ae" name="a46d59f00cb168c8fc92c1635dffec2ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a46d59f00cb168c8fc92c1635dffec2ae">&#9670;&#160;</a></span>received()</h2>
+<a id="af8d6d0476802cf30ec775b9b68ca9f90" name="af8d6d0476802cf30ec775b9b68ca9f90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8d6d0476802cf30ec775b9b68ca9f90">&#9670;&#160;</a></span>operator=()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -234,7 +310,35 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="../../da/d5f/telem__controller_8hpp.html#ac69bd031ae7d2c30a5f8ede6c5e2dd1b">CommandT</a> &amp; <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::received </td>
+          <td class="memname"><a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a> &amp; <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8a00f1c3aeb28f8cbdf915dacbacab0f" name="a8a00f1c3aeb28f8cbdf915dacbacab0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a00f1c3aeb28f8cbdf915dacbacab0f">&#9670;&#160;</a></span>poll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t MAX_SIZE = 256&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::poll </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -247,12 +351,44 @@ template&lt;size_t MAX_SIZE = 256&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>デコード済みの受信 Command を取得 <a class="el" href="../../d0/d45/classCommandReceiver.html#a791d59602d2fdfd2d19855ba7a1d0dce" title="受信済み Command があれば true">has_received()</a> が true のときのみ有効。呼び出し後フラグはクリアされる。 </p>
+<p>受信済みフレームのデコードを行う </p>
+<p >ISR(on_rx/feed)はバイトのバッファリングのみを行うため、 protobufのdeserializeはメインループからこの関数を 呼び出して実行すること。 </p>
+
+</div>
+</div>
+<a id="a1154e0d440294d72910bbc11a130d8e4" name="a1154e0d440294d72910bbc11a130d8e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1154e0d440294d72910bbc11a130d8e4">&#9670;&#160;</a></span>try_receive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t MAX_SIZE = 256&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="../../d3/d96/telemetry__pc_8hpp.html#ac69bd031ae7d2c30a5f8ede6c5e2dd1b">CommandT</a> &gt; <a class="el" href="../../d0/d45/classCommandReceiver.html">CommandReceiver</a>&lt; MAX_SIZE &gt;::try_receive </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>デコード済みの受信 Command を取得 </p>
+<dl class="section return"><dt>戻り値</dt><dd>受信済みなら値を持つ optional、未受信なら std::nullopt</dd></dl>
+<p>呼び出し後、内部の recv_message はクリアされる。 <a class="el" href="../../d0/d45/classCommandReceiver.html#a8a00f1c3aeb28f8cbdf915dacbacab0f" title="受信済みフレームのデコードを行う">poll()</a> を先に呼んでおくこと。 </p>
 
 </div>
 </div>
 <hr/>このクラス詳解は次のファイルから抽出されました:<ul>
-<li>modules/platform/<a class="el" href="../../da/d5f/telem__controller_8hpp.html">telem_controller.hpp</a></li>
+<li>modules/logic/<a class="el" href="../../d3/d96/telemetry__pc_8hpp.html">telemetry_pc.hpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

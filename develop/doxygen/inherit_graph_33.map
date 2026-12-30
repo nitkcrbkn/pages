@@ -1,3 +1,4 @@
 <map id="クラス階層図" name="クラス階層図">
-<area shape="rect" id="node1" href="$d7/dd8/classIM920sL_1_1BaseIM920sL.html" title="IM920sLで受信するためのクラスです。" alt="" coords="5,5,165,31"/>
+<area shape="rect" id="node1" href="$d7/d4a/classICommunication.html" title="バイト列通信を抽象化するインターフェース" alt="" coords="5,5,121,31"/>
+<area shape="rect" id="node2" href="$dd/d1a/classUartManager.html" title="UARTごとに個別のmanager" alt="" coords="169,5,267,31"/>
 </map>

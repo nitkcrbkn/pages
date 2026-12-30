@@ -78,6 +78,7 @@ var annotated_dup =
     [ "GPIOConfig", "d4/dff/structGPIOConfig.html", "d4/dff/structGPIOConfig" ],
     [ "I2CMemDevice", "d9/d42/classI2CMemDevice.html", "d9/d42/classI2CMemDevice" ],
     [ "I2CMemTransfer", "d9/db5/classI2CMemTransfer.html", "d9/db5/classI2CMemTransfer" ],
+    [ "ICommunication", "d7/d4a/classICommunication.html", "d7/d4a/classICommunication" ],
     [ "LogLite", "d9/d24/classLogLite.html", "d9/d24/classLogLite" ],
     [ "Motion", "d1/d3c/classMotion.html", "d1/d3c/classMotion" ],
     [ "MotionController", "d9/d58/classMotionController.html", "d9/d58/classMotionController" ],
