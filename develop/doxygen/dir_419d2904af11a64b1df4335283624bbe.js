@@ -8,5 +8,6 @@ var dir_419d2904af11a64b1df4335283624bbe =
     [ "led.h", "db/da0/led_8h.html", "db/da0/led_8h" ],
     [ "motion.hpp", "d3/d3a/motion_8hpp.html", "d3/d3a/motion_8hpp" ],
     [ "Motron.h", "df/d15/Motron_8h.html", "df/d15/Motron_8h" ],
-    [ "stdRBKN.h", "d6/dbe/stdRBKN_8h.html", "d6/dbe/stdRBKN_8h" ]
+    [ "stdRBKN.h", "d6/dbe/stdRBKN_8h.html", "d6/dbe/stdRBKN_8h" ],
+    [ "tick_monitor.hpp", "dd/df4/tick__monitor_8hpp.html", "dd/df4/tick__monitor_8hpp" ]
 ];

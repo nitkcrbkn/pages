@@ -38,5 +38,6 @@ var searchData=
   ['as5600register_35',['AS5600Register',['../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147',1,'as5600.h']]],
   ['as5600status_36',['AS5600Status',['../dd/d95/structAS5600Status.html',1,'']]],
   ['as5600statusbit_37',['AS5600StatusBit',['../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5da',1,'as5600.h']]],
-  ['auto_5fretransmission_38',['auto_retransmission',['../d7/d93/structCanSystem_1_1CANConfig.html#af59e83557c2eb76c0ad9b36f2f88eae0',1,'CanSystem::CANConfig']]]
+  ['auto_5fretransmission_38',['auto_retransmission',['../d7/d93/structCanSystem_1_1CANConfig.html#af59e83557c2eb76c0ad9b36f2f88eae0',1,'CanSystem::CANConfig']]],
+  ['avg_39',['avg',['../dc/db1/structTickMonitor_1_1Stats.html#af4c1e8aff5821afb16e2ada8e0fcffb9',1,'TickMonitor::Stats']]]
 ];

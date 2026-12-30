@@ -1,0 +1,4 @@
+<map id="TickMonitor::getStats" name="TickMonitor::getStats">
+<area shape="rect" id="node1" title="現時点までの集計値を計算する" alt="" coords="192,5,337,31"/>
+<area shape="rect" id="node2" href="$d7/d78/classTickMonitor.html#a4364ab1a64f4e654b4f8cacd83dd5d34" title="集計結果を出力する" alt="" coords="5,5,144,31"/>
+</map>

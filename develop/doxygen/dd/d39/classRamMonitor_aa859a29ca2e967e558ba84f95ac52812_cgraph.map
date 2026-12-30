@@ -1,0 +1,8 @@
+<map id="RamMonitor::getStats" name="RamMonitor::getStats">
+<area shape="rect" id="node1" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="5,80,152,105"/>
+<area shape="rect" id="node2" href="$dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="215,5,393,31"/>
+<area shape="rect" id="node4" href="$dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="213,55,395,80"/>
+<area shape="rect" id="node5" href="$dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="200,104,408,129"/>
+<area shape="rect" id="node6" href="$dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="213,153,395,179"/>
+<area shape="rect" id="node3" href="$d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="456,5,511,31"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="RamMonitor::getHeapUsed" name="RamMonitor::getHeapUsed">
+<area shape="rect" id="node1" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="5,5,184,31"/>
+<area shape="rect" id="node2" href="$d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="232,5,287,31"/>
+</map>

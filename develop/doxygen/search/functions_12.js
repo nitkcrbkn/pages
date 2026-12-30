@@ -1,9 +1,13 @@
 var searchData=
 [
-  ['va_5fend_0',['va_end',['../de/d83/structFormatStr.html#abb83b99b004d2a837eae348c71fd27e0',1,'FormatStr::va_end()'],['../dd/d1a/classUartManager.html#a8b11d3009da0875f18639ed11b8721e1',1,'UartManager::va_end()']]],
-  ['va_5fstart_1',['va_start',['../de/d83/structFormatStr.html#ab633947a1aebc2108121bff1626c9c3a',1,'FormatStr::va_start()'],['../dd/d1a/classUartManager.html#a15044b979152a05375317b47cdce1ec2',1,'UartManager::va_start()']]],
-  ['validextipin_2',['validExtiPin',['../db/d69/classAMTEncoderBase.html#a7bbbcdcadc0df669474b08f7995798a7',1,'AMTEncoderBase']]],
-  ['velocity_3',['velocity',['../df/d66/classMotionMode.html#a398b919e56fbe01152220903a8d48572',1,'MotionMode']]],
-  ['velpid_4',['velPID',['../d9/d58/classMotionController.html#aa7e89ccfac6d53abd934d1a15b1b23b2',1,'MotionController']]],
-  ['vsnprintf_5',['vsnprintf',['../de/d83/structFormatStr.html#abd511ce047577623405733141e3ad963',1,'FormatStr']]]
+  ['uartmanager_0',['UartManager',['../dd/d1a/classUartManager.html#a5d5ab6d09daae6b88a7c790de101f775',1,'UartManager']]],
+  ['unpack_5fpixel_1',['unpack_pixel',['../d9/d83/namespaceled.html#a42df54887ef0d1744b7e935f864f3525',1,'led']]],
+  ['unregisterpacketcallback_2',['unregisterPacketCallback',['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a94d928c60da9a47274cfec563c879b7c',1,'IM920sL::BaseIM920sL']]],
+  ['update_3',['update',['../d7/dea/classPS5_1_1ControllerRegistry.html#a8f1e7e665562207e705fa8336fa6edf6',1,'PS5::ControllerRegistry::update()'],['../d0/d5c/classAbstractController.html#aeed6f1f379ed09364e64facec9c4371c',1,'AbstractController::update()']]],
+  ['update_5fdip_4',['update_dip',['../dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a62dfbee59be5fd849c13f14ee83b00f0',1,'solenoid_ctrl::SolenoidDevice']]],
+  ['update_5fgoal_5',['update_goal',['../d0/d5c/classAbstractController.html#af38b47b909288706b32de4926e8c53fc',1,'AbstractController::update_goal()'],['../d8/da9/classPID.html#a979d54b630e174777f0f52a604615afb',1,'PID::update_goal()']]],
+  ['update_5fstate_6',['update_state',['../d0/d5c/classAbstractController.html#ac2edff7b7c20ce8c00af7c85126246af',1,'AbstractController::update_state()'],['../d8/da9/classPID.html#accb56bf322ced6ad4eaf1ca0ec45e212',1,'PID::update_state()']]],
+  ['updaterpm_7',['updateRpm',['../db/d69/classAMTEncoderBase.html#aab64121063fc31a15f3cf7cfbffc84a9',1,'AMTEncoderBase']]],
+  ['updaterpmatinterval_8',['updateRpmAtInterval',['../db/d69/classAMTEncoderBase.html#a7b4fcf49fa955ca187c55b1cbfc82758',1,'AMTEncoderBase']]],
+  ['updatestatus_9',['updateStatus',['../d9/d7c/classCanSystem_1_1CanErrorTracker.html#af77f922989c606967f141348e4a0faf6',1,'CanSystem::CanErrorTracker']]]
 ];

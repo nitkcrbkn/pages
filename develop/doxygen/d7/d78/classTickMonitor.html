@@ -1,0 +1,419 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: TickMonitor&lt; BinCount &gt; クラステンプレート</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('d7/d78/classTickMonitor.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="../../de/d39/classTickMonitor-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">TickMonitor&lt; BinCount &gt; クラステンプレート</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;tick_monitor.hpp&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/db1/structTickMonitor_1_1Stats.html">Stats</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">計測済み区間の集計値。  <a href="../../dc/db1/structTickMonitor_1_1Stats.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a17f1160bd1d45b470f6087a35ec83ca5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#a17f1160bd1d45b470f6087a35ec83ca5">TickMonitor</a> (float targetMs, int chTick=-1, float maxTimeMs=50.0f)</td></tr>
+<tr class="memdesc:a17f1160bd1d45b470f6087a35ec83ca5"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定した範囲とビン数で周期計測を初期化する  <a href="../../d7/d78/classTickMonitor.html#a17f1160bd1d45b470f6087a35ec83ca5">[詳解]</a><br /></td></tr>
+<tr class="separator:a17f1160bd1d45b470f6087a35ec83ca5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ba0a733c164d24f0087f482a1dbbb7c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#a7ba0a733c164d24f0087f482a1dbbb7c">tick</a> ()</td></tr>
+<tr class="memdesc:a7ba0a733c164d24f0087f482a1dbbb7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">前回tick()からの経過時間を記録し、計測基点を現在に更新する  <a href="../../d7/d78/classTickMonitor.html#a7ba0a733c164d24f0087f482a1dbbb7c">[詳解]</a><br /></td></tr>
+<tr class="separator:a7ba0a733c164d24f0087f482a1dbbb7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c0f0e6570277be0b0fee0780a10ac35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#a0c0f0e6570277be0b0fee0780a10ac35">enableDecay</a> (uint32_t halfLifeSec)</td></tr>
+<tr class="memdesc:a0c0f0e6570277be0b0fee0780a10ac35"><td class="mdescLeft">&#160;</td><td class="mdescRight">減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する  <a href="../../d7/d78/classTickMonitor.html#a0c0f0e6570277be0b0fee0780a10ac35">[詳解]</a><br /></td></tr>
+<tr class="separator:a0c0f0e6570277be0b0fee0780a10ac35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6e9fa51435c9e66dbac508c8fdf8781"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#ac6e9fa51435c9e66dbac508c8fdf8781">start</a> ()</td></tr>
+<tr class="memdesc:ac6e9fa51435c9e66dbac508c8fdf8781"><td class="mdescLeft">&#160;</td><td class="mdescRight">任意区間の計測開始  <a href="../../d7/d78/classTickMonitor.html#ac6e9fa51435c9e66dbac508c8fdf8781">[詳解]</a><br /></td></tr>
+<tr class="separator:ac6e9fa51435c9e66dbac508c8fdf8781"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab68be250c4aa5b4342db9da5e1fa6962"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#ab68be250c4aa5b4342db9da5e1fa6962">end</a> ()</td></tr>
+<tr class="memdesc:ab68be250c4aa5b4342db9da5e1fa6962"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d7/d78/classTickMonitor.html#ac6e9fa51435c9e66dbac508c8fdf8781" title="任意区間の計測開始">start()</a>からの経過時間を記録する  <a href="../../d7/d78/classTickMonitor.html#ab68be250c4aa5b4342db9da5e1fa6962">[詳解]</a><br /></td></tr>
+<tr class="separator:ab68be250c4aa5b4342db9da5e1fa6962"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0efabd346d567713b5bde0c71f376532"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/db1/structTickMonitor_1_1Stats.html">Stats</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#a0efabd346d567713b5bde0c71f376532">getStats</a> () const</td></tr>
+<tr class="memdesc:a0efabd346d567713b5bde0c71f376532"><td class="mdescLeft">&#160;</td><td class="mdescRight">現時点までの集計値を計算する  <a href="../../d7/d78/classTickMonitor.html#a0efabd346d567713b5bde0c71f376532">[詳解]</a><br /></td></tr>
+<tr class="separator:a0efabd346d567713b5bde0c71f376532"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4364ab1a64f4e654b4f8cacd83dd5d34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d78/classTickMonitor.html#a4364ab1a64f4e654b4f8cacd83dd5d34">logTick</a> (bool useLog=false)</td></tr>
+<tr class="memdesc:a4364ab1a64f4e654b4f8cacd83dd5d34"><td class="mdescLeft">&#160;</td><td class="mdescRight">集計結果を出力する  <a href="../../d7/d78/classTickMonitor.html#a4364ab1a64f4e654b4f8cacd83dd5d34">[詳解]</a><br /></td></tr>
+<tr class="separator:a4364ab1a64f4e654b4f8cacd83dd5d34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">構築子と解体子</h2>
+<a id="a17f1160bd1d45b470f6087a35ec83ca5" name="a17f1160bd1d45b470f6087a35ec83ca5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17f1160bd1d45b470f6087a35ec83ca5">&#9670;&#160;</a></span>TickMonitor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;<a class="el" href="../../d7/d78/classTickMonitor.html">::TickMonitor</a> </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>targetMs</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>chTick</em> = <code>-1</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>maxTimeMs</em> = <code>50.0f</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定した範囲とビン数で周期計測を初期化する </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">targetMs</td><td>目標tick時間(ms) </td></tr>
+    <tr><td class="paramname">chTick</td><td>STREAM出力先チャンネル </td></tr>
+    <tr><td class="paramname">maxTimeMs</td><td>計測レンジの上限(ms)。1us〜maxTimeMsを対数分割でBinCount分割する</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>対数binなので相対精度は値の大小に関わらずほぼ一定になる (精度(%) ≈ ln(maxTimeMs*1000)/BinCount×100) </p>
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a0c0f0e6570277be0b0fee0780a10ac35" name="a0c0f0e6570277be0b0fee0780a10ac35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c0f0e6570277be0b0fee0780a10ac35">&#9670;&#160;</a></span>enableDecay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::enableDecay </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>halfLifeSec</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">halfLifeSec</td><td>半減期(秒)。この秒数経過すると重みが半分になる </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d7/d78/classTickMonitor_a0c0f0e6570277be0b0fee0780a10ac35_cgraph.png" border="0" usemap="#ad7/d78/classTickMonitor_a0c0f0e6570277be0b0fee0780a10ac35_cgraph" alt=""/></div>
+<map name="ad7/d78/classTickMonitor_a0c0f0e6570277be0b0fee0780a10ac35_cgraph" id="ad7/d78/classTickMonitor_a0c0f0e6570277be0b0fee0780a10ac35_cgraph">
+<area shape="rect" title="減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する" alt="" coords="5,5,176,31"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="224,5,276,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab68be250c4aa5b4342db9da5e1fa6962" name="ab68be250c4aa5b4342db9da5e1fa6962"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab68be250c4aa5b4342db9da5e1fa6962">&#9670;&#160;</a></span>end()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::end </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d7/d78/classTickMonitor.html#ac6e9fa51435c9e66dbac508c8fdf8781" title="任意区間の計測開始">start()</a>からの経過時間を記録する </p>
+
+</div>
+</div>
+<a id="a0efabd346d567713b5bde0c71f376532" name="a0efabd346d567713b5bde0c71f376532"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0efabd346d567713b5bde0c71f376532">&#9670;&#160;</a></span>getStats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/db1/structTickMonitor_1_1Stats.html">Stats</a> <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::getStats </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>現時点までの集計値を計算する </p>
+<dl class="section return"><dt>戻り値</dt><dd>avg/p50/p95/p99/stddev/overPctを含むStats </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d7/d78/classTickMonitor_a0efabd346d567713b5bde0c71f376532_icgraph.png" border="0" usemap="#ad7/d78/classTickMonitor_a0efabd346d567713b5bde0c71f376532_icgraph" alt=""/></div>
+<map name="ad7/d78/classTickMonitor_a0efabd346d567713b5bde0c71f376532_icgraph" id="ad7/d78/classTickMonitor_a0efabd346d567713b5bde0c71f376532_icgraph">
+<area shape="rect" title="現時点までの集計値を計算する" alt="" coords="192,5,337,31"/>
+<area shape="rect" href="../../d7/d78/classTickMonitor.html#a4364ab1a64f4e654b4f8cacd83dd5d34" title="集計結果を出力する" alt="" coords="5,5,144,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a4364ab1a64f4e654b4f8cacd83dd5d34" name="a4364ab1a64f4e654b4f8cacd83dd5d34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4364ab1a64f4e654b4f8cacd83dd5d34">&#9670;&#160;</a></span>logTick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::logTick </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>useLog</em> = <code>false</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>集計結果を出力する </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">useLog</td><td>false: STREAM(毎回呼び出し向け) / true: LOGI(低頻度向け) </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d7/d78/classTickMonitor_a4364ab1a64f4e654b4f8cacd83dd5d34_cgraph.png" border="0" usemap="#ad7/d78/classTickMonitor_a4364ab1a64f4e654b4f8cacd83dd5d34_cgraph" alt=""/></div>
+<map name="ad7/d78/classTickMonitor_a4364ab1a64f4e654b4f8cacd83dd5d34_cgraph" id="ad7/d78/classTickMonitor_a4364ab1a64f4e654b4f8cacd83dd5d34_cgraph">
+<area shape="rect" title="集計結果を出力する" alt="" coords="5,5,144,31"/>
+<area shape="rect" href="../../d7/d78/classTickMonitor.html#a0efabd346d567713b5bde0c71f376532" title="現時点までの集計値を計算する" alt="" coords="192,5,337,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac6e9fa51435c9e66dbac508c8fdf8781" name="ac6e9fa51435c9e66dbac508c8fdf8781"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6e9fa51435c9e66dbac508c8fdf8781">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::start </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>任意区間の計測開始 </p>
+
+</div>
+</div>
+<a id="a7ba0a733c164d24f0087f482a1dbbb7c" name="a7ba0a733c164d24f0087f482a1dbbb7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ba0a733c164d24f0087f482a1dbbb7c">&#9670;&#160;</a></span>tick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t BinCount = 250&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a>&lt; BinCount &gt;::tick </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>前回tick()からの経過時間を記録し、計測基点を現在に更新する </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>modules/logic/<a class="el" href="../../dd/df4/tick__monitor_8hpp.html">tick_monitor.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../d7/d78/classTickMonitor.html">TickMonitor</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,9 +1,15 @@
 var searchData=
 [
-  ['enableflashwrite_0',['enableFlashWrite',['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a9b04df6923044ff937084a19f45e0b25',1,'IM920sL::BaseIM920sL']]],
-  ['enableloopback_1',['enableLoopback',['../d9/d76/classCanSystem_1_1MockCanProfile.html#aeb424593781756c2edef6c2a7e22a146',1,'CanSystem::MockCanProfile']]],
-  ['encode_2',['encode',['../de/d75/classPS5_1_1ControllerCodec.html#a269d0dfcd76317d6450d6e7fda48cc3d',1,'PS5::ControllerCodec::encode()'],['../d9/d4f/structled_1_1Spi3BitCodec.html#a2d607c58b0bbdbf080ddc6bb81ad1eff',1,'led::Spi3BitCodec::encode()'],['../d7/da7/structled_1_1Spi4BitCodec.html#a9c4a1a12ab928874694fd1efb514361e',1,'led::Spi4BitCodec::encode()'],['../d7/d20/structled_1_1RawCodec.html#ab686e2f3bcfb5e8aaffc70bf7eebccd5',1,'led::RawCodec::encode()'],['../d6/dca/namespaceproto.html#ac5edcbe4db6ea0ee5ae274d7145a53a5',1,'proto::encode()']]],
-  ['errorcode_3',['errorCode',['../d2/d69/classAS5600.html#a35142bb6a076b9fc2c9de7c9e644fe65',1,'AS5600']]],
-  ['esc_4',['ESC',['../d4/d2e/classDJI_1_1ESC.html#a5ee5b147d4e6188e8bce0462698845c6',1,'DJI::ESC']]],
-  ['extractbits_5',['extractBits',['../d0/d31/namespaceBitUtil.html#a8f4765916b99aace6d247993a64ec6ad',1,'BitUtil']]]
+  ['d_5foutput_0',['d_output',['../d8/da9/classPID.html#ac2402927cb46e913dd19f5c2eb4294b7',1,'PID']]],
+  ['data_1',['data',['../d9/db5/classI2CMemTransfer.html#ac2bdeed1deb0764049795a7c1b7473f6',1,'I2CMemTransfer']]],
+  ['decode_2',['decode',['../de/d75/classPS5_1_1ControllerCodec.html#a5eed0372368f6628d6028258b3f86964',1,'PS5::ControllerCodec::decode()'],['../d9/d4f/structled_1_1Spi3BitCodec.html#a6a8ddba904d2dc7f3bc73f22bdd58e9d',1,'led::Spi3BitCodec::decode()'],['../d7/da7/structled_1_1Spi4BitCodec.html#a6597d1555d5f55d0aa2cb8e187c6456f',1,'led::Spi4BitCodec::decode()'],['../d7/d20/structled_1_1RawCodec.html#af83019bc36d1571817f94d1bd5d7e114',1,'led::RawCodec::decode()'],['../d6/dca/namespaceproto.html#a3055b54d32c6c0316b78d684e54a01c5',1,'proto::decode()']]],
+  ['delay_3',['delay',['../d5/d60/utils_8h.html#a7f2dfce1046bdd2a2b753643726c2346',1,'utils.h']]],
+  ['device_4',['Device',['../d2/deb/classproto__can_1_1Device.html#aef663c8c7fb3f582110c5b28a1a7efce',1,'proto_can::Device']]],
+  ['deviceid_5',['DeviceID',['../dd/d82/classproto__can_1_1DeviceID.html#aad2d7549399be5c0ad93c266a953a22b',1,'proto_can::DeviceID']]],
+  ['direction_6',['direction',['../db/d69/classAMTEncoderBase.html#a7275e4644b586318587c2a876e9c3e21',1,'AMTEncoderBase']]],
+  ['dirty_7',['dirty',['../db/d2a/classled_1_1NeoPixelBase.html#a48e835539f72f63aa2efb6569ebad7f4',1,'led::NeoPixelBase']]],
+  ['dispatch_8',['dispatch',['../dd/d1a/classUartManager.html#aab2ce645a9f0b439c6b245c828aa678b',1,'UartManager']]],
+  ['displaydebuginfo_9',['displayDebugInfo',['../d4/d2e/classDJI_1_1ESC.html#af488713d799bed458d1cf011303dda31',1,'DJI::ESC::displayDebugInfo()'],['../da/d4c/classMotoron_1_1Master.html#afa69381d195401cb3e4e993f304f8efc',1,'Motoron::Master::displayDebugInfo()']]],
+  ['dualsense_10',['DualSense',['../d7/db3/classPS5_1_1DualSense.html#af223271ab66b5c42beab5b7c2bf1a807',1,'PS5::DualSense::DualSense(const DualSense &amp;)=delete'],['../d7/db3/classPS5_1_1DualSense.html#a42c1bc4efc29719bbcbb3e2009e83d12',1,'PS5::DualSense::DualSense(Radio &amp;radio, uint32_t communicationTimeoutMs=500, TimeSource timeSource=millis, NodeFilter nodeFilter=nullptr)'],['../d2/d9f/namespacePS5.html#a3a3b7c24be829d9c707842df2fd8856e',1,'PS5::DualSense(Radio &amp;) -&gt; DualSense&lt; 8, Radio &gt;'],['../d2/d9f/namespacePS5.html#aea0f684e8e9f87f7aeefade014aff521',1,'PS5::DualSense(Radio &amp;, uint32_t) -&gt; DualSense&lt; 8, Radio &gt;'],['../d2/d9f/namespacePS5.html#acf6f01674aa5262f77e213a961221678',1,'PS5::DualSense(Radio &amp;, uint32_t, typename DualSense&lt; 8, Radio &gt;::TimeSource) -&gt; DualSense&lt; 8, Radio &gt;'],['../d2/d9f/namespacePS5.html#a280eb38172a76d0fea6bc90a250c438f',1,'PS5::DualSense(Radio &amp;, uint32_t, typename DualSense&lt; 8, Radio &gt;::TimeSource, typename DualSense&lt; 8, Radio &gt;::NodeFilter) -&gt; DualSense&lt; 8, Radio &gt;']]],
+  ['dualsensemonitor_11',['DualSenseMonitor',['../da/de0/classPS5_1_1DualSenseMonitor.html#a3831f9789651e5f740d3787346ae786d',1,'PS5::DualSenseMonitor']]]
 ];

@@ -1,0 +1,4 @@
+<map id="CanSystem::CanManager::getLastSendFailReason" name="CanSystem::CanManager::getLastSendFailReason">
+<area shape="rect" id="node1" title="直近の送信失敗理由を取得する。" alt="" coords="228,5,396,45"/>
+<area shape="rect" id="node2" href="$d1/d4a/classCanSystem_1_1CanManager.html#ae9dff7f1c65effd3a2cff246f45d8fad" title="直近の送信失敗理由を警告ログに出力する。" alt="" coords="5,5,180,45"/>
+</map>

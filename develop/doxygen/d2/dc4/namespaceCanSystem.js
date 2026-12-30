@@ -44,11 +44,19 @@ var namespaceCanSystem =
       [ "CRCError", "d2/dc4/namespaceCanSystem.html#aa1f64e659dad06465614e7ece30db045a8717c18fa957be6f62f14404ce4c014b", null ],
       [ "NoChange", "d2/dc4/namespaceCanSystem.html#aa1f64e659dad06465614e7ece30db045a4bac8cdf0a968472b519b3b295d0d48b", null ]
     ] ],
+    [ "SendFailReason", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7", [
+      [ "None", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "InvalidSize", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7aa5cffdcd7892a263ff87df5783c0d6b6", null ],
+      [ "NotReady", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7add353567e8118a2b8df4e822e59084ab", null ],
+      [ "TxFull", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7adc6d686d9f923bb579b89932d1848107", null ],
+      [ "HalError", "d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a3b210689c89a688539433700251f0628", null ]
+    ] ],
     [ "StatusLevel", "d2/dc4/namespaceCanSystem.html#a59951521d59b8c6cf0ea429dcc6707df", [
       [ "Error", "d2/dc4/namespaceCanSystem.html#a59951521d59b8c6cf0ea429dcc6707dfa902b0d55fddef6f8d651fe1035b7d4bd", null ],
       [ "Info", "d2/dc4/namespaceCanSystem.html#a59951521d59b8c6cf0ea429dcc6707dfa4059b0251f66a18cb56f544728796875", null ],
       [ "Debug", "d2/dc4/namespaceCanSystem.html#a59951521d59b8c6cf0ea429dcc6707dfaa603905470e2a5b8c13e96b579ef0dba", null ]
     ] ],
+    [ "sendFailReasonName", "d2/dc4/namespaceCanSystem.html#a1668088f68b6565deb3eb15dcf5da0f6", null ],
     [ "to_string", "d2/dc4/namespaceCanSystem.html#a0e44e05508a924833ddd2d472e0af6a5", null ],
     [ "to_string", "d2/dc4/namespaceCanSystem.html#a717f07a6582dbbbdd0dfed404e4f054a", null ],
     [ "to_string", "d2/dc4/namespaceCanSystem.html#a674258573a753a099d7c03574774ba26", null ],

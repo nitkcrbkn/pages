@@ -1,0 +1,4 @@
+<map id="RamMonitor::getStats" name="RamMonitor::getStats">
+<area shape="rect" id="node1" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="196,29,343,55"/>
+<area shape="rect" id="node2" href="$dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,29,148,55"/>
+</map>

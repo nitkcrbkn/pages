@@ -1,0 +1,12 @@
+<map id="modules/logic/tick_monitor.hpp" name="modules/logic/tick_monitor.hpp">
+<area shape="rect" id="node1" title="tick(loop)周期のlatencyをヒストグラムで集計しp50/p95/p99を近似するclass" alt="" coords="194,5,321,45"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,93,64,119"/>
+<area shape="rect" id="node3" title=" " alt="" coords="89,93,154,119"/>
+<area shape="rect" id="node4" title=" " alt="" coords="352,167,413,192"/>
+<area shape="rect" id="node5" title=" " alt="" coords="230,93,285,119"/>
+<area shape="rect" id="node6" title=" " alt="" coords="309,93,403,119"/>
+<area shape="rect" id="node7" title=" " alt="" coords="427,93,581,119"/>
+<area shape="rect" id="node8" href="$d5/d60/utils_8h.html" title="Arduino互換関数 + HALラッパー / g++対応" alt="" coords="605,93,712,119"/>
+<area shape="rect" id="node9" title=" " alt="" coords="585,167,645,192"/>
+<area shape="rect" id="node10" title=" " alt="" coords="669,167,734,192"/>
+</map>

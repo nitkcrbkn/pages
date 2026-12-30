@@ -1,0 +1,260 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: modules/platform/ram_monitor.hpp ファイル</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('d2/d10/ram__monitor_8hpp.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#func-members">関数</a> &#124;
+<a href="#var-members">変数</a>  </div>
+  <div class="headertitle"><div class="title">ram_monitor.hpp ファイル</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>RAM使用状況(static/heap/free/stack)を計測するclass  
+<a href="#details">[詳解]</a></p>
+<div class="textblock"><code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d5/d60/utils_8h.html">platform/utils.h</a>&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;Clog/api.hpp&gt;</code><br />
+<code>#include &lt;Clog/util/util_string.hpp&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+ram_monitor.hpp の依存先関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dee/ram__monitor_8hpp__incl.png" border="0" usemap="#amodules_2platform_2ram__monitor_8hpp" alt=""/></div>
+<map name="amodules_2platform_2ram__monitor_8hpp" id="amodules_2platform_2ram__monitor_8hpp">
+<area shape="rect" title="RAM使用状況(static/heap/free/stack)を計測するclass" alt="" coords="177,5,325,45"/>
+<area shape="rect" title=" " alt="" coords="5,93,71,119"/>
+<area shape="rect" title=" " alt="" coords="81,167,142,192"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html" title="Arduino互換関数 + HALラッパー / g++対応" alt="" coords="146,93,253,119"/>
+<area shape="rect" title=" " alt="" coords="277,93,332,119"/>
+<area shape="rect" title=" " alt="" coords="357,93,450,119"/>
+<area shape="rect" title=" " alt="" coords="475,93,628,119"/>
+<area shape="rect" title=" " alt="" coords="168,167,228,192"/>
+<area shape="rect" title=" " alt="" coords="252,167,317,192"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html">RamMonitor</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">RamMonitor::Stats</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">RAM使用状況のスナップショット。単位はすべてバイト。  <a href="../../d7/d0b/structRamMonitor_1_1Stats.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:a68125648bcce70b6bb3aa0be50e99700"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700">_sbrk</a> (ptrdiff_t incr)</td></tr>
+<tr class="separator:a68125648bcce70b6bb3aa0be50e99700"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:a39b5be69aac98eee4c612c15dadb324b"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d10/ram__monitor_8hpp.html#a39b5be69aac98eee4c612c15dadb324b">_sdata</a></td></tr>
+<tr class="separator:a39b5be69aac98eee4c612c15dadb324b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af683e0889cfdbbc2934ca077b243f8e6"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d10/ram__monitor_8hpp.html#af683e0889cfdbbc2934ca077b243f8e6">_end</a></td></tr>
+<tr class="separator:af683e0889cfdbbc2934ca077b243f8e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00a887563f8cd5cd0a4b882b81bbcd34"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d10/ram__monitor_8hpp.html#a00a887563f8cd5cd0a4b882b81bbcd34">_estack</a></td></tr>
+<tr class="separator:a00a887563f8cd5cd0a4b882b81bbcd34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p >RAM使用状況(static/heap/free/stack)を計測するclass </p>
+<p >リンカシンボルと_sbrk/__get_MSPに直接依存する。 </p><dl class="section author"><dt>著者</dt><dd>ren toda </dd></dl>
+</div><h2 class="groupheader">関数詳解</h2>
+<a id="a68125648bcce70b6bb3aa0be50e99700" name="a68125648bcce70b6bb3aa0be50e99700"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68125648bcce70b6bb3aa0be50e99700">&#9670;&#160;</a></span>_sbrk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * _sbrk </td>
+          <td>(</td>
+          <td class="paramtype">ptrdiff_t&#160;</td>
+          <td class="paramname"><em>incr</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d10/ram__monitor_8hpp_a68125648bcce70b6bb3aa0be50e99700_icgraph.png" border="0" usemap="#ad2/d10/ram__monitor_8hpp_a68125648bcce70b6bb3aa0be50e99700_icgraph" alt=""/></div>
+<map name="ad2/d10/ram__monitor_8hpp_a68125648bcce70b6bb3aa0be50e99700_icgraph" id="ad2/d10/ram__monitor_8hpp_a68125648bcce70b6bb3aa0be50e99700_icgraph">
+<area shape="rect" title=" " alt="" coords="640,55,695,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="413,55,592,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="199,5,362,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="196,55,365,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="207,104,354,129"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,104,148,129"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">変数詳解</h2>
+<a id="af683e0889cfdbbc2934ca077b243f8e6" name="af683e0889cfdbbc2934ca077b243f8e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af683e0889cfdbbc2934ca077b243f8e6">&#9670;&#160;</a></span>_end</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t _end</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a00a887563f8cd5cd0a4b882b81bbcd34" name="a00a887563f8cd5cd0a4b882b81bbcd34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00a887563f8cd5cd0a4b882b81bbcd34">&#9670;&#160;</a></span>_estack</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t _estack</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a39b5be69aac98eee4c612c15dadb324b" name="a39b5be69aac98eee4c612c15dadb324b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39b5be69aac98eee4c612c15dadb324b">&#9670;&#160;</a></span>_sdata</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t _sdata</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../dir_e05d7e2b1ecd646af5bb94391405f3b5.html">modules</a></li><li class="navelem"><a class="el" href="../../dir_88aae3d0f25401488c8c6aff1f39c0de.html">platform</a></li><li class="navelem"><a class="el" href="../../d2/d10/ram__monitor_8hpp.html">ram_monitor.hpp</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

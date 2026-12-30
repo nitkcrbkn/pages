@@ -1,4 +1,5 @@
 <map id="LogLite::write_raw" name="LogLite::write_raw">
-<area shape="rect" id="node1" title=" " alt="" coords="153,5,281,31"/>
-<area shape="rect" id="node2" href="$d9/d24/classLogLite.html#acbbb79b43fdb9eee087c8b7ab099e89c" title=" " alt="" coords="5,5,105,31"/>
+<area shape="rect" id="node1" title=" " alt="" coords="196,31,324,56"/>
+<area shape="rect" id="node2" href="$dd/d39/classRamMonitor.html#a6a8e01fbbb581e7aaf47fe035d78331d" title="取得済みのRAM使用状況を出力する" alt="" coords="5,5,148,31"/>
+<area shape="rect" id="node3" href="$d9/d24/classLogLite.html#acbbb79b43fdb9eee087c8b7ab099e89c" title=" " alt="" coords="27,55,127,80"/>
 </map>

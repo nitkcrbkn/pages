@@ -1,0 +1,7 @@
+<map id="RamMonitor::getFreeMin" name="RamMonitor::getFreeMin">
+<area shape="rect" id="node1" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="5,55,168,80"/>
+<area shape="rect" id="node2" href="$dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="217,5,396,31"/>
+<area shape="rect" id="node4" href="$dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="216,55,397,80"/>
+<area shape="rect" id="node5" href="$dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="216,104,397,129"/>
+<area shape="rect" id="node3" href="$d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="445,5,500,31"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="RamMonitor::getFreeNow" name="RamMonitor::getFreeNow">
+<area shape="rect" id="node1" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="5,55,175,80"/>
+<area shape="rect" id="node2" href="$dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="237,5,416,31"/>
+<area shape="rect" id="node4" href="$dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="223,55,431,80"/>
+<area shape="rect" id="node5" href="$dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="236,104,417,129"/>
+<area shape="rect" id="node3" href="$d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="479,5,533,31"/>
+</map>

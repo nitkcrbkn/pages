@@ -1,10 +1,15 @@
 var searchData=
 [
-  ['baseim920sl_0',['BaseIM920sL',['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a8432e03024beca9f356aeef056313be8',1,'IM920sL::BaseIM920sL::BaseIM920sL(UartManager &amp;uartManager, CallBack callback=nullptr)'],['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a6d9220c46979488ef2bb49c179ece4a6',1,'IM920sL::BaseIM920sL::BaseIM920sL(const BaseIM920sL &amp;)=delete'],['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#a06e33db44fba8829eba2eb89d2318a5d',1,'IM920sL::BaseIM920sL::BaseIM920sL(BaseIM920sL &amp;&amp;)=delete']]],
-  ['begin_1',['begin',['../df/d9b/classAMTEncoderExti.html#acd50a1d7eb038c0182cc3df6b2627f37',1,'AMTEncoderExti::begin()'],['../d2/d69/classAS5600.html#a75d44b2bed4cc8e4aa14eb7457f250f9',1,'AS5600::begin()']]],
-  ['brightness_2',['brightness',['../db/d2a/classled_1_1NeoPixelBase.html#a776ca0339b82c0f3d100700b1dc143e5',1,'led::NeoPixelBase']]],
-  ['buffer_3',['buffer',['../db/d2a/classled_1_1NeoPixelBase.html#a6ffb9053e4c514baa28e97c410a06048',1,'led::NeoPixelBase']]],
-  ['buffer_5fsize_4',['buffer_size',['../db/d2a/classled_1_1NeoPixelBase.html#ae1ec21fcc6e744e082bb52b0f8326a34',1,'led::NeoPixelBase']]],
-  ['busy_5',['busy',['../db/d2a/classled_1_1NeoPixelBase.html#ae75603634b6ea2218f9cf90168caff63',1,'led::NeoPixelBase::busy()'],['../d9/db5/classI2CMemTransfer.html#aa09f8baacff00ce401de525f2c364efb',1,'I2CMemTransfer::busy()'],['../dd/d62/classled_1_1SpiLedWriter.html#abf0209bbb2bcfc3c3a03d45a6996f6d3',1,'led::SpiLedWriter::busy()']]],
-  ['bytes_5fper_5fpixel_6',['bytes_per_pixel',['../d9/d83/namespaceled.html#a4e3f9e3d624b42d9de1453a17c5be192',1,'led']]]
+  ['addidreceived_0',['addIdReceived',['../d9/d7c/classCanSystem_1_1CanErrorTracker.html#a936315fb72908b5f0455cb0fcdfb62dc',1,'CanSystem::CanErrorTracker']]],
+  ['addidsend_1',['addIdSend',['../d9/d7c/classCanSystem_1_1CanErrorTracker.html#ae43499956d51725021b59f53a54b2054',1,'CanSystem::CanErrorTracker']]],
+  ['addint32_2',['addInt32',['../db/d69/classAMTEncoderBase.html#ad7a9880f3a6dc1e3a9db9dedcac8cde3',1,'AMTEncoderBase']]],
+  ['addreset_3',['addReset',['../d9/d7c/classCanSystem_1_1CanErrorTracker.html#a588fa9f1eaa89a4b5168171cdaee0504',1,'CanSystem::CanErrorTracker']]],
+  ['agcvalue_4',['agcValue',['../d2/d69/classAS5600.html#a0277e12664e304e0ef2f7b351044edc3',1,'AS5600']]],
+  ['amtencoderbase_5',['AMTEncoderBase',['../db/d69/classAMTEncoderBase.html#a74aa1c4d4d5af730577415060d88e938',1,'AMTEncoderBase']]],
+  ['amtencoderexti_6',['AMTEncoderExti',['../df/d9b/classAMTEncoderExti.html#a9c77ec83882c0d3a1c7e8f6a989af8ff',1,'AMTEncoderExti::AMTEncoderExti(GPIO_Mgr&lt; 3 &gt; &amp;gpio, uint16_t ppr)'],['../df/d9b/classAMTEncoderExti.html#a0de78e4aa71f7e4e8cc5a7e32708ce7c',1,'AMTEncoderExti::AMTEncoderExti(const AMTEncoderExti &amp;)=delete'],['../df/d9b/classAMTEncoderExti.html#aee183937d503c8d7f6943da435e977f8',1,'AMTEncoderExti::AMTEncoderExti(AMTEncoderExti &amp;&amp;)=delete']]],
+  ['angle_7',['angle',['../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7',1,'AMTEncoderBase']]],
+  ['angledeg_8',['angleDeg',['../d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de',1,'AS5600']]],
+  ['anglerad_9',['angleRad',['../d2/d69/classAS5600.html#a035f91f222546f397c87eea570103a7b',1,'AS5600']]],
+  ['apply_10',['apply',['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply(uint32_t bitmap)'],['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply(uint32_t bitmap)']]],
+  ['as5600_11',['AS5600',['../d2/d69/classAS5600.html#ae1b025654f8720f496ecd1aa4b1cbbc1',1,'AS5600']]]
 ];

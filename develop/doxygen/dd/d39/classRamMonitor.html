@@ -1,0 +1,627 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: RamMonitor クラス</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('dd/d39/classRamMonitor.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="#pub-static-methods">静的公開メンバ関数</a> &#124;
+<a href="../../da/d3b/classRamMonitor-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">RamMonitor クラス</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;ram_monitor.hpp&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">Stats</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">RAM使用状況のスナップショット。単位はすべてバイト。  <a href="../../d7/d0b/structRamMonitor_1_1Stats.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a6193ad0b4ab08559b9671556c13f5e3c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a6193ad0b4ab08559b9671556c13f5e3c">RamMonitor</a> (int chRam=-1)</td></tr>
+<tr class="memdesc:a6193ad0b4ab08559b9671556c13f5e3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">RAM監視を初期化する  <a href="../../dd/d39/classRamMonitor.html#a6193ad0b4ab08559b9671556c13f5e3c">[詳解]</a><br /></td></tr>
+<tr class="separator:a6193ad0b4ab08559b9671556c13f5e3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2ddc709f1b0a84dbe2dc2cd1ea0e803"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#ab2ddc709f1b0a84dbe2dc2cd1ea0e803">watermark</a> ()</td></tr>
+<tr class="memdesc:ab2ddc709f1b0a84dbe2dc2cd1ea0e803"><td class="mdescLeft">&#160;</td><td class="mdescRight">stack監視領域を未使用パターンで埋める。setup()の早い段階で一度だけ呼ぶ。  <a href="../../dd/d39/classRamMonitor.html#ab2ddc709f1b0a84dbe2dc2cd1ea0e803">[詳解]</a><br /></td></tr>
+<tr class="separator:ab2ddc709f1b0a84dbe2dc2cd1ea0e803"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ef64dae0f9f3d063c0b75f950a631b6"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6">getFreeMin</a> () const</td></tr>
+<tr class="memdesc:a3ef64dae0f9f3d063c0b75f950a631b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">空きバイト数(stackの過去最大値基準。保証される最小の空き)  <a href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6">[詳解]</a><br /></td></tr>
+<tr class="separator:a3ef64dae0f9f3d063c0b75f950a631b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee6ae7fc4549e3f3f60dd988655d3712"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712">getFreeNow</a> () const</td></tr>
+<tr class="memdesc:aee6ae7fc4549e3f3f60dd988655d3712"><td class="mdescLeft">&#160;</td><td class="mdescRight">空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)  <a href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712">[詳解]</a><br /></td></tr>
+<tr class="separator:aee6ae7fc4549e3f3f60dd988655d3712"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4eeb9dcd6c86fc9175e7d6fa40279a0"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0">getStackUsed</a> () const</td></tr>
+<tr class="memdesc:ae4eeb9dcd6c86fc9175e7d6fa40279a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">これまでの最大stack使用バイト数(canary/watermark走査)  <a href="../../dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0">[詳解]</a><br /></td></tr>
+<tr class="separator:ae4eeb9dcd6c86fc9175e7d6fa40279a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa859a29ca2e967e558ba84f95ac52812"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">Stats</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812">getStats</a> () const</td></tr>
+<tr class="memdesc:aa859a29ca2e967e558ba84f95ac52812"><td class="mdescLeft">&#160;</td><td class="mdescRight">RAM使用状況を動的確保やログ出力を伴わずに取得する  <a href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812">[詳解]</a><br /></td></tr>
+<tr class="separator:aa859a29ca2e967e558ba84f95ac52812"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a5a88fdcda9a61311aaf5d4cfa0283c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c">logRam</a> (bool useLog=false) const</td></tr>
+<tr class="memdesc:a9a5a88fdcda9a61311aaf5d4cfa0283c"><td class="mdescLeft">&#160;</td><td class="mdescRight">現在のRAM使用状況を計測して出力する。  <a href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c">[詳解]</a><br /></td></tr>
+<tr class="separator:a9a5a88fdcda9a61311aaf5d4cfa0283c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a8e01fbbb581e7aaf47fe035d78331d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a6a8e01fbbb581e7aaf47fe035d78331d">logRam</a> (const <a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">Stats</a> &amp;stats, bool useLog=false) const</td></tr>
+<tr class="memdesc:a6a8e01fbbb581e7aaf47fe035d78331d"><td class="mdescLeft">&#160;</td><td class="mdescRight">取得済みのRAM使用状況を出力する  <a href="../../dd/d39/classRamMonitor.html#a6a8e01fbbb581e7aaf47fe035d78331d">[詳解]</a><br /></td></tr>
+<tr class="separator:a6a8e01fbbb581e7aaf47fe035d78331d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静的公開メンバ関数</h2></td></tr>
+<tr class="memitem:a0754919b5153661f550195986c6553fe"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe">getStaticUsed</a> ()</td></tr>
+<tr class="memdesc:a0754919b5153661f550195986c6553fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">静的領域(.data + .bss)の使用バイト数  <a href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe">[詳解]</a><br /></td></tr>
+<tr class="separator:a0754919b5153661f550195986c6553fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a322d7a36f9f005d35a8f3b9778814d04"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04">getHeapUsed</a> ()</td></tr>
+<tr class="memdesc:a322d7a36f9f005d35a8f3b9778814d04"><td class="mdescLeft">&#160;</td><td class="mdescRight">現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。  <a href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04">[詳解]</a><br /></td></tr>
+<tr class="separator:a322d7a36f9f005d35a8f3b9778814d04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80f89076c5ec834922332e4a156a92f8"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8">getStackUsedNow</a> ()</td></tr>
+<tr class="memdesc:a80f89076c5ec834922332e4a156a92f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">呼び出した瞬間の実際のstack使用バイト数(MSP直読み)  <a href="../../dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8">[詳解]</a><br /></td></tr>
+<tr class="separator:a80f89076c5ec834922332e4a156a92f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">構築子と解体子</h2>
+<a id="a6193ad0b4ab08559b9671556c13f5e3c" name="a6193ad0b4ab08559b9671556c13f5e3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6193ad0b4ab08559b9671556c13f5e3c">&#9670;&#160;</a></span>RamMonitor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">RamMonitor::RamMonitor </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>chRam</em> = <code>-1</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>RAM監視を初期化する </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">chRam</td><td>ClogのSTREAM出力先チャンネル。F0では使用しない。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a3ef64dae0f9f3d063c0b75f950a631b6" name="a3ef64dae0f9f3d063c0b75f950a631b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ef64dae0f9f3d063c0b75f950a631b6">&#9670;&#160;</a></span>getFreeMin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t RamMonitor::getFreeMin </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>空きバイト数(stackの過去最大値基準。保証される最小の空き) </p>
+<dl class="section return"><dt>戻り値</dt><dd>空きバイト数 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a3ef64dae0f9f3d063c0b75f950a631b6_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_a3ef64dae0f9f3d063c0b75f950a631b6_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a3ef64dae0f9f3d063c0b75f950a631b6_cgraph" id="add/d39/classRamMonitor_a3ef64dae0f9f3d063c0b75f950a631b6_cgraph">
+<area shape="rect" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="5,55,168,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="217,5,396,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="216,55,397,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="216,104,397,129"/>
+<area shape="rect" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="445,5,500,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aee6ae7fc4549e3f3f60dd988655d3712" name="aee6ae7fc4549e3f3f60dd988655d3712"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee6ae7fc4549e3f3f60dd988655d3712">&#9670;&#160;</a></span>getFreeNow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t RamMonitor::getFreeNow </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き) </p>
+<dl class="section return"><dt>戻り値</dt><dd>空きバイト数 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_aee6ae7fc4549e3f3f60dd988655d3712_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_aee6ae7fc4549e3f3f60dd988655d3712_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_aee6ae7fc4549e3f3f60dd988655d3712_cgraph" id="add/d39/classRamMonitor_aee6ae7fc4549e3f3f60dd988655d3712_cgraph">
+<area shape="rect" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="5,55,175,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="237,5,416,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="223,55,431,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="236,104,417,129"/>
+<area shape="rect" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="479,5,533,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a322d7a36f9f005d35a8f3b9778814d04" name="a322d7a36f9f005d35a8f3b9778814d04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a322d7a36f9f005d35a8f3b9778814d04">&#9670;&#160;</a></span>getHeapUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static uint32_t RamMonitor::getHeapUsed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。 </p>
+<p >free()された領域はNewlibが内部で再利用するため、_sbrk(0)は 「現在生きている確保量」ではなく「過去最大到達点」を表す。 </p><dl class="section return"><dt>戻り値</dt><dd>使用バイト数 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_cgraph" id="add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_cgraph">
+<area shape="rect" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="5,5,184,31"/>
+<area shape="rect" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="232,5,287,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_icgraph" id="add/d39/classRamMonitor_a322d7a36f9f005d35a8f3b9778814d04_icgraph">
+<area shape="rect" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="413,55,592,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="199,5,362,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="196,55,365,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="207,104,354,129"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,104,148,129"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae4eeb9dcd6c86fc9175e7d6fa40279a0" name="ae4eeb9dcd6c86fc9175e7d6fa40279a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4eeb9dcd6c86fc9175e7d6fa40279a0">&#9670;&#160;</a></span>getStackUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t RamMonitor::getStackUsed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>これまでの最大stack使用バイト数(canary/watermark走査) </p>
+<p ><a class="el" href="../../dd/d39/classRamMonitor.html#ab2ddc709f1b0a84dbe2dc2cd1ea0e803" title="stack監視領域を未使用パターンで埋める。setup()の早い段階で一度だけ呼ぶ。">watermark()</a>呼び出し以降の最大到達点であり、現在のstack使用量ではない。 </p><dl class="section return"><dt>戻り値</dt><dd>使用バイト数。watermark()が未呼び出しの場合は0。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_ae4eeb9dcd6c86fc9175e7d6fa40279a0_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_ae4eeb9dcd6c86fc9175e7d6fa40279a0_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_ae4eeb9dcd6c86fc9175e7d6fa40279a0_icgraph" id="add/d39/classRamMonitor_ae4eeb9dcd6c86fc9175e7d6fa40279a0_icgraph">
+<area shape="rect" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="407,31,588,56"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="196,5,359,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="204,55,351,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,55,148,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a80f89076c5ec834922332e4a156a92f8" name="a80f89076c5ec834922332e4a156a92f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80f89076c5ec834922332e4a156a92f8">&#9670;&#160;</a></span>getStackUsedNow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static uint32_t RamMonitor::getStackUsedNow </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>呼び出した瞬間の実際のstack使用バイト数(MSP直読み) </p>
+<p >watermark走査と違い過去の最大値ではなく現在値。両者がズレる場合、 watermark検出側(パターン/走査範囲)を疑う材料になる。 </p><dl class="section return"><dt>戻り値</dt><dd>使用バイト数 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a80f89076c5ec834922332e4a156a92f8_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_a80f89076c5ec834922332e4a156a92f8_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a80f89076c5ec834922332e4a156a92f8_icgraph" id="add/d39/classRamMonitor_a80f89076c5ec834922332e4a156a92f8_icgraph">
+<area shape="rect" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="413,31,621,56"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="196,5,365,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="207,55,354,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,55,148,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0754919b5153661f550195986c6553fe" name="a0754919b5153661f550195986c6553fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0754919b5153661f550195986c6553fe">&#9670;&#160;</a></span>getStaticUsed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static uint32_t RamMonitor::getStaticUsed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>静的領域(.data + .bss)の使用バイト数 </p>
+<dl class="section return"><dt>戻り値</dt><dd>使用バイト数 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a0754919b5153661f550195986c6553fe_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_a0754919b5153661f550195986c6553fe_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a0754919b5153661f550195986c6553fe_icgraph" id="add/d39/classRamMonitor_a0754919b5153661f550195986c6553fe_icgraph">
+<area shape="rect" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="413,55,595,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a3ef64dae0f9f3d063c0b75f950a631b6" title="空きバイト数(stackの過去最大値基準。保証される最小の空き)" alt="" coords="199,5,362,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aee6ae7fc4549e3f3f60dd988655d3712" title="空きバイト数(stackの現在値基準。呼び出した瞬間の実際の空き)" alt="" coords="196,55,365,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="207,104,354,129"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,104,148,129"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa859a29ca2e967e558ba84f95ac52812" name="aa859a29ca2e967e558ba84f95ac52812"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa859a29ca2e967e558ba84f95ac52812">&#9670;&#160;</a></span>getStats()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">Stats</a> RamMonitor::getStats </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>RAM使用状況を動的確保やログ出力を伴わずに取得する </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_cgraph" id="add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_cgraph">
+<area shape="rect" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="5,80,152,105"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="215,5,393,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="213,55,395,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="200,104,408,129"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="213,153,395,179"/>
+<area shape="rect" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="456,5,511,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_icgraph" id="add/d39/classRamMonitor_aa859a29ca2e967e558ba84f95ac52812_icgraph">
+<area shape="rect" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="196,29,343,55"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a9a5a88fdcda9a61311aaf5d4cfa0283c" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,29,148,55"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9a5a88fdcda9a61311aaf5d4cfa0283c" name="a9a5a88fdcda9a61311aaf5d4cfa0283c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a5a88fdcda9a61311aaf5d4cfa0283c">&#9670;&#160;</a></span>logRam() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RamMonitor::logRam </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>useLog</em> = <code>false</code></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>現在のRAM使用状況を計測して出力する。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_cgraph" id="add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_cgraph">
+<area shape="rect" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,80,148,105"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する" alt="" coords="196,80,343,105"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a322d7a36f9f005d35a8f3b9778814d04" title="現在のheap使用バイト数。_sbrk(0)は確保を伴わず現在値のみ返す。" alt="" coords="405,5,584,31"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#ae4eeb9dcd6c86fc9175e7d6fa40279a0" title="これまでの最大stack使用バイト数(canary/watermark走査)" alt="" coords="404,55,585,80"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a80f89076c5ec834922332e4a156a92f8" title="呼び出した瞬間の実際のstack使用バイト数(MSP直読み)" alt="" coords="391,104,599,129"/>
+<area shape="rect" href="../../dd/d39/classRamMonitor.html#a0754919b5153661f550195986c6553fe" title="静的領域(.data + .bss)の使用バイト数" alt="" coords="404,153,585,179"/>
+<area shape="rect" href="../../d2/d10/ram__monitor_8hpp.html#a68125648bcce70b6bb3aa0be50e99700" title=" " alt="" coords="647,5,701,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_icgraph.png" border="0" usemap="#add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_icgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_icgraph" id="add/d39/classRamMonitor_a9a5a88fdcda9a61311aaf5d4cfa0283c_icgraph">
+<area shape="rect" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,29,148,55"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a6a8e01fbbb581e7aaf47fe035d78331d" name="a6a8e01fbbb581e7aaf47fe035d78331d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a8e01fbbb581e7aaf47fe035d78331d">&#9670;&#160;</a></span>logRam() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RamMonitor::logRam </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d7/d0b/structRamMonitor_1_1Stats.html">Stats</a> &amp;&#160;</td>
+          <td class="paramname"><em>stats</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>useLog</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>取得済みのRAM使用状況を出力する </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">stats</td><td><a class="el" href="../../dd/d39/classRamMonitor.html#aa859a29ca2e967e558ba84f95ac52812" title="RAM使用状況を動的確保やログ出力を伴わずに取得する">getStats()</a>で取得したスナップショット。 </td></tr>
+    <tr><td class="paramname">useLog</td><td>ClogではtrueでLOGI()、falseでSTREAM()を使う。F0ではraw出力を使う。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>警告</dt><dd>Clogでの整形はヒープを使うため、その後の計測値に反映される。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/d39/classRamMonitor_a6a8e01fbbb581e7aaf47fe035d78331d_cgraph.png" border="0" usemap="#add/d39/classRamMonitor_a6a8e01fbbb581e7aaf47fe035d78331d_cgraph" alt=""/></div>
+<map name="add/d39/classRamMonitor_a6a8e01fbbb581e7aaf47fe035d78331d_cgraph" id="add/d39/classRamMonitor_a6a8e01fbbb581e7aaf47fe035d78331d_cgraph">
+<area shape="rect" title="取得済みのRAM使用状況を出力する" alt="" coords="5,31,148,56"/>
+<area shape="rect" href="../../d9/d24/classLogLite.html#a25278f5e0ad450877b91a13549ecc20e" title=" " alt="" coords="199,5,321,31"/>
+<area shape="rect" href="../../d9/d24/classLogLite.html#a2e2eb06d1019f092f45297346b0d0e6d" title=" " alt="" coords="196,55,324,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab2ddc709f1b0a84dbe2dc2cd1ea0e803" name="ab2ddc709f1b0a84dbe2dc2cd1ea0e803"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2ddc709f1b0a84dbe2dc2cd1ea0e803">&#9670;&#160;</a></span>watermark()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RamMonitor::watermark </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>stack監視領域を未使用パターンで埋める。setup()の早い段階で一度だけ呼ぶ。 </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>modules/platform/<a class="el" href="../../d2/d10/ram__monitor_8hpp.html">ram_monitor.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../dd/d39/classRamMonitor.html">RamMonitor</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

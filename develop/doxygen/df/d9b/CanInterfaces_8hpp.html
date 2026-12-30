@@ -95,6 +95,7 @@ $(document).ready(function(){initNavTree('df/d9b/CanInterfaces_8hpp.html','../..
 <a href="#namespaces">名前空間</a> &#124;
 <a href="#typedef-members">型定義</a> &#124;
 <a href="#enum-members">列挙型</a> &#124;
+<a href="#func-members">関数</a> &#124;
 <a href="#var-members">変数</a>  </div>
   <div class="headertitle"><div class="title">CanInterfaces.hpp ファイル</div></div>
 </div><!--header-->
@@ -167,6 +168,21 @@ CanInterfaces.hpp の依存先関係図:</div>
  }</td></tr>
 <tr class="memdesc:a16ca96c09065f7d3878b2ceb5a10b52c"><td class="mdescLeft">&#160;</td><td class="mdescRight">CAN(Classic)かFDCANかを表す区分。send()の有効サイズ以外にも 実装が特性を切り替えたい箇所全般で使えるよう汎用名にしてある。  <a href="../../d2/dc4/namespaceCanSystem.html#a16ca96c09065f7d3878b2ceb5a10b52c">[詳解]</a><br /></td></tr>
 <tr class="separator:a16ca96c09065f7d3878b2ceb5a10b52c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d92c7954937248a2e878ae15ee3d9c7"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7">CanSystem::SendFailReason</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a6adf97f83acf6453d4a6a4b1070f3754">CanSystem::None</a>
+, <a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7aa5cffdcd7892a263ff87df5783c0d6b6">CanSystem::InvalidSize</a>
+, <a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7add353567e8118a2b8df4e822e59084ab">CanSystem::NotReady</a>
+, <a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7adc6d686d9f923bb579b89932d1848107">CanSystem::TxFull</a>
+, <br />
+&#160;&#160;<a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a3b210689c89a688539433700251f0628">CanSystem::HalError</a>
+<br />
+ }</td></tr>
+<tr class="separator:a9d92c7954937248a2e878ae15ee3d9c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:a1668088f68b6565deb3eb15dcf5da0f6"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dc4/namespaceCanSystem.html#a1668088f68b6565deb3eb15dcf5da0f6">CanSystem::sendFailReasonName</a> (SendFailReason reason)</td></tr>
+<tr class="separator:a1668088f68b6565deb3eb15dcf5da0f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 変数</h2></td></tr>

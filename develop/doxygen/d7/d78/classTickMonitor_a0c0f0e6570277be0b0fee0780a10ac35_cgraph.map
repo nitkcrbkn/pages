@@ -1,0 +1,4 @@
+<map id="TickMonitor::enableDecay" name="TickMonitor::enableDecay">
+<area shape="rect" id="node1" title="減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する" alt="" coords="5,5,176,31"/>
+<area shape="rect" id="node2" href="$d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="224,5,276,31"/>
+</map>

@@ -87,7 +87,9 @@ var annotated_dup =
     [ "PIDConfig", "dc/df1/structPIDConfig.html", "dc/df1/structPIDConfig" ],
     [ "PIDGain", "d4/d2c/structPIDGain.html", "d4/d2c/structPIDGain" ],
     [ "PIDProfile", "d8/daf/structPIDProfile.html", "d8/daf/structPIDProfile" ],
+    [ "RamMonitor", "dd/d39/classRamMonitor.html", "dd/d39/classRamMonitor" ],
     [ "TelemSender", "d0/dc3/classTelemSender.html", "d0/dc3/classTelemSender" ],
+    [ "TickMonitor", "d7/d78/classTickMonitor.html", "d7/d78/classTickMonitor" ],
     [ "TimerMgr", "d5/db3/classTimerMgr.html", "d5/db3/classTimerMgr" ],
     [ "UartManager", "dd/d1a/classUartManager.html", "dd/d1a/classUartManager" ]
 ];

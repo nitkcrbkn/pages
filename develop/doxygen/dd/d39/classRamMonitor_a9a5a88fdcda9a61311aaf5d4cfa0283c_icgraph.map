@@ -1,0 +1,3 @@
+<map id="RamMonitor::logRam" name="RamMonitor::logRam">
+<area shape="rect" id="node1" title="現在のRAM使用状況を計測して出力する。" alt="" coords="5,29,148,55"/>
+</map>

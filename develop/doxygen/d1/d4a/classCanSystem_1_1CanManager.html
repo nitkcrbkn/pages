@@ -161,6 +161,12 @@ CanSystem::CanManager 連携図</div>
 <tr class="memitem:ab52d8a313660ed401fad419927967fba"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#ab52d8a313660ed401fad419927967fba">send</a> (uint32_t id, uint8_t *data, uint32_t size=8) override</td></tr>
 <tr class="memdesc:ab52d8a313660ed401fad419927967fba"><td class="mdescLeft">&#160;</td><td class="mdescRight">送信する   <a href="../../d1/d4a/classCanSystem_1_1CanManager.html#ab52d8a313660ed401fad419927967fba">[詳解]</a><br /></td></tr>
 <tr class="separator:ab52d8a313660ed401fad419927967fba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f6f405521cec5826b6a2f4a3dfbb59b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7">SendFailReason</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#a5f6f405521cec5826b6a2f4a3dfbb59b">getLastSendFailReason</a> () const</td></tr>
+<tr class="memdesc:a5f6f405521cec5826b6a2f4a3dfbb59b"><td class="mdescLeft">&#160;</td><td class="mdescRight">直近の送信失敗理由を取得する。  <a href="../../d1/d4a/classCanSystem_1_1CanManager.html#a5f6f405521cec5826b6a2f4a3dfbb59b">[詳解]</a><br /></td></tr>
+<tr class="separator:a5f6f405521cec5826b6a2f4a3dfbb59b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9dff7f1c65effd3a2cff246f45d8fad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#ae9dff7f1c65effd3a2cff246f45d8fad">printLastSendFailReason</a> () const</td></tr>
+<tr class="memdesc:ae9dff7f1c65effd3a2cff246f45d8fad"><td class="mdescLeft">&#160;</td><td class="mdescRight">直近の送信失敗理由を警告ログに出力する。  <a href="../../d1/d4a/classCanSystem_1_1CanManager.html#ae9dff7f1c65effd3a2cff246f45d8fad">[詳解]</a><br /></td></tr>
+<tr class="separator:ae9dff7f1c65effd3a2cff246f45d8fad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0cc7c2d4cb7e1830fcbb7bf97a08d0fe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#a0cc7c2d4cb7e1830fcbb7bf97a08d0fe">check_is_error</a> ()</td></tr>
 <tr class="memdesc:a0cc7c2d4cb7e1830fcbb7bf97a08d0fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">error発生時にrestartするかを決める。  <a href="../../d1/d4a/classCanSystem_1_1CanManager.html#a0cc7c2d4cb7e1830fcbb7bf97a08d0fe">[詳解]</a><br /></td></tr>
 <tr class="separator:a0cc7c2d4cb7e1830fcbb7bf97a08d0fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -217,6 +223,8 @@ CanSystem::CanManager 連携図</div>
 <tr class="separator:a4c93c744df6b83398bbc8f1b54fa1eb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba2bc0e3d9ab4f7356327b71afc976f6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#aba2bc0e3d9ab4f7356327b71afc976f6">last_restart</a> = 0</td></tr>
 <tr class="separator:aba2bc0e3d9ab4f7356327b71afc976f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adadff2089b12110cb9f66c552560eb30"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; <a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7">SendFailReason</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#adadff2089b12110cb9f66c552560eb30">lastSendFailReason_</a> {<a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a6adf97f83acf6453d4a6a4b1070f3754">SendFailReason::None</a>}</td></tr>
+<tr class="separator:adadff2089b12110cb9f66c552560eb30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
 <div class="textblock"><p >Classic CAN 管理基底クラス </p>
@@ -353,6 +361,43 @@ false 正常状態 </dd></dl>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5f6f405521cec5826b6a2f4a3dfbb59b" name="a5f6f405521cec5826b6a2f4a3dfbb59b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f6f405521cec5826b6a2f4a3dfbb59b">&#9670;&#160;</a></span>getLastSendFailReason()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7">SendFailReason</a> CanSystem::CanManager::getLastSendFailReason </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>直近の送信失敗理由を取得する。 </p>
+<p >送信に成功した後も、最後に記録した失敗理由を保持する。 </p><dl class="section return"><dt>戻り値</dt><dd>直近の送信失敗理由。失敗履歴がなければ SendFailReason::None。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d1/d4a/classCanSystem_1_1CanManager_a5f6f405521cec5826b6a2f4a3dfbb59b_icgraph.png" border="0" usemap="#ad1/d4a/classCanSystem_1_1CanManager_a5f6f405521cec5826b6a2f4a3dfbb59b_icgraph" alt=""/></div>
+<map name="ad1/d4a/classCanSystem_1_1CanManager_a5f6f405521cec5826b6a2f4a3dfbb59b_icgraph" id="ad1/d4a/classCanSystem_1_1CanManager_a5f6f405521cec5826b6a2f4a3dfbb59b_icgraph">
+<area shape="rect" title="直近の送信失敗理由を取得する。" alt="" coords="228,5,396,45"/>
+<area shape="rect" href="../../d1/d4a/classCanSystem_1_1CanManager.html#ae9dff7f1c65effd3a2cff246f45d8fad" title="直近の送信失敗理由を警告ログに出力する。" alt="" coords="5,5,180,45"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -582,6 +627,44 @@ false 初期化失敗 </dd></dl>
 
 </div>
 </div>
+<a id="ae9dff7f1c65effd3a2cff246f45d8fad" name="ae9dff7f1c65effd3a2cff246f45d8fad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9dff7f1c65effd3a2cff246f45d8fad">&#9670;&#160;</a></span>printLastSendFailReason()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CanSystem::CanManager::printLastSendFailReason </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>直近の送信失敗理由を警告ログに出力する。 </p>
+<p >失敗履歴がある場合に出力する。 </p><dl class="section note"><dt>覚え書き</dt><dd>ISR外から呼び出すこと。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d1/d4a/classCanSystem_1_1CanManager_ae9dff7f1c65effd3a2cff246f45d8fad_cgraph.png" border="0" usemap="#ad1/d4a/classCanSystem_1_1CanManager_ae9dff7f1c65effd3a2cff246f45d8fad_cgraph" alt=""/></div>
+<map name="ad1/d4a/classCanSystem_1_1CanManager_ae9dff7f1c65effd3a2cff246f45d8fad_cgraph" id="ad1/d4a/classCanSystem_1_1CanManager_ae9dff7f1c65effd3a2cff246f45d8fad_cgraph">
+<area shape="rect" title="直近の送信失敗理由を警告ログに出力する。" alt="" coords="5,35,180,75"/>
+<area shape="rect" href="../../d1/d4a/classCanSystem_1_1CanManager.html#a5f6f405521cec5826b6a2f4a3dfbb59b" title="直近の送信失敗理由を取得する。" alt="" coords="255,5,423,45"/>
+<area shape="rect" href="../../d2/dc4/namespaceCanSystem.html#a1668088f68b6565deb3eb15dcf5da0f6" title=" " alt="" coords="228,70,451,95"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a85bd0dde9eb0d5a9833e64d15f067d04" name="a85bd0dde9eb0d5a9833e64d15f067d04"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a85bd0dde9eb0d5a9833e64d15f067d04">&#9670;&#160;</a></span>register_cb()</h2>
 
@@ -770,7 +853,7 @@ false 再初期化失敗 </dd></dl>
 </div><div class="memdoc">
 
 <p>送信する  </p>
-<p >idを指定しない場合はmyStdIdが使用される。また指定した後resetされる。 </p><dl class="params"><dt>引数</dt><dd>
+<p >idを指定しない場合はmyStdIdが使用される。また指定した後resetされる。 ISRから呼ばれうるため失敗時もLOGEは出さない。 </p><dl class="params"><dt>引数</dt><dd>
   <table class="params">
     <tr><td class="paramname">id</td><td>送信 CAN ID </td></tr>
     <tr><td class="paramname">data</td><td>送信データポインタ </td></tr>
@@ -787,10 +870,9 @@ false 送信失敗 </dd></dl>
 <div class="dyncontent">
 <div class="center"><img src="../../d1/d4a/classCanSystem_1_1CanManager_ab52d8a313660ed401fad419927967fba_cgraph.png" border="0" usemap="#ad1/d4a/classCanSystem_1_1CanManager_ab52d8a313660ed401fad419927967fba_cgraph" alt=""/></div>
 <map name="ad1/d4a/classCanSystem_1_1CanManager_ab52d8a313660ed401fad419927967fba_cgraph" id="ad1/d4a/classCanSystem_1_1CanManager_ab52d8a313660ed401fad419927967fba_cgraph">
-<area shape="rect" title="送信する" alt="" coords="5,35,173,75"/>
-<area shape="rect" href="../../d1/d4a/classCanSystem_1_1CanManager.html#afb7fe3d70c341ac94e5e65121f4be815" title="ヘッダを直接指定して送信する" alt="" coords="221,35,389,75"/>
+<area shape="rect" title="送信する" alt="" coords="5,5,173,45"/>
+<area shape="rect" href="../../d1/d4a/classCanSystem_1_1CanManager.html#afb7fe3d70c341ac94e5e65121f4be815" title="ヘッダを直接指定して送信する" alt="" coords="221,5,389,45"/>
 <area shape="rect" href="../../d9/d7c/classCanSystem_1_1CanErrorTracker.html#ae43499956d51725021b59f53a54b2054" title=" " alt="" coords="437,5,627,45"/>
-<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="506,70,558,95"/>
 </map>
 </div>
 
@@ -831,15 +913,14 @@ false 送信失敗 </dd></dl>
 </div><div class="memdoc">
 
 <p>ヘッダを直接指定して送信する </p>
-<p ><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#ab52d8a313660ed401fad419927967fba" title="送信する">send()</a>内部専用。sizeの妥当性はsendFrame()で検証済みである </p>
+<p ><a class="el" href="../../d1/d4a/classCanSystem_1_1CanManager.html#ab52d8a313660ed401fad419927967fba" title="送信する">send()</a>内部専用。sizeの妥当性はsendFrame()で検証済みである。 ISRから呼ばれうるためmillis()依存のビジーウェイトは行わず、 空きmailboxが無ければ即座に失敗を返す。 </p>
 <div class="dynheader">
 呼び出し関係図:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d1/d4a/classCanSystem_1_1CanManager_afb7fe3d70c341ac94e5e65121f4be815_cgraph.png" border="0" usemap="#ad1/d4a/classCanSystem_1_1CanManager_afb7fe3d70c341ac94e5e65121f4be815_cgraph" alt=""/></div>
 <map name="ad1/d4a/classCanSystem_1_1CanManager_afb7fe3d70c341ac94e5e65121f4be815_cgraph" id="ad1/d4a/classCanSystem_1_1CanManager_afb7fe3d70c341ac94e5e65121f4be815_cgraph">
-<area shape="rect" title="ヘッダを直接指定して送信する" alt="" coords="5,35,173,75"/>
+<area shape="rect" title="ヘッダを直接指定して送信する" alt="" coords="5,5,173,45"/>
 <area shape="rect" href="../../d9/d7c/classCanSystem_1_1CanErrorTracker.html#ae43499956d51725021b59f53a54b2054" title=" " alt="" coords="221,5,411,45"/>
-<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="290,70,342,95"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1041,6 +1122,28 @@ false 送信失敗 </dd></dl>
       <table class="memname">
         <tr>
           <td class="memname">int CanSystem::CanManager::last_restart = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adadff2089b12110cb9f66c552560eb30" name="adadff2089b12110cb9f66c552560eb30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adadff2089b12110cb9f66c552560eb30">&#9670;&#160;</a></span>lastSendFailReason_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic&lt;<a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7">SendFailReason</a>&gt; CanSystem::CanManager::lastSendFailReason_ {<a class="el" href="../../d2/dc4/namespaceCanSystem.html#a9d92c7954937248a2e878ae15ee3d9c7a6adf97f83acf6453d4a6a4b1070f3754">SendFailReason::None</a>}</td>
         </tr>
       </table>
   </td>

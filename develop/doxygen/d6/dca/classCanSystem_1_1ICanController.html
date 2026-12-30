@@ -428,7 +428,7 @@ false 再初期化失敗 </dd></dl>
 </div><div class="memdoc">
 
 <p>送信する </p>
-<p >idを指定しない場合はmyStdIdが使用される。また指定した後resetされる。 </p><dl class="params"><dt>引数</dt><dd>
+<p >idを指定しない場合はmyStdIdが使用される。また指定した後resetされる。 ISRから呼ばれうるため失敗時もLOGEは出さない。 </p><dl class="params"><dt>引数</dt><dd>
   <table class="params">
     <tr><td class="paramname">id</td><td>送信 CAN ID </td></tr>
     <tr><td class="paramname">data</td><td>送信データポインタ </td></tr>
