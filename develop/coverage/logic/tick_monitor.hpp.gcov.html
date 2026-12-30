@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-30 08:23:46</td>
+            <td class="headerValue">2026-12-30 08:47:37</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -150,12 +150,12 @@
 <span id="L72"><span class="lineNum">      72</span>                 :             : </span>
 <span id="L73"><span class="lineNum">      73</span>                 :             :     /// 計測済み区間の集計値。</span>
 <span id="L74"><span class="lineNum">      74</span>                 :             :     struct Stats {</span>
-<span id="L75"><span class="lineNum">      75</span>                 :             :         float avg;       ///&lt; 平均時間（µs）。</span>
-<span id="L76"><span class="lineNum">      76</span>                 :             :         uint32_t p50;    ///&lt; 50パーセンタイルの近似値（µs）。</span>
-<span id="L77"><span class="lineNum">      77</span>                 :             :         uint32_t p95;    ///&lt; 95パーセンタイルの近似値（µs）。</span>
-<span id="L78"><span class="lineNum">      78</span>                 :             :         uint32_t p99;    ///&lt; 99パーセンタイルの近似値（µs）。</span>
-<span id="L79"><span class="lineNum">      79</span>                 :             :         float stddev;    ///&lt; 母標準偏差（µs）。</span>
-<span id="L80"><span class="lineNum">      80</span>                 :             :         float overPct;   ///&lt; 計測レンジ上限以上のサンプルの割合（%）。</span>
+<span id="L75"><span class="lineNum">      75</span>                 :             :         float avg;      ///&lt; 平均時間（µs）。</span>
+<span id="L76"><span class="lineNum">      76</span>                 :             :         uint32_t p50;   ///&lt; 50パーセンタイルの近似値（µs）。</span>
+<span id="L77"><span class="lineNum">      77</span>                 :             :         uint32_t p95;   ///&lt; 95パーセンタイルの近似値（µs）。</span>
+<span id="L78"><span class="lineNum">      78</span>                 :             :         uint32_t p99;   ///&lt; 99パーセンタイルの近似値（µs）。</span>
+<span id="L79"><span class="lineNum">      79</span>                 :             :         float stddev;   ///&lt; 母標準偏差（µs）。</span>
+<span id="L80"><span class="lineNum">      80</span>                 :             :         float overPct;  ///&lt; 計測レンジ上限以上のサンプルの割合（%）。</span>
 <span id="L81"><span class="lineNum">      81</span>                 :             :     };</span>
 <span id="L82"><span class="lineNum">      82</span>                 :             : </span>
 <span id="L83"><span class="lineNum">      83</span>                 :             :     /**</span>
@@ -185,224 +185,225 @@
 <span id="L106"><span class="lineNum">     106</span>                 :             :         const Stats s = getStats();</span>
 <span id="L107"><span class="lineNum">     107</span>                 :             :         LOG(&quot;TICK us avg=%lu p50=%lu p95=%lu p99=%lu stddev=%lu over=%lu%%\r\n&quot;,</span>
 <span id="L108"><span class="lineNum">     108</span>                 :             :             formatInteger(s.avg), static_cast&lt;unsigned long&gt;(s.p50),</span>
-<span id="L109"><span class="lineNum">     109</span>                 :             :             static_cast&lt;unsigned long&gt;(s.p95), static_cast&lt;unsigned long&gt;(s.p99),</span>
-<span id="L110"><span class="lineNum">     110</span>                 :             :             formatInteger(s.stddev), formatInteger(s.overPct));</span>
-<span id="L111"><span class="lineNum">     111</span>                 :             :     }</span>
-<span id="L112"><span class="lineNum">     112</span>                 :             : #else</span>
-<span id="L113"><span class="lineNum">     113</span>                 :             :     /**</span>
-<span id="L114"><span class="lineNum">     114</span>                 :             :      * @brief 集計結果を出力する</span>
-<span id="L115"><span class="lineNum">     115</span>                 :             :      * @param useLog false: STREAM(毎回呼び出し向け) / true: LOGI(低頻度向け)</span>
-<span id="L116"><span class="lineNum">     116</span>                 :             :      */</span>
-<span id="L117"><span class="lineNum">     117</span>                 :             :     void logTick(bool useLog = false) {</span>
-<span id="L118"><span class="lineNum">     118</span>                 :             :         Stats s = getStats();</span>
-<span id="L119"><span class="lineNum">     119</span>                 :             :         float target = static_cast&lt;float&gt;(targetUs_);</span>
-<span id="L120"><span class="lineNum">     120</span>                 :             :         float avgPct = target &gt; 0.0f ? 100.0f * s.avg / target : 0.0f;</span>
-<span id="L121"><span class="lineNum">     121</span>                 :             :         float p50Pct =</span>
-<span id="L122"><span class="lineNum">     122</span>                 :             :             target &gt; 0.0f ? 100.0f * static_cast&lt;float&gt;(s.p50) / target : 0.0f;</span>
-<span id="L123"><span class="lineNum">     123</span>                 :             : </span>
-<span id="L124"><span class="lineNum">     124</span>                 :             :         std::string msg = CLog::Utils::cFormat(</span>
-<span id="L125"><span class="lineNum">     125</span>                 :             :             &quot;TICK || avg %c|%.1f%% %s| || p50 %c|%.1f%% %s| || p95 %s || p99 &quot;</span>
-<span id="L126"><span class="lineNum">     126</span>                 :             :             &quot;%s || &quot;</span>
-<span id="L127"><span class="lineNum">     127</span>                 :             :             &quot;stddev %s ||&quot;,</span>
-<span id="L128"><span class="lineNum">     128</span>                 :             :             colorFor(avgPct), avgPct, formatDuration(s.avg).c_str(),</span>
-<span id="L129"><span class="lineNum">     129</span>                 :             :             colorFor(p50Pct), p50Pct,</span>
-<span id="L130"><span class="lineNum">     130</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p50)).c_str(),</span>
-<span id="L131"><span class="lineNum">     131</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p95)).c_str(),</span>
-<span id="L132"><span class="lineNum">     132</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p99)).c_str(),</span>
-<span id="L133"><span class="lineNum">     133</span>                 :             :             formatDuration(s.stddev).c_str());</span>
-<span id="L134"><span class="lineNum">     134</span>                 :             : </span>
-<span id="L135"><span class="lineNum">     135</span>                 :             :         if(useLog) {</span>
-<span id="L136"><span class="lineNum">     136</span>                 :             :             LOGI(&quot;%s&quot;, msg.c_str());</span>
-<span id="L137"><span class="lineNum">     137</span>                 :             :         } else {</span>
-<span id="L138"><span class="lineNum">     138</span>                 :             :             STREAM(chTick_, &quot;%s&quot;, msg.c_str());</span>
-<span id="L139"><span class="lineNum">     139</span>                 :             :         }</span>
-<span id="L140"><span class="lineNum">     140</span>                 :             :     }</span>
-<span id="L141"><span class="lineNum">     141</span>                 :             : #endif</span>
-<span id="L142"><span class="lineNum">     142</span>                 :             : </span>
-<span id="L143"><span class="lineNum">     143</span>                 :             : private:</span>
-<span id="L144"><span class="lineNum">     144</span>                 :             :     /**</span>
-<span id="L145"><span class="lineNum">     145</span>                 :             :      * @brief 非負の統計値の小数部を切り捨ててログ表示用の整数に変換する</span>
-<span id="L146"><span class="lineNum">     146</span>                 :             :      * @param value 変換する統計値。</span>
-<span id="L147"><span class="lineNum">     147</span>                 :             :      * @return 整数値。32ビット符号なし整数の範囲を超える場合はUINT32_MAX。</span>
-<span id="L148"><span class="lineNum">     148</span>                 :             :      */</span>
-<span id="L149"><span class="lineNum">     149</span>                 :             :     static unsigned long formatInteger(float value) {</span>
-<span id="L150"><span class="lineNum">     150</span>                 :             :         return value &gt;= 4294967296.0f ? UINT32_MAX</span>
-<span id="L151"><span class="lineNum">     151</span>                 :             :                                      : static_cast&lt;uint32_t&gt;(value);</span>
-<span id="L152"><span class="lineNum">     152</span>                 :             :     }</span>
-<span id="L153"><span class="lineNum">     153</span>                 :             :     static constexpr float kMinUs = 1.0f;</span>
-<span id="L154"><span class="lineNum">     154</span>                 :             : </span>
-<span id="L155"><span class="lineNum">     155</span>                 :             :     uint32_t targetUs_;</span>
-<span id="L156"><span class="lineNum">     156</span>                 :             :     float maxUs_;</span>
-<span id="L157"><span class="lineNum">     157</span>                 :             :     float logRatio_;</span>
-<span id="L158"><span class="lineNum">     158</span>                 :             :     int chTick_;</span>
-<span id="L159"><span class="lineNum">     159</span>                 :             : </span>
-<span id="L160"><span class="lineNum">     160</span>                 :             :     uint32_t lastUs_ = 0;</span>
-<span id="L161"><span class="lineNum">     161</span>                 :             :     bool hasLast_ = false;</span>
-<span id="L162"><span class="lineNum">     162</span>                 :             :     uint32_t startUs_ = 0;</span>
-<span id="L163"><span class="lineNum">     163</span>                 :             : </span>
-<span id="L164"><span class="lineNum">     164</span>                 :             :     /// floatで持つ(uint32_tだと減衰で切り捨てられ低カウントのbinが即死する</span>
-<span id="L165"><span class="lineNum">     165</span>                 :             :     float bins_[BinCount] = {};</span>
-<span id="L166"><span class="lineNum">     166</span>                 :             :     float overflow_ = 0.0f;</span>
-<span id="L167"><span class="lineNum">     167</span>                 :             : </span>
-<span id="L168"><span class="lineNum">     168</span>                 :             :     /// (sum(x)/sum(x^2)方式は桁落ちしやすいため</span>
-<span id="L169"><span class="lineNum">     169</span>                 :             :     /// Welfordのオンライン分散アルゴリズム</span>
-<span id="L170"><span class="lineNum">     170</span>                 :             :     float statW_ = 0.0f;</span>
-<span id="L171"><span class="lineNum">     171</span>                 :             :     float mean_ = 0.0f;</span>
-<span id="L172"><span class="lineNum">     172</span>                 :             :     float m2_ = 0.0f;  ///&lt; 重み付き二乗偏差の和。variance = m2_ / statW_</span>
-<span id="L173"><span class="lineNum">     173</span>                 :             : </span>
-<span id="L174"><span class="lineNum">     174</span>                 :             :     static constexpr uint32_t kDecayIntervalMs = 100;</span>
-<span id="L175"><span class="lineNum">     175</span>                 :             : </span>
-<span id="L176"><span class="lineNum">     176</span>                 :             :     bool decayEnabled_ = false;</span>
-<span id="L177"><span class="lineNum">     177</span>                 :             :     float decayFactor_ = 1.0f;</span>
-<span id="L178"><span class="lineNum">     178</span>                 :             :     uint32_t lastDecayMs_ = 0;</span>
-<span id="L179"><span class="lineNum">     179</span>                 :             : </span>
-<span id="L180"><span class="lineNum">     180</span>                 :             :     /// 減衰されない生のサンプル数。getStddev()の十分性判定に使う</span>
-<span id="L181"><span class="lineNum">     181</span>                 :             :     uint32_t sampleCount_ = 0;</span>
-<span id="L182"><span class="lineNum">     182</span>                 :             : </span>
-<span id="L183"><span class="lineNum">     183</span>                 :             :     /**</span>
-<span id="L184"><span class="lineNum">     184</span>                 :             :      * @brief 経過時間usを1サンプルとしてヒストグラム/加重統計へ記録する</span>
-<span id="L185"><span class="lineNum">     185</span>                 :             :      * @param us 記録する経過時間(us)</span>
-<span id="L186"><span class="lineNum">     186</span>                 :             :      */</span>
-<span id="L187"><span class="lineNum">     187</span>                 :<span class="tlaGNC">         186 :     void record(uint32_t us) {</span></span>
-<span id="L188"><span class="lineNum">     188</span>                 :<span class="tlaGNC">         186 :         applyDecayIfDue();</span></span>
-<span id="L189"><span class="lineNum">     189</span>                 :             : </span>
-<span id="L190"><span class="lineNum">     190</span>                 :<span class="tlaGNC">         186 :         size_t idx = binIndex(us);</span></span>
-<span id="L191"><span class="lineNum">     191</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 184 times"> + </span>]:<span class="tlaGNC">         186 :         if(idx &gt;= BinCount) {</span></span>
-<span id="L192"><span class="lineNum">     192</span>                 :<span class="tlaGNC">           2 :             overflow_ += 1.0f;</span></span>
-<span id="L193"><span class="lineNum">     193</span>                 :             :         } else {</span>
-<span id="L194"><span class="lineNum">     194</span>                 :<span class="tlaGNC">         184 :             bins_[idx] += 1.0f;</span></span>
-<span id="L195"><span class="lineNum">     195</span>                 :             :         }</span>
-<span id="L196"><span class="lineNum">     196</span>                 :<span class="tlaGNC">         186 :         ++sampleCount_;</span></span>
-<span id="L197"><span class="lineNum">     197</span>                 :             : </span>
-<span id="L198"><span class="lineNum">     198</span>                 :<span class="tlaGNC">         186 :         float x = static_cast&lt;float&gt;(us);</span></span>
-<span id="L199"><span class="lineNum">     199</span>                 :<span class="tlaGNC">         186 :         statW_ += 1.0f;</span></span>
-<span id="L200"><span class="lineNum">     200</span>                 :<span class="tlaGNC">         186 :         float delta = x - mean_;</span></span>
-<span id="L201"><span class="lineNum">     201</span>                 :<span class="tlaGNC">         186 :         mean_ += delta / statW_;</span></span>
-<span id="L202"><span class="lineNum">     202</span>                 :<span class="tlaGNC">         186 :         float delta2 = x - mean_;</span></span>
-<span id="L203"><span class="lineNum">     203</span>                 :<span class="tlaGNC">         186 :         m2_ += delta * delta2;</span></span>
-<span id="L204"><span class="lineNum">     204</span>                 :<span class="tlaGNC">         186 :     }</span></span>
-<span id="L205"><span class="lineNum">     205</span>                 :             : </span>
-<span id="L206"><span class="lineNum">     206</span>                 :             :     /**</span>
-<span id="L207"><span class="lineNum">     207</span>                 :             :      * @brief usを対数binのindexへ変換する。maxUs_以上はBinCount(overflow扱い)を返す</span>
-<span id="L208"><span class="lineNum">     208</span>                 :             :      * @param us 変換対象の経過時間(us)</span>
-<span id="L209"><span class="lineNum">     209</span>                 :             :      * @return 対数bin index。maxUs_以上の場合はBinCount(overflow扱い)</span>
-<span id="L210"><span class="lineNum">     210</span>                 :             :      */</span>
-<span id="L211"><span class="lineNum">     211</span>                 :<span class="tlaGNC">         186 :     size_t binIndex(uint32_t us) const {</span></span>
-<span id="L212"><span class="lineNum">     212</span>                 :<span class="tlaGNC">         186 :         float x = static_cast&lt;float&gt;(us);</span></span>
-<span id="L213"><span class="lineNum">     213</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 185 times"> + </span>]:<span class="tlaGNC">         186 :         if(x &lt; kMinUs) {</span></span>
-<span id="L214"><span class="lineNum">     214</span>                 :<span class="tlaGNC">           1 :             x = kMinUs;</span></span>
-<span id="L215"><span class="lineNum">     215</span>                 :             :         }</span>
-<span id="L216"><span class="lineNum">     216</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 184 times"> + </span>]:<span class="tlaGNC">         186 :         if(x &gt;= maxUs_) {</span></span>
-<span id="L217"><span class="lineNum">     217</span>                 :<span class="tlaGNC">           2 :             return BinCount;</span></span>
-<span id="L218"><span class="lineNum">     218</span>                 :             :         }</span>
-<span id="L219"><span class="lineNum">     219</span>                 :<span class="tlaGNC">         184 :         return static_cast&lt;size_t&gt;(logf(x / kMinUs) / logRatio_);</span></span>
-<span id="L220"><span class="lineNum">     220</span>                 :             :     }</span>
-<span id="L221"><span class="lineNum">     221</span>                 :             : </span>
-<span id="L222"><span class="lineNum">     222</span>                 :             :     /**</span>
-<span id="L223"><span class="lineNum">     223</span>                 :             :      * @brief kDecayIntervalMs毎にヒストグラムと加重統計を減衰させる</span>
-<span id="L224"><span class="lineNum">     224</span>                 :             :      * @details 全ての累積値へ同じfactorを掛けるだけなので、avg/stddevは新サンプルに</span>
-<span id="L225"><span class="lineNum">     225</span>                 :             :      *          応じて滑らかに変化し、リセットのような不連続な段差が出ない。</span>
-<span id="L226"><span class="lineNum">     226</span>                 :             :      *          端数分の経過時間を次回に持ち越すことでドリフトを防ぐ。</span>
-<span id="L227"><span class="lineNum">     227</span>                 :             :      */</span>
-<span id="L228"><span class="lineNum">     228</span>                 :<span class="tlaGNC">         186 :     void applyDecayIfDue() {</span></span>
-<span id="L229"><span class="lineNum">     229</span>         [<span class="tlaGBC" title="Branch 0 was taken 152 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 34 times"> + </span>]:<span class="tlaGNC">         186 :         if(!decayEnabled_) {</span></span>
-<span id="L230"><span class="lineNum">     230</span>                 :<span class="tlaGNC">         152 :             return;</span></span>
-<span id="L231"><span class="lineNum">     231</span>                 :             :         }</span>
-<span id="L232"><span class="lineNum">     232</span>                 :<span class="tlaGNC">          34 :         uint32_t now = millis();</span></span>
-<span id="L233"><span class="lineNum">     233</span>                 :<span class="tlaGNC">          34 :         uint32_t elapsed = now - lastDecayMs_;</span></span>
-<span id="L234"><span class="lineNum">     234</span>                 :<span class="tlaGNC">          34 :         uint32_t steps = elapsed / kDecayIntervalMs;</span></span>
-<span id="L235"><span class="lineNum">     235</span>         [<span class="tlaGBC" title="Branch 0 was taken 31 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          34 :         if(steps == 0) {</span></span>
-<span id="L236"><span class="lineNum">     236</span>                 :<span class="tlaGNC">          31 :             return;</span></span>
-<span id="L237"><span class="lineNum">     237</span>                 :             :         }</span>
-<span id="L238"><span class="lineNum">     238</span>                 :<span class="tlaGNC">           3 :         lastDecayMs_ += steps * kDecayIntervalMs;</span></span>
-<span id="L239"><span class="lineNum">     239</span>                 :             : </span>
-<span id="L240"><span class="lineNum">     240</span>                 :<span class="tlaGNC">           3 :         float factor = powf(decayFactor_, static_cast&lt;float&gt;(steps));</span></span>
-<span id="L241"><span class="lineNum">     241</span>         [<span class="tlaGBC" title="Branch 0 was taken 30 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          33 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
-<span id="L242"><span class="lineNum">     242</span>                 :<span class="tlaGNC">          30 :             bins_[i] *= factor;</span></span>
-<span id="L243"><span class="lineNum">     243</span>                 :             :         }</span>
-<span id="L244"><span class="lineNum">     244</span>                 :<span class="tlaGNC">           3 :         overflow_ *= factor;</span></span>
-<span id="L245"><span class="lineNum">     245</span>                 :             : </span>
-<span id="L246"><span class="lineNum">     246</span>                 :<span class="tlaGNC">           3 :         statW_ *= factor;</span></span>
-<span id="L247"><span class="lineNum">     247</span>                 :<span class="tlaGNC">           3 :         m2_ *= factor;</span></span>
-<span id="L248"><span class="lineNum">     248</span>                 :             :     }</span>
-<span id="L249"><span class="lineNum">     249</span>                 :             : </span>
-<span id="L250"><span class="lineNum">     250</span>                 :             :     /**</span>
-<span id="L251"><span class="lineNum">     251</span>                 :             :      * @brief 加重統計から算出する平均値</span>
-<span id="L252"><span class="lineNum">     252</span>                 :             :      * @return 平均値(us)。サンプル無しの場合は0</span>
-<span id="L253"><span class="lineNum">     253</span>                 :             :      */</span>
-<span id="L254"><span class="lineNum">     254</span>         [<span class="tlaGBC" title="Branch 0 was taken 14 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">          16 :     float getAvg() const { return statW_ &gt; 0.0f ? mean_ : 0.0f; }</span></span>
-<span id="L255"><span class="lineNum">     255</span>                 :             : </span>
-<span id="L256"><span class="lineNum">     256</span>                 :             :     /**</span>
-<span id="L257"><span class="lineNum">     257</span>                 :             :      * @brief 標準偏差。Welfordのオンライン分散(m2_ / statW_)から算出する</span>
-<span id="L258"><span class="lineNum">     258</span>                 :             :      * @return 標準偏差(us)。サンプルが2個未満の場合は0</span>
-<span id="L259"><span class="lineNum">     259</span>                 :             :      */</span>
-<span id="L260"><span class="lineNum">     260</span>                 :<span class="tlaGNC">          16 :     float getStddev() const {</span></span>
-<span id="L261"><span class="lineNum">     261</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 10 times"> + </span>]:<span class="tlaGNC">          16 :         if(sampleCount_ &lt; 2) {</span></span>
-<span id="L262"><span class="lineNum">     262</span>                 :<span class="tlaGNC">           6 :             return 0.0f;</span></span>
-<span id="L263"><span class="lineNum">     263</span>                 :             :         }</span>
-<span id="L264"><span class="lineNum">     264</span>                 :<span class="tlaGNC">          10 :         float variance = m2_ / statW_;</span></span>
-<span id="L265"><span class="lineNum">     265</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">          10 :         return variance &gt; 0.0f ? sqrtf(variance) : 0.0f;</span></span>
-<span id="L266"><span class="lineNum">     266</span>                 :             :     }</span>
-<span id="L267"><span class="lineNum">     267</span>                 :             : </span>
-<span id="L268"><span class="lineNum">     268</span>                 :             : #if !defined(F0)</span>
-<span id="L269"><span class="lineNum">     269</span>                 :             :     /**</span>
-<span id="L270"><span class="lineNum">     270</span>                 :             :      * @brief target比(%)からgreen(&lt;100%)/yellow(&lt;200%)/redを判定する</span>
-<span id="L271"><span class="lineNum">     271</span>                 :             :      * @param pctOfTarget targetに対する比率(%)</span>
-<span id="L272"><span class="lineNum">     272</span>                 :             :      * @return 'g'/'y'/'r' のいずれか</span>
-<span id="L273"><span class="lineNum">     273</span>                 :             :      */</span>
-<span id="L274"><span class="lineNum">     274</span>                 :             :     static char colorFor(float pctOfTarget) {</span>
-<span id="L275"><span class="lineNum">     275</span>                 :             :         return pctOfTarget &lt; 100.0f ? 'g' : (pctOfTarget &lt; 200.0f ? 'y' : 'r');</span>
-<span id="L276"><span class="lineNum">     276</span>                 :             :     }</span>
-<span id="L277"><span class="lineNum">     277</span>                 :             : </span>
-<span id="L278"><span class="lineNum">     278</span>                 :             :     /**</span>
-<span id="L279"><span class="lineNum">     279</span>                 :             :      * @brief us単位の時間をs/ms/usのうち適切な単位で整形する</span>
-<span id="L280"><span class="lineNum">     280</span>                 :             :      * @param us 整形対象の時間(us)</span>
-<span id="L281"><span class="lineNum">     281</span>                 :             :      * @return &quot;1.23ms&quot;のように単位付きで整形された文字列</span>
-<span id="L282"><span class="lineNum">     282</span>                 :             :      */</span>
-<span id="L283"><span class="lineNum">     283</span>                 :             :     static std::string formatDuration(float us) {</span>
-<span id="L284"><span class="lineNum">     284</span>                 :             :         if(us &gt;= 1000000.0f) {</span>
-<span id="L285"><span class="lineNum">     285</span>                 :             :             return CLog::Utils::cFormat(&quot;%.2fs&quot;, us / 1000000.0f);</span>
-<span id="L286"><span class="lineNum">     286</span>                 :             :         }</span>
-<span id="L287"><span class="lineNum">     287</span>                 :             :         if(us &gt;= 1000.0f) {</span>
-<span id="L288"><span class="lineNum">     288</span>                 :             :             return CLog::Utils::cFormat(&quot;%.2fms&quot;, us / 1000.0f);</span>
-<span id="L289"><span class="lineNum">     289</span>                 :             :         }</span>
-<span id="L290"><span class="lineNum">     290</span>                 :             :         return CLog::Utils::cFormat(&quot;%.1fus&quot;, us);</span>
-<span id="L291"><span class="lineNum">     291</span>                 :             :     }</span>
-<span id="L292"><span class="lineNum">     292</span>                 :             : #endif</span>
-<span id="L293"><span class="lineNum">     293</span>                 :             : </span>
-<span id="L294"><span class="lineNum">     294</span>                 :             :     /**</span>
-<span id="L295"><span class="lineNum">     295</span>                 :             :      * @brief 記録済み全サンプル数(overflowを含む)</span>
-<span id="L296"><span class="lineNum">     296</span>                 :             :      * @return 全bin+overflowの合計サンプル数</span>
-<span id="L297"><span class="lineNum">     297</span>                 :             :      */</span>
-<span id="L298"><span class="lineNum">     298</span>                 :<span class="tlaGNC">          58 :     float count() const {</span></span>
-<span id="L299"><span class="lineNum">     299</span>                 :<span class="tlaGNC">          58 :         float total = overflow_;</span></span>
-<span id="L300"><span class="lineNum">     300</span>         [<span class="tlaGBC" title="Branch 0 was taken 1540 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 58 times"> + </span>]:<span class="tlaGNC">        1598 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
-<span id="L301"><span class="lineNum">     301</span>                 :<span class="tlaGNC">        1540 :             total += bins_[i];</span></span>
-<span id="L302"><span class="lineNum">     302</span>                 :             :         }</span>
-<span id="L303"><span class="lineNum">     303</span>                 :<span class="tlaGNC">          58 :         return total;</span></span>
-<span id="L304"><span class="lineNum">     304</span>                 :             :     }</span>
-<span id="L305"><span class="lineNum">     305</span>                 :             : </span>
-<span id="L306"><span class="lineNum">     306</span>                 :             :     /**</span>
-<span id="L307"><span class="lineNum">     307</span>                 :             :      * @brief 累積分布からpercentile値を対数bin単位で近似する</span>
-<span id="L308"><span class="lineNum">     308</span>                 :             :      * @details maxUs_を超えるサンプルはoverflow binの右端(maxUs_)として扱う</span>
-<span id="L309"><span class="lineNum">     309</span>                 :             :      * @param pct 求めるpercentile(0-100)</span>
-<span id="L310"><span class="lineNum">     310</span>                 :             :      * @return 近似されたpercentile値(us)</span>
-<span id="L311"><span class="lineNum">     311</span>                 :             :      */</span>
-<span id="L312"><span class="lineNum">     312</span>                 :<span class="tlaGNC">          42 :     uint32_t percentile(uint32_t pct) const {</span></span>
-<span id="L313"><span class="lineNum">     313</span>                 :<span class="tlaGNC">          42 :         float total = count();</span></span>
-<span id="L314"><span class="lineNum">     314</span>                 :<span class="tlaGNC">          42 :         float threshold = total * static_cast&lt;float&gt;(pct) / 100.0f;</span></span>
-<span id="L315"><span class="lineNum">     315</span>                 :             : </span>
-<span id="L316"><span class="lineNum">     316</span>                 :<span class="tlaGNC">          42 :         float acc = 0.0f;</span></span>
-<span id="L317"><span class="lineNum">     317</span>         [<span class="tlaGBC" title="Branch 0 was taken 543 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">         548 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
-<span id="L318"><span class="lineNum">     318</span>                 :<span class="tlaGNC">         543 :             acc += bins_[i];</span></span>
-<span id="L319"><span class="lineNum">     319</span>         [<span class="tlaGBC" title="Branch 0 was taken 37 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 506 times"> + </span>]:<span class="tlaGNC">         543 :             if(acc &gt;= threshold) {</span></span>
-<span id="L320"><span class="lineNum">     320</span>                 :             :                 return static_cast&lt;uint32_t&gt;(</span>
-<span id="L321"><span class="lineNum">     321</span>                 :<span class="tlaGNC">          37 :                     kMinUs * expf((static_cast&lt;float&gt;(i) + 0.5f) * logRatio_));</span></span>
-<span id="L322"><span class="lineNum">     322</span>                 :             :             }</span>
-<span id="L323"><span class="lineNum">     323</span>                 :             :         }</span>
-<span id="L324"><span class="lineNum">     324</span>                 :<span class="tlaGNC">           5 :         return static_cast&lt;uint32_t&gt;(maxUs_);</span></span>
-<span id="L325"><span class="lineNum">     325</span>                 :             :     }</span>
-<span id="L326"><span class="lineNum">     326</span>                 :             : };</span>
+<span id="L109"><span class="lineNum">     109</span>                 :             :             static_cast&lt;unsigned long&gt;(s.p95),</span>
+<span id="L110"><span class="lineNum">     110</span>                 :             :             static_cast&lt;unsigned long&gt;(s.p99), formatInteger(s.stddev),</span>
+<span id="L111"><span class="lineNum">     111</span>                 :             :             formatInteger(s.overPct));</span>
+<span id="L112"><span class="lineNum">     112</span>                 :             :     }</span>
+<span id="L113"><span class="lineNum">     113</span>                 :             : #else</span>
+<span id="L114"><span class="lineNum">     114</span>                 :             :     /**</span>
+<span id="L115"><span class="lineNum">     115</span>                 :             :      * @brief 集計結果を出力する</span>
+<span id="L116"><span class="lineNum">     116</span>                 :             :      * @param useLog false: STREAM(毎回呼び出し向け) / true: LOGI(低頻度向け)</span>
+<span id="L117"><span class="lineNum">     117</span>                 :             :      */</span>
+<span id="L118"><span class="lineNum">     118</span>                 :             :     void logTick(bool useLog = false) {</span>
+<span id="L119"><span class="lineNum">     119</span>                 :             :         Stats s = getStats();</span>
+<span id="L120"><span class="lineNum">     120</span>                 :             :         float target = static_cast&lt;float&gt;(targetUs_);</span>
+<span id="L121"><span class="lineNum">     121</span>                 :             :         float avgPct = target &gt; 0.0f ? 100.0f * s.avg / target : 0.0f;</span>
+<span id="L122"><span class="lineNum">     122</span>                 :             :         float p50Pct =</span>
+<span id="L123"><span class="lineNum">     123</span>                 :             :             target &gt; 0.0f ? 100.0f * static_cast&lt;float&gt;(s.p50) / target : 0.0f;</span>
+<span id="L124"><span class="lineNum">     124</span>                 :             : </span>
+<span id="L125"><span class="lineNum">     125</span>                 :             :         std::string msg = CLog::Utils::cFormat(</span>
+<span id="L126"><span class="lineNum">     126</span>                 :             :             &quot;TICK || avg %c|%.1f%% %s| || p50 %c|%.1f%% %s| || p95 %s || p99 &quot;</span>
+<span id="L127"><span class="lineNum">     127</span>                 :             :             &quot;%s || &quot;</span>
+<span id="L128"><span class="lineNum">     128</span>                 :             :             &quot;stddev %s ||&quot;,</span>
+<span id="L129"><span class="lineNum">     129</span>                 :             :             colorFor(avgPct), avgPct, formatDuration(s.avg).c_str(),</span>
+<span id="L130"><span class="lineNum">     130</span>                 :             :             colorFor(p50Pct), p50Pct,</span>
+<span id="L131"><span class="lineNum">     131</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p50)).c_str(),</span>
+<span id="L132"><span class="lineNum">     132</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p95)).c_str(),</span>
+<span id="L133"><span class="lineNum">     133</span>                 :             :             formatDuration(static_cast&lt;float&gt;(s.p99)).c_str(),</span>
+<span id="L134"><span class="lineNum">     134</span>                 :             :             formatDuration(s.stddev).c_str());</span>
+<span id="L135"><span class="lineNum">     135</span>                 :             : </span>
+<span id="L136"><span class="lineNum">     136</span>                 :             :         if(useLog) {</span>
+<span id="L137"><span class="lineNum">     137</span>                 :             :             LOGI(&quot;%s&quot;, msg.c_str());</span>
+<span id="L138"><span class="lineNum">     138</span>                 :             :         } else {</span>
+<span id="L139"><span class="lineNum">     139</span>                 :             :             STREAM(chTick_, &quot;%s&quot;, msg.c_str());</span>
+<span id="L140"><span class="lineNum">     140</span>                 :             :         }</span>
+<span id="L141"><span class="lineNum">     141</span>                 :             :     }</span>
+<span id="L142"><span class="lineNum">     142</span>                 :             : #endif</span>
+<span id="L143"><span class="lineNum">     143</span>                 :             : </span>
+<span id="L144"><span class="lineNum">     144</span>                 :             : private:</span>
+<span id="L145"><span class="lineNum">     145</span>                 :             :     /**</span>
+<span id="L146"><span class="lineNum">     146</span>                 :             :      * @brief 非負の統計値の小数部を切り捨ててログ表示用の整数に変換する</span>
+<span id="L147"><span class="lineNum">     147</span>                 :             :      * @param value 変換する統計値。</span>
+<span id="L148"><span class="lineNum">     148</span>                 :             :      * @return 整数値。32ビット符号なし整数の範囲を超える場合はUINT32_MAX。</span>
+<span id="L149"><span class="lineNum">     149</span>                 :             :      */</span>
+<span id="L150"><span class="lineNum">     150</span>                 :             :     static unsigned long formatInteger(float value) {</span>
+<span id="L151"><span class="lineNum">     151</span>                 :             :         return value &gt;= 4294967296.0f ? UINT32_MAX</span>
+<span id="L152"><span class="lineNum">     152</span>                 :             :                                       : static_cast&lt;uint32_t&gt;(value);</span>
+<span id="L153"><span class="lineNum">     153</span>                 :             :     }</span>
+<span id="L154"><span class="lineNum">     154</span>                 :             :     static constexpr float kMinUs = 1.0f;</span>
+<span id="L155"><span class="lineNum">     155</span>                 :             : </span>
+<span id="L156"><span class="lineNum">     156</span>                 :             :     uint32_t targetUs_;</span>
+<span id="L157"><span class="lineNum">     157</span>                 :             :     float maxUs_;</span>
+<span id="L158"><span class="lineNum">     158</span>                 :             :     float logRatio_;</span>
+<span id="L159"><span class="lineNum">     159</span>                 :             :     int chTick_;</span>
+<span id="L160"><span class="lineNum">     160</span>                 :             : </span>
+<span id="L161"><span class="lineNum">     161</span>                 :             :     uint32_t lastUs_ = 0;</span>
+<span id="L162"><span class="lineNum">     162</span>                 :             :     bool hasLast_ = false;</span>
+<span id="L163"><span class="lineNum">     163</span>                 :             :     uint32_t startUs_ = 0;</span>
+<span id="L164"><span class="lineNum">     164</span>                 :             : </span>
+<span id="L165"><span class="lineNum">     165</span>                 :             :     /// floatで持つ(uint32_tだと減衰で切り捨てられ低カウントのbinが即死する</span>
+<span id="L166"><span class="lineNum">     166</span>                 :             :     float bins_[BinCount] = {};</span>
+<span id="L167"><span class="lineNum">     167</span>                 :             :     float overflow_ = 0.0f;</span>
+<span id="L168"><span class="lineNum">     168</span>                 :             : </span>
+<span id="L169"><span class="lineNum">     169</span>                 :             :     /// (sum(x)/sum(x^2)方式は桁落ちしやすいため</span>
+<span id="L170"><span class="lineNum">     170</span>                 :             :     /// Welfordのオンライン分散アルゴリズム</span>
+<span id="L171"><span class="lineNum">     171</span>                 :             :     float statW_ = 0.0f;</span>
+<span id="L172"><span class="lineNum">     172</span>                 :             :     float mean_ = 0.0f;</span>
+<span id="L173"><span class="lineNum">     173</span>                 :             :     float m2_ = 0.0f;  ///&lt; 重み付き二乗偏差の和。variance = m2_ / statW_</span>
+<span id="L174"><span class="lineNum">     174</span>                 :             : </span>
+<span id="L175"><span class="lineNum">     175</span>                 :             :     static constexpr uint32_t kDecayIntervalMs = 100;</span>
+<span id="L176"><span class="lineNum">     176</span>                 :             : </span>
+<span id="L177"><span class="lineNum">     177</span>                 :             :     bool decayEnabled_ = false;</span>
+<span id="L178"><span class="lineNum">     178</span>                 :             :     float decayFactor_ = 1.0f;</span>
+<span id="L179"><span class="lineNum">     179</span>                 :             :     uint32_t lastDecayMs_ = 0;</span>
+<span id="L180"><span class="lineNum">     180</span>                 :             : </span>
+<span id="L181"><span class="lineNum">     181</span>                 :             :     /// 減衰されない生のサンプル数。getStddev()の十分性判定に使う</span>
+<span id="L182"><span class="lineNum">     182</span>                 :             :     uint32_t sampleCount_ = 0;</span>
+<span id="L183"><span class="lineNum">     183</span>                 :             : </span>
+<span id="L184"><span class="lineNum">     184</span>                 :             :     /**</span>
+<span id="L185"><span class="lineNum">     185</span>                 :             :      * @brief 経過時間usを1サンプルとしてヒストグラム/加重統計へ記録する</span>
+<span id="L186"><span class="lineNum">     186</span>                 :             :      * @param us 記録する経過時間(us)</span>
+<span id="L187"><span class="lineNum">     187</span>                 :             :      */</span>
+<span id="L188"><span class="lineNum">     188</span>                 :<span class="tlaGNC">         186 :     void record(uint32_t us) {</span></span>
+<span id="L189"><span class="lineNum">     189</span>                 :<span class="tlaGNC">         186 :         applyDecayIfDue();</span></span>
+<span id="L190"><span class="lineNum">     190</span>                 :             : </span>
+<span id="L191"><span class="lineNum">     191</span>                 :<span class="tlaGNC">         186 :         size_t idx = binIndex(us);</span></span>
+<span id="L192"><span class="lineNum">     192</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 184 times"> + </span>]:<span class="tlaGNC">         186 :         if(idx &gt;= BinCount) {</span></span>
+<span id="L193"><span class="lineNum">     193</span>                 :<span class="tlaGNC">           2 :             overflow_ += 1.0f;</span></span>
+<span id="L194"><span class="lineNum">     194</span>                 :             :         } else {</span>
+<span id="L195"><span class="lineNum">     195</span>                 :<span class="tlaGNC">         184 :             bins_[idx] += 1.0f;</span></span>
+<span id="L196"><span class="lineNum">     196</span>                 :             :         }</span>
+<span id="L197"><span class="lineNum">     197</span>                 :<span class="tlaGNC">         186 :         ++sampleCount_;</span></span>
+<span id="L198"><span class="lineNum">     198</span>                 :             : </span>
+<span id="L199"><span class="lineNum">     199</span>                 :<span class="tlaGNC">         186 :         float x = static_cast&lt;float&gt;(us);</span></span>
+<span id="L200"><span class="lineNum">     200</span>                 :<span class="tlaGNC">         186 :         statW_ += 1.0f;</span></span>
+<span id="L201"><span class="lineNum">     201</span>                 :<span class="tlaGNC">         186 :         float delta = x - mean_;</span></span>
+<span id="L202"><span class="lineNum">     202</span>                 :<span class="tlaGNC">         186 :         mean_ += delta / statW_;</span></span>
+<span id="L203"><span class="lineNum">     203</span>                 :<span class="tlaGNC">         186 :         float delta2 = x - mean_;</span></span>
+<span id="L204"><span class="lineNum">     204</span>                 :<span class="tlaGNC">         186 :         m2_ += delta * delta2;</span></span>
+<span id="L205"><span class="lineNum">     205</span>                 :<span class="tlaGNC">         186 :     }</span></span>
+<span id="L206"><span class="lineNum">     206</span>                 :             : </span>
+<span id="L207"><span class="lineNum">     207</span>                 :             :     /**</span>
+<span id="L208"><span class="lineNum">     208</span>                 :             :      * @brief usを対数binのindexへ変換する。maxUs_以上はBinCount(overflow扱い)を返す</span>
+<span id="L209"><span class="lineNum">     209</span>                 :             :      * @param us 変換対象の経過時間(us)</span>
+<span id="L210"><span class="lineNum">     210</span>                 :             :      * @return 対数bin index。maxUs_以上の場合はBinCount(overflow扱い)</span>
+<span id="L211"><span class="lineNum">     211</span>                 :             :      */</span>
+<span id="L212"><span class="lineNum">     212</span>                 :<span class="tlaGNC">         186 :     size_t binIndex(uint32_t us) const {</span></span>
+<span id="L213"><span class="lineNum">     213</span>                 :<span class="tlaGNC">         186 :         float x = static_cast&lt;float&gt;(us);</span></span>
+<span id="L214"><span class="lineNum">     214</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 185 times"> + </span>]:<span class="tlaGNC">         186 :         if(x &lt; kMinUs) {</span></span>
+<span id="L215"><span class="lineNum">     215</span>                 :<span class="tlaGNC">           1 :             x = kMinUs;</span></span>
+<span id="L216"><span class="lineNum">     216</span>                 :             :         }</span>
+<span id="L217"><span class="lineNum">     217</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 184 times"> + </span>]:<span class="tlaGNC">         186 :         if(x &gt;= maxUs_) {</span></span>
+<span id="L218"><span class="lineNum">     218</span>                 :<span class="tlaGNC">           2 :             return BinCount;</span></span>
+<span id="L219"><span class="lineNum">     219</span>                 :             :         }</span>
+<span id="L220"><span class="lineNum">     220</span>                 :<span class="tlaGNC">         184 :         return static_cast&lt;size_t&gt;(logf(x / kMinUs) / logRatio_);</span></span>
+<span id="L221"><span class="lineNum">     221</span>                 :             :     }</span>
+<span id="L222"><span class="lineNum">     222</span>                 :             : </span>
+<span id="L223"><span class="lineNum">     223</span>                 :             :     /**</span>
+<span id="L224"><span class="lineNum">     224</span>                 :             :      * @brief kDecayIntervalMs毎にヒストグラムと加重統計を減衰させる</span>
+<span id="L225"><span class="lineNum">     225</span>                 :             :      * @details 全ての累積値へ同じfactorを掛けるだけなので、avg/stddevは新サンプルに</span>
+<span id="L226"><span class="lineNum">     226</span>                 :             :      *          応じて滑らかに変化し、リセットのような不連続な段差が出ない。</span>
+<span id="L227"><span class="lineNum">     227</span>                 :             :      *          端数分の経過時間を次回に持ち越すことでドリフトを防ぐ。</span>
+<span id="L228"><span class="lineNum">     228</span>                 :             :      */</span>
+<span id="L229"><span class="lineNum">     229</span>                 :<span class="tlaGNC">         186 :     void applyDecayIfDue() {</span></span>
+<span id="L230"><span class="lineNum">     230</span>         [<span class="tlaGBC" title="Branch 0 was taken 152 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 34 times"> + </span>]:<span class="tlaGNC">         186 :         if(!decayEnabled_) {</span></span>
+<span id="L231"><span class="lineNum">     231</span>                 :<span class="tlaGNC">         152 :             return;</span></span>
+<span id="L232"><span class="lineNum">     232</span>                 :             :         }</span>
+<span id="L233"><span class="lineNum">     233</span>                 :<span class="tlaGNC">          34 :         uint32_t now = millis();</span></span>
+<span id="L234"><span class="lineNum">     234</span>                 :<span class="tlaGNC">          34 :         uint32_t elapsed = now - lastDecayMs_;</span></span>
+<span id="L235"><span class="lineNum">     235</span>                 :<span class="tlaGNC">          34 :         uint32_t steps = elapsed / kDecayIntervalMs;</span></span>
+<span id="L236"><span class="lineNum">     236</span>         [<span class="tlaGBC" title="Branch 0 was taken 31 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          34 :         if(steps == 0) {</span></span>
+<span id="L237"><span class="lineNum">     237</span>                 :<span class="tlaGNC">          31 :             return;</span></span>
+<span id="L238"><span class="lineNum">     238</span>                 :             :         }</span>
+<span id="L239"><span class="lineNum">     239</span>                 :<span class="tlaGNC">           3 :         lastDecayMs_ += steps * kDecayIntervalMs;</span></span>
+<span id="L240"><span class="lineNum">     240</span>                 :             : </span>
+<span id="L241"><span class="lineNum">     241</span>                 :<span class="tlaGNC">           3 :         float factor = powf(decayFactor_, static_cast&lt;float&gt;(steps));</span></span>
+<span id="L242"><span class="lineNum">     242</span>         [<span class="tlaGBC" title="Branch 0 was taken 30 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          33 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
+<span id="L243"><span class="lineNum">     243</span>                 :<span class="tlaGNC">          30 :             bins_[i] *= factor;</span></span>
+<span id="L244"><span class="lineNum">     244</span>                 :             :         }</span>
+<span id="L245"><span class="lineNum">     245</span>                 :<span class="tlaGNC">           3 :         overflow_ *= factor;</span></span>
+<span id="L246"><span class="lineNum">     246</span>                 :             : </span>
+<span id="L247"><span class="lineNum">     247</span>                 :<span class="tlaGNC">           3 :         statW_ *= factor;</span></span>
+<span id="L248"><span class="lineNum">     248</span>                 :<span class="tlaGNC">           3 :         m2_ *= factor;</span></span>
+<span id="L249"><span class="lineNum">     249</span>                 :             :     }</span>
+<span id="L250"><span class="lineNum">     250</span>                 :             : </span>
+<span id="L251"><span class="lineNum">     251</span>                 :             :     /**</span>
+<span id="L252"><span class="lineNum">     252</span>                 :             :      * @brief 加重統計から算出する平均値</span>
+<span id="L253"><span class="lineNum">     253</span>                 :             :      * @return 平均値(us)。サンプル無しの場合は0</span>
+<span id="L254"><span class="lineNum">     254</span>                 :             :      */</span>
+<span id="L255"><span class="lineNum">     255</span>         [<span class="tlaGBC" title="Branch 0 was taken 14 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">          16 :     float getAvg() const { return statW_ &gt; 0.0f ? mean_ : 0.0f; }</span></span>
+<span id="L256"><span class="lineNum">     256</span>                 :             : </span>
+<span id="L257"><span class="lineNum">     257</span>                 :             :     /**</span>
+<span id="L258"><span class="lineNum">     258</span>                 :             :      * @brief 標準偏差。Welfordのオンライン分散(m2_ / statW_)から算出する</span>
+<span id="L259"><span class="lineNum">     259</span>                 :             :      * @return 標準偏差(us)。サンプルが2個未満の場合は0</span>
+<span id="L260"><span class="lineNum">     260</span>                 :             :      */</span>
+<span id="L261"><span class="lineNum">     261</span>                 :<span class="tlaGNC">          16 :     float getStddev() const {</span></span>
+<span id="L262"><span class="lineNum">     262</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 10 times"> + </span>]:<span class="tlaGNC">          16 :         if(sampleCount_ &lt; 2) {</span></span>
+<span id="L263"><span class="lineNum">     263</span>                 :<span class="tlaGNC">           6 :             return 0.0f;</span></span>
+<span id="L264"><span class="lineNum">     264</span>                 :             :         }</span>
+<span id="L265"><span class="lineNum">     265</span>                 :<span class="tlaGNC">          10 :         float variance = m2_ / statW_;</span></span>
+<span id="L266"><span class="lineNum">     266</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">          10 :         return variance &gt; 0.0f ? sqrtf(variance) : 0.0f;</span></span>
+<span id="L267"><span class="lineNum">     267</span>                 :             :     }</span>
+<span id="L268"><span class="lineNum">     268</span>                 :             : </span>
+<span id="L269"><span class="lineNum">     269</span>                 :             : #if !defined(F0)</span>
+<span id="L270"><span class="lineNum">     270</span>                 :             :     /**</span>
+<span id="L271"><span class="lineNum">     271</span>                 :             :      * @brief target比(%)からgreen(&lt;100%)/yellow(&lt;200%)/redを判定する</span>
+<span id="L272"><span class="lineNum">     272</span>                 :             :      * @param pctOfTarget targetに対する比率(%)</span>
+<span id="L273"><span class="lineNum">     273</span>                 :             :      * @return 'g'/'y'/'r' のいずれか</span>
+<span id="L274"><span class="lineNum">     274</span>                 :             :      */</span>
+<span id="L275"><span class="lineNum">     275</span>                 :             :     static char colorFor(float pctOfTarget) {</span>
+<span id="L276"><span class="lineNum">     276</span>                 :             :         return pctOfTarget &lt; 100.0f ? 'g' : (pctOfTarget &lt; 200.0f ? 'y' : 'r');</span>
+<span id="L277"><span class="lineNum">     277</span>                 :             :     }</span>
+<span id="L278"><span class="lineNum">     278</span>                 :             : </span>
+<span id="L279"><span class="lineNum">     279</span>                 :             :     /**</span>
+<span id="L280"><span class="lineNum">     280</span>                 :             :      * @brief us単位の時間をs/ms/usのうち適切な単位で整形する</span>
+<span id="L281"><span class="lineNum">     281</span>                 :             :      * @param us 整形対象の時間(us)</span>
+<span id="L282"><span class="lineNum">     282</span>                 :             :      * @return &quot;1.23ms&quot;のように単位付きで整形された文字列</span>
+<span id="L283"><span class="lineNum">     283</span>                 :             :      */</span>
+<span id="L284"><span class="lineNum">     284</span>                 :             :     static std::string formatDuration(float us) {</span>
+<span id="L285"><span class="lineNum">     285</span>                 :             :         if(us &gt;= 1000000.0f) {</span>
+<span id="L286"><span class="lineNum">     286</span>                 :             :             return CLog::Utils::cFormat(&quot;%.2fs&quot;, us / 1000000.0f);</span>
+<span id="L287"><span class="lineNum">     287</span>                 :             :         }</span>
+<span id="L288"><span class="lineNum">     288</span>                 :             :         if(us &gt;= 1000.0f) {</span>
+<span id="L289"><span class="lineNum">     289</span>                 :             :             return CLog::Utils::cFormat(&quot;%.2fms&quot;, us / 1000.0f);</span>
+<span id="L290"><span class="lineNum">     290</span>                 :             :         }</span>
+<span id="L291"><span class="lineNum">     291</span>                 :             :         return CLog::Utils::cFormat(&quot;%.1fus&quot;, us);</span>
+<span id="L292"><span class="lineNum">     292</span>                 :             :     }</span>
+<span id="L293"><span class="lineNum">     293</span>                 :             : #endif</span>
+<span id="L294"><span class="lineNum">     294</span>                 :             : </span>
+<span id="L295"><span class="lineNum">     295</span>                 :             :     /**</span>
+<span id="L296"><span class="lineNum">     296</span>                 :             :      * @brief 記録済み全サンプル数(overflowを含む)</span>
+<span id="L297"><span class="lineNum">     297</span>                 :             :      * @return 全bin+overflowの合計サンプル数</span>
+<span id="L298"><span class="lineNum">     298</span>                 :             :      */</span>
+<span id="L299"><span class="lineNum">     299</span>                 :<span class="tlaGNC">          58 :     float count() const {</span></span>
+<span id="L300"><span class="lineNum">     300</span>                 :<span class="tlaGNC">          58 :         float total = overflow_;</span></span>
+<span id="L301"><span class="lineNum">     301</span>         [<span class="tlaGBC" title="Branch 0 was taken 1540 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 58 times"> + </span>]:<span class="tlaGNC">        1598 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
+<span id="L302"><span class="lineNum">     302</span>                 :<span class="tlaGNC">        1540 :             total += bins_[i];</span></span>
+<span id="L303"><span class="lineNum">     303</span>                 :             :         }</span>
+<span id="L304"><span class="lineNum">     304</span>                 :<span class="tlaGNC">          58 :         return total;</span></span>
+<span id="L305"><span class="lineNum">     305</span>                 :             :     }</span>
+<span id="L306"><span class="lineNum">     306</span>                 :             : </span>
+<span id="L307"><span class="lineNum">     307</span>                 :             :     /**</span>
+<span id="L308"><span class="lineNum">     308</span>                 :             :      * @brief 累積分布からpercentile値を対数bin単位で近似する</span>
+<span id="L309"><span class="lineNum">     309</span>                 :             :      * @details maxUs_を超えるサンプルはoverflow binの右端(maxUs_)として扱う</span>
+<span id="L310"><span class="lineNum">     310</span>                 :             :      * @param pct 求めるpercentile(0-100)</span>
+<span id="L311"><span class="lineNum">     311</span>                 :             :      * @return 近似されたpercentile値(us)</span>
+<span id="L312"><span class="lineNum">     312</span>                 :             :      */</span>
+<span id="L313"><span class="lineNum">     313</span>                 :<span class="tlaGNC">          42 :     uint32_t percentile(uint32_t pct) const {</span></span>
+<span id="L314"><span class="lineNum">     314</span>                 :<span class="tlaGNC">          42 :         float total = count();</span></span>
+<span id="L315"><span class="lineNum">     315</span>                 :<span class="tlaGNC">          42 :         float threshold = total * static_cast&lt;float&gt;(pct) / 100.0f;</span></span>
+<span id="L316"><span class="lineNum">     316</span>                 :             : </span>
+<span id="L317"><span class="lineNum">     317</span>                 :<span class="tlaGNC">          42 :         float acc = 0.0f;</span></span>
+<span id="L318"><span class="lineNum">     318</span>         [<span class="tlaGBC" title="Branch 0 was taken 543 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">         548 :         for(size_t i = 0; i &lt; BinCount; ++i) {</span></span>
+<span id="L319"><span class="lineNum">     319</span>                 :<span class="tlaGNC">         543 :             acc += bins_[i];</span></span>
+<span id="L320"><span class="lineNum">     320</span>         [<span class="tlaGBC" title="Branch 0 was taken 37 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 506 times"> + </span>]:<span class="tlaGNC">         543 :             if(acc &gt;= threshold) {</span></span>
+<span id="L321"><span class="lineNum">     321</span>                 :             :                 return static_cast&lt;uint32_t&gt;(</span>
+<span id="L322"><span class="lineNum">     322</span>                 :<span class="tlaGNC">          37 :                     kMinUs * expf((static_cast&lt;float&gt;(i) + 0.5f) * logRatio_));</span></span>
+<span id="L323"><span class="lineNum">     323</span>                 :             :             }</span>
+<span id="L324"><span class="lineNum">     324</span>                 :             :         }</span>
+<span id="L325"><span class="lineNum">     325</span>                 :<span class="tlaGNC">           5 :         return static_cast&lt;uint32_t&gt;(maxUs_);</span></span>
+<span id="L326"><span class="lineNum">     326</span>                 :             :     }</span>
+<span id="L327"><span class="lineNum">     327</span>                 :             : };</span>
         </pre>
               </td>
             </tr>
