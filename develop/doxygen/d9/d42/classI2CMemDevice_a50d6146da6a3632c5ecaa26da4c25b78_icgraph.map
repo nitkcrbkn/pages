@@ -1,0 +1,5 @@
+<map id="I2CMemDevice::readStatus" name="I2CMemDevice::readStatus">
+<area shape="rect" id="node1" title="ポーリング読み取りのHALステータスを返す。" alt="" coords="355,5,535,31"/>
+<area shape="rect" id="node2" href="$d9/d42/classI2CMemDevice.html#a49b75eb1d6710ff2755d98aaca3b363a" title="指定レジスタからdata.size()バイトを読み取る。" alt="" coords="164,5,307,31"/>
+<area shape="rect" id="node3" href="$d3/d21/classMPU6050.html#ac6a0f307473b7bc4acc7b5d50e43dc2c" title="加速度・ジャイロデータを読み取る" alt="" coords="5,5,116,31"/>
+</map>

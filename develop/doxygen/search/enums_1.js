@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['canmode_0',['CanMode',['../d2/dc4/namespaceCanSystem.html#a16ca96c09065f7d3878b2ceb5a10b52c',1,'CanSystem']]],
-  ['cantype_1',['CanType',['../d2/dc4/namespaceCanSystem.html#a27a07e12c8a7b910aff764918199a90e',1,'CanSystem']]],
-  ['controllerstate_2',['ControllerState',['../d2/dc4/namespaceCanSystem.html#ab5ffcf81f4e20b71b41cd085734d9f31',1,'CanSystem']]]
+  ['burntarget_0',['BurnTarget',['../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7',1,'AS5600']]],
+  ['buserrorstate_1',['BusErrorState',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8b',1,'CanSystem']]],
+  ['bustype_2',['BusType',['../dc/d65/namespaceproto__can.html#aa0dba0a8211b520aa7abb32d80e435ea',1,'proto_can']]]
 ];

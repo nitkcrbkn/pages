@@ -52,5 +52,8 @@ var searchData=
   ['gradient_49',['gradient',['../d4/d91/classled_1_1LEDTape.html#a972081bd3f43689c92726238ceccc7b2',1,'led::LEDTape']]],
   ['grb_50',['GRB',['../d9/d83/namespaceled.html#aa7cda71b84eb8e87f7a83880d3c5dfd4a50725d49d336ca5507cfcd2a6d2c2f8d',1,'led']]],
   ['grbw_51',['GRBW',['../d9/d83/namespaceled.html#aa7cda71b84eb8e87f7a83880d3c5dfd4aad0989576661243491540080b5213add',1,'led']]],
-  ['green_52',['GREEN',['../de/dd4/namespaceled_1_1colors.html#a9b32293aa735739877e68a2758ef6ba9',1,'led::colors']]]
+  ['green_52',['GREEN',['../de/dd4/namespaceled_1_1colors.html#a9b32293aa735739877e68a2758ef6ba9',1,'led::colors']]],
+  ['gyro_5fx_53',['gyro_x',['../da/dfc/structMPU6050_1_1Data.html#a902539ad5a7aececcc286cafcf2ff332',1,'MPU6050::Data']]],
+  ['gyro_5fy_54',['gyro_y',['../da/dfc/structMPU6050_1_1Data.html#a44f68c33a4a4981622b918ecabd652ea',1,'MPU6050::Data']]],
+  ['gyro_5fz_55',['gyro_z',['../da/dfc/structMPU6050_1_1Data.html#adc7c3c8c928af8db42478aa68793b962',1,'MPU6050::Data']]]
 ];

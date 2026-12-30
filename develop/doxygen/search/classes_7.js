@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['icancontroller_0',['ICanController',['../d6/dca/classCanSystem_1_1ICanController.html',1,'CanSystem']]],
-  ['identry_1',['IdEntry',['../d7/d4f/structCanSystem_1_1IdEntry.html',1,'CanSystem']]]
+  ['i2cmemdevice_0',['I2CMemDevice',['../d9/d42/classI2CMemDevice.html',1,'']]],
+  ['i2cmemtransfer_1',['I2CMemTransfer',['../d9/db5/classI2CMemTransfer.html',1,'']]],
+  ['icancontroller_2',['ICanController',['../d6/dca/classCanSystem_1_1ICanController.html',1,'CanSystem']]],
+  ['identry_3',['IdEntry',['../d7/d4f/structCanSystem_1_1IdEntry.html',1,'CanSystem']]]
 ];

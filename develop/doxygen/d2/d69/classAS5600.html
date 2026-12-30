@@ -1,0 +1,979 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: AS5600 クラス</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('d2/d69/classAS5600.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#pub-types">公開型</a> &#124;
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="#pub-static-attribs">静的公開変数類</a> &#124;
+<a href="../../d9/d5f/classAS5600-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">AS5600 クラス</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>AS5600磁気式絶対値エンコーダドライバ。  
+ <a href="../../d2/d69/classAS5600.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;as5600.h&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d9d/structAS5600_1_1Data.html">Data</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">1回の論理操作でエンコーダから読み取るデータ。  <a href="../../db/d9d/structAS5600_1_1Data.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:a546cd72931ccae8d8aebcbd0621560e7"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7">BurnTarget</a> : uint8_t { <a class="el" href="../../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7a85659209717889535ee062ea3d81d3e4">AnglePersist</a> = 0x80
+, <a class="el" href="../../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7ae2529a645826211fc04fa0e77055bc82">ConfigPersist</a> = 0x40
+ }</td></tr>
+<tr class="memdesc:a546cd72931ccae8d8aebcbd0621560e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">OTP(不揮発領域)への書き込み確定を指示するburnコマンド。  <a href="../../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7">[詳解]</a><br /></td></tr>
+<tr class="separator:a546cd72931ccae8d8aebcbd0621560e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:ae1b025654f8720f496ecd1aa4b1cbbc1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#ae1b025654f8720f496ecd1aa4b1cbbc1">AS5600</a> (I2C_HandleTypeDef &amp;hi2c, uint32_t timeout=<a class="el" href="../../d2/d69/classAS5600.html#aee8b5304a28244adbab6922d5cbf8838">I2C_TIMEOUT_MS</a>)</td></tr>
+<tr class="memdesc:ae1b025654f8720f496ecd1aa4b1cbbc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">AS5600ドライバを構築する。  <a href="../../d2/d69/classAS5600.html#ae1b025654f8720f496ecd1aa4b1cbbc1">[詳解]</a><br /></td></tr>
+<tr class="separator:ae1b025654f8720f496ecd1aa4b1cbbc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75d44b2bed4cc8e4aa14eb7457f250f9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a75d44b2bed4cc8e4aa14eb7457f250f9">begin</a> ()</td></tr>
+<tr class="memdesc:a75d44b2bed4cc8e4aa14eb7457f250f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">STATUSレジスタを読み取り、通信を確認します。  <a href="../../d2/d69/classAS5600.html#a75d44b2bed4cc8e4aa14eb7457f250f9">[詳解]</a><br /></td></tr>
+<tr class="separator:a75d44b2bed4cc8e4aa14eb7457f250f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06c7d7cdb68d9084c3385959c384387f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a06c7d7cdb68d9084c3385959c384387f">isReady</a> ()</td></tr>
+<tr class="memdesc:a06c7d7cdb68d9084c3385959c384387f"><td class="mdescLeft">&#160;</td><td class="mdescRight">デバイスがI2Cアドレスに応答することを確認します。  <a href="../../d2/d69/classAS5600.html#a06c7d7cdb68d9084c3385959c384387f">[詳解]</a><br /></td></tr>
+<tr class="separator:a06c7d7cdb68d9084c3385959c384387f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8549985de334fbbc20fab145a307b4fd"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a8549985de334fbbc20fab145a307b4fd">rawAngle</a> ()</td></tr>
+<tr class="memdesc:a8549985de334fbbc20fab145a307b4fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">生の16ビット角度レジスタを読み取ります。  <a href="../../d2/d69/classAS5600.html#a8549985de334fbbc20fab145a307b4fd">[詳解]</a><br /></td></tr>
+<tr class="separator:a8549985de334fbbc20fab145a307b4fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb4d0aa58e6e9c3f016314105c3f4ac2"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#acb4d0aa58e6e9c3f016314105c3f4ac2">confRaw</a> ()</td></tr>
+<tr class="memdesc:acb4d0aa58e6e9c3f016314105c3f4ac2"><td class="mdescLeft">&#160;</td><td class="mdescRight">CONFレジスタの生値を読み取ります。  <a href="../../d2/d69/classAS5600.html#acb4d0aa58e6e9c3f016314105c3f4ac2">[詳解]</a><br /></td></tr>
+<tr class="separator:acb4d0aa58e6e9c3f016314105c3f4ac2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a851d49d4f3f9079bbc298e34d5713dde"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="../../db/d9d/structAS5600_1_1Data.html">Data</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde">read</a> ()</td></tr>
+<tr class="memdesc:a851d49d4f3f9079bbc298e34d5713dde"><td class="mdescLeft">&#160;</td><td class="mdescRight">磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。  <a href="../../d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde">[詳解]</a><br /></td></tr>
+<tr class="separator:a851d49d4f3f9079bbc298e34d5713dde"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07d55936efe6a4adf244febdec98c9de"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de">angleDeg</a> ()</td></tr>
+<tr class="memdesc:a07d55936efe6a4adf244febdec98c9de"><td class="mdescLeft">&#160;</td><td class="mdescRight">角度を度単位で読み取ります。通常は[0, 360)、反転時は(-360, 0]。  <a href="../../d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de">[詳解]</a><br /></td></tr>
+<tr class="separator:a07d55936efe6a4adf244febdec98c9de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a035f91f222546f397c87eea570103a7b"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a035f91f222546f397c87eea570103a7b">angleRad</a> ()</td></tr>
+<tr class="memdesc:a035f91f222546f397c87eea570103a7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">角度をラジアン単位で読み取ります。  <a href="../../d2/d69/classAS5600.html#a035f91f222546f397c87eea570103a7b">[詳解]</a><br /></td></tr>
+<tr class="separator:a035f91f222546f397c87eea570103a7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a437762e021a11ee87cc393769528f6e1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/d95/structAS5600Status.html">AS5600Status</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a437762e021a11ee87cc393769528f6e1">readStatus</a> ()</td></tr>
+<tr class="memdesc:a437762e021a11ee87cc393769528f6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">STATUSレジスタから磁石状態を読み取る。  <a href="../../d2/d69/classAS5600.html#a437762e021a11ee87cc393769528f6e1">[詳解]</a><br /></td></tr>
+<tr class="separator:a437762e021a11ee87cc393769528f6e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0277e12664e304e0ef2f7b351044edc3"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a0277e12664e304e0ef2f7b351044edc3">agcValue</a> ()</td></tr>
+<tr class="memdesc:a0277e12664e304e0ef2f7b351044edc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">AGCレジスタを読み取ります。  <a href="../../d2/d69/classAS5600.html#a0277e12664e304e0ef2f7b351044edc3">[詳解]</a><br /></td></tr>
+<tr class="separator:a0277e12664e304e0ef2f7b351044edc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c485eb3cd953ddd65b298e626197569"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a2c485eb3cd953ddd65b298e626197569">magnitude</a> ()</td></tr>
+<tr class="memdesc:a2c485eb3cd953ddd65b298e626197569"><td class="mdescLeft">&#160;</td><td class="mdescRight">MAGNITUDEレジスタを読み取ります。  <a href="../../d2/d69/classAS5600.html#a2c485eb3cd953ddd65b298e626197569">[詳解]</a><br /></td></tr>
+<tr class="separator:a2c485eb3cd953ddd65b298e626197569"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8cf5d6ebe58c168d0c4a11b6b7dd988f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a8cf5d6ebe58c168d0c4a11b6b7dd988f">zmco</a> ()</td></tr>
+<tr class="memdesc:a8cf5d6ebe58c168d0c4a11b6b7dd988f"><td class="mdescLeft">&#160;</td><td class="mdescRight">ZMCO(ZPOS/MPOSのOTP書き込み済み回数、最大3)を読み取ります。  <a href="../../d2/d69/classAS5600.html#a8cf5d6ebe58c168d0c4a11b6b7dd988f">[詳解]</a><br /></td></tr>
+<tr class="separator:a8cf5d6ebe58c168d0c4a11b6b7dd988f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b8a3ba3f61e9d45bfada8fcc4cd97e9"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a4b8a3ba3f61e9d45bfada8fcc4cd97e9">zposRaw</a> ()</td></tr>
+<tr class="memdesc:a4b8a3ba3f61e9d45bfada8fcc4cd97e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">ZPOS(開始角度)の生値を読み取ります。  <a href="../../d2/d69/classAS5600.html#a4b8a3ba3f61e9d45bfada8fcc4cd97e9">[詳解]</a><br /></td></tr>
+<tr class="separator:a4b8a3ba3f61e9d45bfada8fcc4cd97e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca1328fe1c61fd1787428ebfa33441aa"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#aca1328fe1c61fd1787428ebfa33441aa">mposRaw</a> ()</td></tr>
+<tr class="memdesc:aca1328fe1c61fd1787428ebfa33441aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">MPOS(終端角度)の生値を読み取ります。  <a href="../../d2/d69/classAS5600.html#aca1328fe1c61fd1787428ebfa33441aa">[詳解]</a><br /></td></tr>
+<tr class="separator:aca1328fe1c61fd1787428ebfa33441aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcf1df606b77ccaa304bac08523c7fd3"><td class="memItemLeft" align="right" valign="top">std::optional&lt; uint16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#abcf1df606b77ccaa304bac08523c7fd3">mangRaw</a> ()</td></tr>
+<tr class="memdesc:abcf1df606b77ccaa304bac08523c7fd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">MANG(最大角度幅設定)の生値を読み取ります。  <a href="../../d2/d69/classAS5600.html#abcf1df606b77ccaa304bac08523c7fd3">[詳解]</a><br /></td></tr>
+<tr class="separator:abcf1df606b77ccaa304bac08523c7fd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee70eea5d3b476db4b12fa9db6702845"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#aee70eea5d3b476db4b12fa9db6702845">invertDirection</a> ()</td></tr>
+<tr class="memdesc:aee70eea5d3b476db4b12fa9db6702845"><td class="mdescLeft">&#160;</td><td class="mdescRight">ソフトウェア上の角度方向を反転します。  <a href="../../d2/d69/classAS5600.html#aee70eea5d3b476db4b12fa9db6702845">[詳解]</a><br /></td></tr>
+<tr class="separator:aee70eea5d3b476db4b12fa9db6702845"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a874e7a24cd3632281289ec8114062540"><td class="memItemLeft" align="right" valign="top">std::optional&lt; float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540">speed</a> ()</td></tr>
+<tr class="memdesc:a874e7a24cd3632281289ec8114062540"><td class="mdescLeft">&#160;</td><td class="mdescRight">角速度を毎秒あたりの度数で計算します。  <a href="../../d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540">[詳解]</a><br /></td></tr>
+<tr class="separator:a874e7a24cd3632281289ec8114062540"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aebc95c494559cc7e9e804484d9d5e90a"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a">rotationDirection</a> ()</td></tr>
+<tr class="memdesc:aebc95c494559cc7e9e804484d9d5e90a"><td class="mdescLeft">&#160;</td><td class="mdescRight">角速度に基づいて回転方向を返します。  <a href="../../d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a">[詳解]</a><br /></td></tr>
+<tr class="separator:aebc95c494559cc7e9e804484d9d5e90a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81c43bf31beb7157c1555f425d1f3192"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a81c43bf31beb7157c1555f425d1f3192">resetSpeed</a> ()</td></tr>
+<tr class="memdesc:a81c43bf31beb7157c1555f425d1f3192"><td class="mdescLeft">&#160;</td><td class="mdescRight">速度計算に使用する前回のサンプルをリセットします。  <a href="../../d2/d69/classAS5600.html#a81c43bf31beb7157c1555f425d1f3192">[詳解]</a><br /></td></tr>
+<tr class="separator:a81c43bf31beb7157c1555f425d1f3192"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8320023354525e282e1aa2f74dbceccb"><td class="memItemLeft" align="right" valign="top">HAL_StatusTypeDef&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a8320023354525e282e1aa2f74dbceccb">lastStatus</a> () const</td></tr>
+<tr class="memdesc:a8320023354525e282e1aa2f74dbceccb"><td class="mdescLeft">&#160;</td><td class="mdescRight">最後に行ったI2C操作のHALステータスコードを返します。  <a href="../../d2/d69/classAS5600.html#a8320023354525e282e1aa2f74dbceccb">[詳解]</a><br /></td></tr>
+<tr class="separator:a8320023354525e282e1aa2f74dbceccb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35142bb6a076b9fc2c9de7c9e644fe65"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a35142bb6a076b9fc2c9de7c9e644fe65">errorCode</a> () const</td></tr>
+<tr class="memdesc:a35142bb6a076b9fc2c9de7c9e644fe65"><td class="mdescLeft">&#160;</td><td class="mdescRight">最後に発生したI2CエラーのHALエラーコードを返します。  <a href="../../d2/d69/classAS5600.html#a35142bb6a076b9fc2c9de7c9e644fe65">[詳解]</a><br /></td></tr>
+<tr class="separator:a35142bb6a076b9fc2c9de7c9e644fe65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a01b3e943112b98c9d41380c95c397e1c"><td class="memItemLeft" align="right" valign="top">static constexpr uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#a01b3e943112b98c9d41380c95c397e1c">I2C_ADDRESS</a> = 0x36</td></tr>
+<tr class="memdesc:a01b3e943112b98c9d41380c95c397e1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">AS5600の固定7ビットI2Cアドレス  <a href="../../d2/d69/classAS5600.html#a01b3e943112b98c9d41380c95c397e1c">[詳解]</a><br /></td></tr>
+<tr class="separator:a01b3e943112b98c9d41380c95c397e1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee8b5304a28244adbab6922d5cbf8838"><td class="memItemLeft" align="right" valign="top">static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html#aee8b5304a28244adbab6922d5cbf8838">I2C_TIMEOUT_MS</a> = 100U</td></tr>
+<tr class="memdesc:aee8b5304a28244adbab6922d5cbf8838"><td class="mdescLeft">&#160;</td><td class="mdescRight">ブロッキングHAL転送の既定タイムアウト[ms]  <a href="../../d2/d69/classAS5600.html#aee8b5304a28244adbab6922d5cbf8838">[詳解]</a><br /></td></tr>
+<tr class="separator:aee8b5304a28244adbab6922d5cbf8838"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p >AS5600磁気式絶対値エンコーダドライバ。 </p>
+<p >I2Cアクセスは保持しているI2CMemDeviceに委譲します。このクラスは センサへのアクセスと計算だけを提供し、表示やログ出力は アプリケーション層で行います。 </p>
+</div><h2 class="groupheader">列挙型メンバ詳解</h2>
+<a id="a546cd72931ccae8d8aebcbd0621560e7" name="a546cd72931ccae8d8aebcbd0621560e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a546cd72931ccae8d8aebcbd0621560e7">&#9670;&#160;</a></span>BurnTarget</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d2/d69/classAS5600.html#a546cd72931ccae8d8aebcbd0621560e7">AS5600::BurnTarget</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>OTP(不揮発領域)への書き込み確定を指示するburnコマンド。 </p>
+<p >AS5600データシート上の固定値。ZPOS/MPOS(角度範囲)用とMANG/CONFIG用で異なる。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">列挙値</th></tr><tr><td class="fieldname"><a id="a546cd72931ccae8d8aebcbd0621560e7a85659209717889535ee062ea3d81d3e4" name="a546cd72931ccae8d8aebcbd0621560e7a85659209717889535ee062ea3d81d3e4"></a>AnglePersist&#160;</td><td class="fielddoc"><p >ZPOS/MPOSを保存 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a546cd72931ccae8d8aebcbd0621560e7ae2529a645826211fc04fa0e77055bc82" name="a546cd72931ccae8d8aebcbd0621560e7ae2529a645826211fc04fa0e77055bc82"></a>ConfigPersist&#160;</td><td class="fielddoc"><p >MANG/CONFIGを保存 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">構築子と解体子</h2>
+<a id="ae1b025654f8720f496ecd1aa4b1cbbc1" name="ae1b025654f8720f496ecd1aa4b1cbbc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1b025654f8720f496ecd1aa4b1cbbc1">&#9670;&#160;</a></span>AS5600()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AS5600::AS5600 </td>
+          <td>(</td>
+          <td class="paramtype">I2C_HandleTypeDef &amp;&#160;</td>
+          <td class="paramname"><em>hi2c</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>timeout</em> = <code><a class="el" href="../../d2/d69/classAS5600.html#aee8b5304a28244adbab6922d5cbf8838">I2C_TIMEOUT_MS</a></code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>AS5600ドライバを構築する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">hi2c</td><td>I2C周辺機器ハンドル </td></tr>
+    <tr><td class="paramname">timeout</td><td>ブロッキングHAL転送のタイムアウト（ミリ秒） </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a0277e12664e304e0ef2f7b351044edc3" name="a0277e12664e304e0ef2f7b351044edc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0277e12664e304e0ef2f7b351044edc3">&#9670;&#160;</a></span>agcValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint8_t &gt; AS5600::agcValue </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>AGCレジスタを読み取ります。 </p>
+
+</div>
+</div>
+<a id="a07d55936efe6a4adf244febdec98c9de" name="a07d55936efe6a4adf244febdec98c9de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07d55936efe6a4adf244febdec98c9de">&#9670;&#160;</a></span>angleDeg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; float &gt; AS5600::angleDeg </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>角度を度単位で読み取ります。通常は[0, 360)、反転時は(-360, 0]。 </p>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a07d55936efe6a4adf244febdec98c9de_icgraph.png" border="0" usemap="#ad2/d69/classAS5600_a07d55936efe6a4adf244febdec98c9de_icgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a07d55936efe6a4adf244febdec98c9de_icgraph" id="ad2/d69/classAS5600_a07d55936efe6a4adf244febdec98c9de_icgraph">
+<area shape="rect" title="角度を度単位で読み取ります。通常は[0, 360)、反転時は(&#45;360, 0]。" alt="" coords="181,5,309,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a035f91f222546f397c87eea570103a7b" title="角度をラジアン単位で読み取ります。" alt="" coords="5,5,133,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a035f91f222546f397c87eea570103a7b" name="a035f91f222546f397c87eea570103a7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a035f91f222546f397c87eea570103a7b">&#9670;&#160;</a></span>angleRad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; float &gt; AS5600::angleRad </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>角度をラジアン単位で読み取ります。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a035f91f222546f397c87eea570103a7b_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_a035f91f222546f397c87eea570103a7b_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a035f91f222546f397c87eea570103a7b_cgraph" id="ad2/d69/classAS5600_a035f91f222546f397c87eea570103a7b_cgraph">
+<area shape="rect" title="角度をラジアン単位で読み取ります。" alt="" coords="5,5,133,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de" title="角度を度単位で読み取ります。通常は[0, 360)、反転時は(&#45;360, 0]。" alt="" coords="181,5,309,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a75d44b2bed4cc8e4aa14eb7457f250f9" name="a75d44b2bed4cc8e4aa14eb7457f250f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75d44b2bed4cc8e4aa14eb7457f250f9">&#9670;&#160;</a></span>begin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool AS5600::begin </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>STATUSレジスタを読み取り、通信を確認します。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a75d44b2bed4cc8e4aa14eb7457f250f9_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_a75d44b2bed4cc8e4aa14eb7457f250f9_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a75d44b2bed4cc8e4aa14eb7457f250f9_cgraph" id="ad2/d69/classAS5600_a75d44b2bed4cc8e4aa14eb7457f250f9_cgraph">
+<area shape="rect" title="STATUSレジスタを読み取り、通信を確認します。" alt="" coords="5,5,111,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a437762e021a11ee87cc393769528f6e1" title="STATUSレジスタから磁石状態を読み取る。" alt="" coords="159,5,296,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="acb4d0aa58e6e9c3f016314105c3f4ac2" name="acb4d0aa58e6e9c3f016314105c3f4ac2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb4d0aa58e6e9c3f016314105c3f4ac2">&#9670;&#160;</a></span>confRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::confRaw </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>CONFレジスタの生値を読み取ります。 </p>
+
+</div>
+</div>
+<a id="a35142bb6a076b9fc2c9de7c9e644fe65" name="a35142bb6a076b9fc2c9de7c9e644fe65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35142bb6a076b9fc2c9de7c9e644fe65">&#9670;&#160;</a></span>errorCode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t AS5600::errorCode </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>最後に発生したI2CエラーのHALエラーコードを返します。 </p>
+
+</div>
+</div>
+<a id="aee70eea5d3b476db4b12fa9db6702845" name="aee70eea5d3b476db4b12fa9db6702845"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee70eea5d3b476db4b12fa9db6702845">&#9670;&#160;</a></span>invertDirection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AS5600::invertDirection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ソフトウェア上の角度方向を反転します。 </p>
+
+</div>
+</div>
+<a id="a06c7d7cdb68d9084c3385959c384387f" name="a06c7d7cdb68d9084c3385959c384387f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06c7d7cdb68d9084c3385959c384387f">&#9670;&#160;</a></span>isReady()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool AS5600::isReady </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>デバイスがI2Cアドレスに応答することを確認します。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a06c7d7cdb68d9084c3385959c384387f_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_a06c7d7cdb68d9084c3385959c384387f_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a06c7d7cdb68d9084c3385959c384387f_cgraph" id="ad2/d69/classAS5600_a06c7d7cdb68d9084c3385959c384387f_cgraph">
+<area shape="rect" title="デバイスがI2Cアドレスに応答することを確認します。" alt="" coords="5,5,125,31"/>
+<area shape="rect" href="../../d9/d42/classI2CMemDevice.html#a8b613f38a7f0450e6daec518d1be7684" title="デバイスの応答を確認する。" alt="" coords="173,5,336,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8320023354525e282e1aa2f74dbceccb" name="a8320023354525e282e1aa2f74dbceccb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8320023354525e282e1aa2f74dbceccb">&#9670;&#160;</a></span>lastStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">HAL_StatusTypeDef AS5600::lastStatus </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>最後に行ったI2C操作のHALステータスコードを返します。 </p>
+
+</div>
+</div>
+<a id="a2c485eb3cd953ddd65b298e626197569" name="a2c485eb3cd953ddd65b298e626197569"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c485eb3cd953ddd65b298e626197569">&#9670;&#160;</a></span>magnitude()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::magnitude </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>MAGNITUDEレジスタを読み取ります。 </p>
+
+</div>
+</div>
+<a id="abcf1df606b77ccaa304bac08523c7fd3" name="abcf1df606b77ccaa304bac08523c7fd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcf1df606b77ccaa304bac08523c7fd3">&#9670;&#160;</a></span>mangRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::mangRaw </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>MANG(最大角度幅設定)の生値を読み取ります。 </p>
+
+</div>
+</div>
+<a id="aca1328fe1c61fd1787428ebfa33441aa" name="aca1328fe1c61fd1787428ebfa33441aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca1328fe1c61fd1787428ebfa33441aa">&#9670;&#160;</a></span>mposRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::mposRaw </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>MPOS(終端角度)の生値を読み取ります。 </p>
+
+</div>
+</div>
+<a id="a8549985de334fbbc20fab145a307b4fd" name="a8549985de334fbbc20fab145a307b4fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8549985de334fbbc20fab145a307b4fd">&#9670;&#160;</a></span>rawAngle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::rawAngle </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>生の16ビット角度レジスタを読み取ります。 </p>
+<dl class="section note"><dt>覚え書き</dt><dd>AS5600の角度データでは下位12ビットを使用します。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a8549985de334fbbc20fab145a307b4fd_icgraph.png" border="0" usemap="#ad2/d69/classAS5600_a8549985de334fbbc20fab145a307b4fd_icgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a8549985de334fbbc20fab145a307b4fd_icgraph" id="ad2/d69/classAS5600_a8549985de334fbbc20fab145a307b4fd_icgraph">
+<area shape="rect" title="生の16ビット角度レジスタを読み取ります。" alt="" coords="152,5,280,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde" title="磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。" alt="" coords="5,5,104,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a851d49d4f3f9079bbc298e34d5713dde" name="a851d49d4f3f9079bbc298e34d5713dde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a851d49d4f3f9079bbc298e34d5713dde">&#9670;&#160;</a></span>read()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="../../db/d9d/structAS5600_1_1Data.html">Data</a> &gt; AS5600::read </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。 </p>
+<p >STATUSとRAW_ANGLEは別々の転送であり、同時刻の値ではありません。 angle_degはraw_angleを度へ換算して方向設定を反映した値です。 ANGLEレジスタを使うangleDeg()とは異なります。失敗時はstd::nullopt。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a851d49d4f3f9079bbc298e34d5713dde_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_a851d49d4f3f9079bbc298e34d5713dde_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a851d49d4f3f9079bbc298e34d5713dde_cgraph" id="ad2/d69/classAS5600_a851d49d4f3f9079bbc298e34d5713dde_cgraph">
+<area shape="rect" title="磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。" alt="" coords="5,31,104,56"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a8549985de334fbbc20fab145a307b4fd" title="生の16ビット角度レジスタを読み取ります。" alt="" coords="157,5,285,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a437762e021a11ee87cc393769528f6e1" title="STATUSレジスタから磁石状態を読み取る。" alt="" coords="152,55,289,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a437762e021a11ee87cc393769528f6e1" name="a437762e021a11ee87cc393769528f6e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a437762e021a11ee87cc393769528f6e1">&#9670;&#160;</a></span>readStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/d95/structAS5600Status.html">AS5600Status</a> AS5600::readStatus </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>STATUSレジスタから磁石状態を読み取る。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>通信に失敗した場合はcommunication_okがfalse </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a437762e021a11ee87cc393769528f6e1_icgraph.png" border="0" usemap="#ad2/d69/classAS5600_a437762e021a11ee87cc393769528f6e1_icgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a437762e021a11ee87cc393769528f6e1_icgraph" id="ad2/d69/classAS5600_a437762e021a11ee87cc393769528f6e1_icgraph">
+<area shape="rect" title="STATUSレジスタから磁石状態を読み取る。" alt="" coords="159,31,296,56"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a75d44b2bed4cc8e4aa14eb7457f250f9" title="STATUSレジスタを読み取り、通信を確認します。" alt="" coords="5,5,111,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde" title="磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。" alt="" coords="9,55,107,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a81c43bf31beb7157c1555f425d1f3192" name="a81c43bf31beb7157c1555f425d1f3192"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81c43bf31beb7157c1555f425d1f3192">&#9670;&#160;</a></span>resetSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AS5600::resetSpeed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>速度計算に使用する前回のサンプルをリセットします。 </p>
+
+</div>
+</div>
+<a id="aebc95c494559cc7e9e804484d9d5e90a" name="aebc95c494559cc7e9e804484d9d5e90a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aebc95c494559cc7e9e804484d9d5e90a">&#9670;&#160;</a></span>rotationDirection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t AS5600::rotationDirection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>角速度に基づいて回転方向を返します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>+1、-1。停止中または無効な場合は0。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_aebc95c494559cc7e9e804484d9d5e90a_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_aebc95c494559cc7e9e804484d9d5e90a_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_aebc95c494559cc7e9e804484d9d5e90a_cgraph" id="ad2/d69/classAS5600_aebc95c494559cc7e9e804484d9d5e90a_cgraph">
+<area shape="rect" title="角速度に基づいて回転方向を返します。" alt="" coords="5,5,173,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="221,5,331,31"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="379,5,431,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a874e7a24cd3632281289ec8114062540" name="a874e7a24cd3632281289ec8114062540"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a874e7a24cd3632281289ec8114062540">&#9670;&#160;</a></span>speed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; float &gt; AS5600::speed </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>角速度を毎秒あたりの度数で計算します。 </p>
+<p >STM32プロジェクトではミリ秒単位の時刻を使用するため、 Arduinoのmicros()ではなくmillis()を使って計算します。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_cgraph.png" border="0" usemap="#ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_cgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_cgraph" id="ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_cgraph">
+<area shape="rect" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="5,5,115,31"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="163,5,215,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_icgraph.png" border="0" usemap="#ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_icgraph" alt=""/></div>
+<map name="ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_icgraph" id="ad2/d69/classAS5600_a874e7a24cd3632281289ec8114062540_icgraph">
+<area shape="rect" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="221,5,331,31"/>
+<area shape="rect" href="../../d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a" title="角速度に基づいて回転方向を返します。" alt="" coords="5,5,173,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8cf5d6ebe58c168d0c4a11b6b7dd988f" name="a8cf5d6ebe58c168d0c4a11b6b7dd988f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cf5d6ebe58c168d0c4a11b6b7dd988f">&#9670;&#160;</a></span>zmco()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint8_t &gt; AS5600::zmco </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ZMCO(ZPOS/MPOSのOTP書き込み済み回数、最大3)を読み取ります。 </p>
+
+</div>
+</div>
+<a id="a4b8a3ba3f61e9d45bfada8fcc4cd97e9" name="a4b8a3ba3f61e9d45bfada8fcc4cd97e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8a3ba3f61e9d45bfada8fcc4cd97e9">&#9670;&#160;</a></span>zposRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; uint16_t &gt; AS5600::zposRaw </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ZPOS(開始角度)の生値を読み取ります。 </p>
+
+</div>
+</div>
+<h2 class="groupheader">メンバ詳解</h2>
+<a id="a01b3e943112b98c9d41380c95c397e1c" name="a01b3e943112b98c9d41380c95c397e1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01b3e943112b98c9d41380c95c397e1c">&#9670;&#160;</a></span>I2C_ADDRESS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint8_t AS5600::I2C_ADDRESS = 0x36</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>AS5600の固定7ビットI2Cアドレス </p>
+
+</div>
+</div>
+<a id="aee8b5304a28244adbab6922d5cbf8838" name="aee8b5304a28244adbab6922d5cbf8838"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee8b5304a28244adbab6922d5cbf8838">&#9670;&#160;</a></span>I2C_TIMEOUT_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint32_t AS5600::I2C_TIMEOUT_MS = 100U</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ブロッキングHAL転送の既定タイムアウト[ms] </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>modules/platform/<a class="el" href="../../d5/db0/as5600_8h.html">as5600.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../d2/d69/classAS5600.html">AS5600</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

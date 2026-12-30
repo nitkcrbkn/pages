@@ -1,0 +1,300 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: modules/platform/as5600.h ファイル</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('d5/db0/as5600_8h.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#enum-members">列挙型</a>  </div>
+  <div class="headertitle"><div class="title">as5600.h ファイル</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>AS5600磁気式絶対値エンコーダのドライバ  
+<a href="#details">[詳解]</a></p>
+<div class="textblock"><code>#include &lt;<a class="el" href="../../d2/dbc/I2C_8h.html">platform/I2C.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d5/d60/utils_8h.html">platform/utils.h</a>&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;optional&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+as5600.h の依存先関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../da/dfb/as5600_8h__incl.png" border="0" usemap="#amodules_2platform_2as5600_8h" alt=""/></div>
+<map name="amodules_2platform_2as5600_8h" id="amodules_2platform_2as5600_8h">
+<area shape="rect" title="AS5600磁気式絶対値エンコーダのドライバ" alt="" coords="541,5,719,31"/>
+<area shape="rect" href="../../d2/dbc/I2C_8h.html" title="8bitレジスタを持つI2Cデバイスと、バッファを所有する割り込み転送" alt="" coords="308,79,411,104"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html" title="Arduino互換関数 + HALラッパー / g++対応" alt="" coords="471,152,578,177"/>
+<area shape="rect" title=" " alt="" coords="585,225,646,251"/>
+<area shape="rect" title=" " alt="" coords="703,79,770,104"/>
+<area shape="rect" title=" " alt="" coords="369,225,429,251"/>
+<area shape="rect" title=" " alt="" coords="247,152,322,177"/>
+<area shape="rect" title=" " alt="" coords="397,152,447,177"/>
+<area shape="rect" title=" " alt="" coords="5,152,71,177"/>
+<area shape="rect" title=" " alt="" coords="95,152,149,177"/>
+<area shape="rect" title=" " alt="" coords="173,152,223,177"/>
+<area shape="rect" title=" " alt="" coords="492,225,557,251"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d95/structAS5600Status.html">AS5600Status</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">readStatus()/read()が返す通信・磁石検出結果。  <a href="../../dd/d95/structAS5600Status.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d69/classAS5600.html">AS5600</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">AS5600磁気式絶対値エンコーダドライバ。  <a href="../../d2/d69/classAS5600.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d9d/structAS5600_1_1Data.html">AS5600::Data</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">1回の論理操作でエンコーダから読み取るデータ。  <a href="../../db/d9d/structAS5600_1_1Data.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+列挙型</h2></td></tr>
+<tr class="memitem:af3b5995d5940e68cc060207cd4495147"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147">AS5600Register</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147a3a558e2bf4185d8233339e507aca89b0">Zmco</a> = 0x00
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147a854a1ac2377b1e6a85bdbc972946034f">ZposH</a> = 0x01
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147a76ae0c8e1c067083de85c540bc01afad">MposH</a> = 0x03
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147a658c681538927803e46b06c4a6e6e036">MangH</a> = 0x05
+, <br />
+&#160;&#160;<a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147ad43c0bbf19b315ceafba30980fe6ed47">ConfH</a> = 0x07
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147aec53a8c4f07baed5d8825072c89799be">Status</a> = 0x0B
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147ad7910e21b236b6caebf6468262d560ad">RawAngleH</a> = 0x0C
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147afae50b820b674958e629c0dfef542971">AngleH</a> = 0x0E
+, <br />
+&#160;&#160;<a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147ade3f552361141d244a2c4a83cb85a181">Agc</a> = 0x1A
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147aa05b1d58f3888a43826ba77a4dab904f">MagnitudeH</a> = 0x1B
+, <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147a11635778f116ce6922f6068638a39028">Burn</a> = 0xFF
+<br />
+ }</td></tr>
+<tr class="memdesc:af3b5995d5940e68cc060207cd4495147"><td class="mdescLeft">&#160;</td><td class="mdescRight">AS5600のレジスタアドレス一覧。  <a href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147">[詳解]</a><br /></td></tr>
+<tr class="separator:af3b5995d5940e68cc060207cd4495147"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab6750da3a439086e124e15289041b5da"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5da">AS5600StatusBit</a> : uint8_t { <a class="el" href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5daabeeadc4016036fcc89d19c3ce694a408">MagnetDetected</a> = 0x20
+, <a class="el" href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5daacab03ae5dbcb26cff243164f86a34294">TooWeak</a> = 0x10
+, <a class="el" href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5daa98e24cfecc4f1bce80cbbe7ab4c78ffd">TooStrong</a> = 0x08
+ }</td></tr>
+<tr class="memdesc:ab6750da3a439086e124e15289041b5da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Statusレジスタの中身を表すビットフラグ。  <a href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5da">[詳解]</a><br /></td></tr>
+<tr class="separator:ab6750da3a439086e124e15289041b5da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a853ef555b11ef5d8076e475f0f448ed9"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9">AS5600MagnetState</a> : uint8_t { <a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9a89acdd9dd12871d1de93c9828c302097">NotDetected</a>
+, <a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9a495ede3d060199c507c8708600b51784">Detected</a>
+, <a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9acab03ae5dbcb26cff243164f86a34294">TooWeak</a>
+, <a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9a98e24cfecc4f1bce80cbbe7ab4c78ffd">TooStrong</a>
+ }</td></tr>
+<tr class="memdesc:a853ef555b11ef5d8076e475f0f448ed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Statusレジスタのビットを解釈した、排他的な磁石検出状態。  <a href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9">[詳解]</a><br /></td></tr>
+<tr class="separator:a853ef555b11ef5d8076e475f0f448ed9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p >AS5600磁気式絶対値エンコーダのドライバ </p>
+<dl class="section author"><dt>著者</dt><dd>Toda Ren </dd></dl>
+</div><h2 class="groupheader">列挙型詳解</h2>
+<a id="a853ef555b11ef5d8076e475f0f448ed9" name="a853ef555b11ef5d8076e475f0f448ed9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a853ef555b11ef5d8076e475f0f448ed9">&#9670;&#160;</a></span>AS5600MagnetState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9">AS5600MagnetState</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Statusレジスタのビットを解釈した、排他的な磁石検出状態。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">列挙値</th></tr><tr><td class="fieldname"><a id="a853ef555b11ef5d8076e475f0f448ed9a89acdd9dd12871d1de93c9828c302097" name="a853ef555b11ef5d8076e475f0f448ed9a89acdd9dd12871d1de93c9828c302097"></a>NotDetected&#160;</td><td class="fielddoc"><p >磁石を検出しない </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a853ef555b11ef5d8076e475f0f448ed9a495ede3d060199c507c8708600b51784" name="a853ef555b11ef5d8076e475f0f448ed9a495ede3d060199c507c8708600b51784"></a>Detected&#160;</td><td class="fielddoc"><p >磁石を検出した </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a853ef555b11ef5d8076e475f0f448ed9acab03ae5dbcb26cff243164f86a34294" name="a853ef555b11ef5d8076e475f0f448ed9acab03ae5dbcb26cff243164f86a34294"></a>TooWeak&#160;</td><td class="fielddoc"><p >磁場が弱すぎる </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a853ef555b11ef5d8076e475f0f448ed9a98e24cfecc4f1bce80cbbe7ab4c78ffd" name="a853ef555b11ef5d8076e475f0f448ed9a98e24cfecc4f1bce80cbbe7ab4c78ffd"></a>TooStrong&#160;</td><td class="fielddoc"><p >磁場が強すぎる </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="af3b5995d5940e68cc060207cd4495147" name="af3b5995d5940e68cc060207cd4495147"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3b5995d5940e68cc060207cd4495147">&#9670;&#160;</a></span>AS5600Register</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d5/db0/as5600_8h.html#af3b5995d5940e68cc060207cd4495147">AS5600Register</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>AS5600のレジスタアドレス一覧。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">列挙値</th></tr><tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147a3a558e2bf4185d8233339e507aca89b0" name="af3b5995d5940e68cc060207cd4495147a3a558e2bf4185d8233339e507aca89b0"></a>Zmco&#160;</td><td class="fielddoc"><p >ZPOS/MPOSのOTP書き込み済み回数(0〜3) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147a854a1ac2377b1e6a85bdbc972946034f" name="af3b5995d5940e68cc060207cd4495147a854a1ac2377b1e6a85bdbc972946034f"></a>ZposH&#160;</td><td class="fielddoc"><p >ZPOS(開始角度)、下位は+1(ZposL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147a76ae0c8e1c067083de85c540bc01afad" name="af3b5995d5940e68cc060207cd4495147a76ae0c8e1c067083de85c540bc01afad"></a>MposH&#160;</td><td class="fielddoc"><p >MPOS(終端角度)、下位は+1(MposL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147a658c681538927803e46b06c4a6e6e036" name="af3b5995d5940e68cc060207cd4495147a658c681538927803e46b06c4a6e6e036"></a>MangH&#160;</td><td class="fielddoc"><p >最大角度幅設定、下位は+1(MangL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147ad43c0bbf19b315ceafba30980fe6ed47" name="af3b5995d5940e68cc060207cd4495147ad43c0bbf19b315ceafba30980fe6ed47"></a>ConfH&#160;</td><td class="fielddoc"><p >コンフィグレジスタ、下位は+1(ConfL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147aec53a8c4f07baed5d8825072c89799be" name="af3b5995d5940e68cc060207cd4495147aec53a8c4f07baed5d8825072c89799be"></a>Status&#160;</td><td class="fielddoc"><p >磁石検出状態(AS5600StatusBit参照) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147ad7910e21b236b6caebf6468262d560ad" name="af3b5995d5940e68cc060207cd4495147ad7910e21b236b6caebf6468262d560ad"></a>RawAngleH&#160;</td><td class="fielddoc"><p >生角度値(フィルタ前)、下位は+1(RawAngleL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147afae50b820b674958e629c0dfef542971" name="af3b5995d5940e68cc060207cd4495147afae50b820b674958e629c0dfef542971"></a>AngleH&#160;</td><td class="fielddoc"><p >角度値(フィルタ後)、下位は+1(AngleL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147ade3f552361141d244a2c4a83cb85a181" name="af3b5995d5940e68cc060207cd4495147ade3f552361141d244a2c4a83cb85a181"></a>Agc&#160;</td><td class="fielddoc"><p >自動ゲイン制御値 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147aa05b1d58f3888a43826ba77a4dab904f" name="af3b5995d5940e68cc060207cd4495147aa05b1d58f3888a43826ba77a4dab904f"></a>MagnitudeH&#160;</td><td class="fielddoc"><p >磁場強度、下位は+1(MagnitudeL) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af3b5995d5940e68cc060207cd4495147a11635778f116ce6922f6068638a39028" name="af3b5995d5940e68cc060207cd4495147a11635778f116ce6922f6068638a39028"></a>Burn&#160;</td><td class="fielddoc"><p >OTP書き込み確定コマンド </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ab6750da3a439086e124e15289041b5da" name="ab6750da3a439086e124e15289041b5da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6750da3a439086e124e15289041b5da">&#9670;&#160;</a></span>AS5600StatusBit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="../../d5/db0/as5600_8h.html#ab6750da3a439086e124e15289041b5da">AS5600StatusBit</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Statusレジスタの中身を表すビットフラグ。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">列挙値</th></tr><tr><td class="fieldname"><a id="ab6750da3a439086e124e15289041b5daabeeadc4016036fcc89d19c3ce694a408" name="ab6750da3a439086e124e15289041b5daabeeadc4016036fcc89d19c3ce694a408"></a>MagnetDetected&#160;</td><td class="fielddoc"><p >MD: 磁石を検出 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab6750da3a439086e124e15289041b5daacab03ae5dbcb26cff243164f86a34294" name="ab6750da3a439086e124e15289041b5daacab03ae5dbcb26cff243164f86a34294"></a>TooWeak&#160;</td><td class="fielddoc"><p >ML: 磁場が弱すぎる </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab6750da3a439086e124e15289041b5daa98e24cfecc4f1bce80cbbe7ab4c78ffd" name="ab6750da3a439086e124e15289041b5daa98e24cfecc4f1bce80cbbe7ab4c78ffd"></a>TooStrong&#160;</td><td class="fielddoc"><p >MH: 磁場が強すぎる </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../dir_e05d7e2b1ecd646af5bb94391405f3b5.html">modules</a></li><li class="navelem"><a class="el" href="../../dir_88aae3d0f25401488c8c6aff1f39c0de.html">platform</a></li><li class="navelem"><a class="el" href="../../d5/db0/as5600_8h.html">as5600.h</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

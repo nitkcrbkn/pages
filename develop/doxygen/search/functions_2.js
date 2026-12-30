@@ -20,11 +20,12 @@ var searchData=
   ['color_17',['Color',['../df/d8a/structled_1_1Color.html#af3810b6ea3bbc8f007fe33b40a34a203',1,'led::Color::Color(uint8_t red, uint8_t green, uint8_t blue, uint8_t white=0)'],['../df/d8a/structled_1_1Color.html#ab760b12a36d2d8accfe3eb3dfc795b48',1,'led::Color::Color()']]],
   ['commandreceiver_18',['CommandReceiver',['../d0/d45/classCommandReceiver.html#a40b44377614b2b192555076121644d62',1,'CommandReceiver']]],
   ['configured_5fhz_19',['configured_hz',['../dd/d62/classled_1_1SpiLedWriter.html#abc9d8b5640436e5c19e7321688b370c5',1,'led::SpiLedWriter']]],
-  ['constrain_20',['constrain',['../d5/d60/utils_8h.html#af51f77ee2a344560d736adf48c3a0c55',1,'utils.h']]],
-  ['controllercount_21',['controllerCount',['../d7/dea/classPS5_1_1ControllerRegistry.html#ae5f4d9b6ccb93c50cfc6d114c9962f6e',1,'PS5::ControllerRegistry::controllerCount()'],['../d7/db3/classPS5_1_1DualSense.html#a18a699fa0cc6dcde505a019b1d512146',1,'PS5::DualSense::controllerCount()']]],
-  ['controllerregistry_22',['ControllerRegistry',['../d7/dea/classPS5_1_1ControllerRegistry.html#acc1b94458a09023a06b5553ef622f079',1,'PS5::ControllerRegistry::ControllerRegistry()'],['../d2/d9f/namespacePS5.html#aa33b79cee682f6d270275fea0efc1d0e',1,'PS5::ControllerRegistry()']]],
-  ['copy_5fpixel_23',['copy_pixel',['../db/d2a/classled_1_1NeoPixelBase.html#a33aadf6564e4cfac6804a586b8f8c3a6',1,'led::NeoPixelBase']]],
-  ['correctionisblocked_24',['correctionIsBlocked',['../db/d69/classAMTEncoderBase.html#a4205ab6a6f06dad42e03c25bff3febd8',1,'AMTEncoderBase']]],
-  ['countsperrevolution_25',['countsPerRevolution',['../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b',1,'AMTEncoderBase']]],
-  ['criticalsection_26',['CriticalSection',['../d2/dd9/classCriticalSection.html#aaa4d9ea166cd7ce8ef369a7934e26b97',1,'CriticalSection::CriticalSection() noexcept'],['../d2/dd9/classCriticalSection.html#ab1710fdac94ff593dbe298d03b70de66',1,'CriticalSection::CriticalSection(const CriticalSection &amp;)=delete']]]
+  ['confraw_20',['confRaw',['../d2/d69/classAS5600.html#acb4d0aa58e6e9c3f016314105c3f4ac2',1,'AS5600']]],
+  ['constrain_21',['constrain',['../d5/d60/utils_8h.html#af51f77ee2a344560d736adf48c3a0c55',1,'utils.h']]],
+  ['controllercount_22',['controllerCount',['../d7/dea/classPS5_1_1ControllerRegistry.html#ae5f4d9b6ccb93c50cfc6d114c9962f6e',1,'PS5::ControllerRegistry::controllerCount()'],['../d7/db3/classPS5_1_1DualSense.html#a18a699fa0cc6dcde505a019b1d512146',1,'PS5::DualSense::controllerCount()']]],
+  ['controllerregistry_23',['ControllerRegistry',['../d7/dea/classPS5_1_1ControllerRegistry.html#acc1b94458a09023a06b5553ef622f079',1,'PS5::ControllerRegistry::ControllerRegistry()'],['../d2/d9f/namespacePS5.html#aa33b79cee682f6d270275fea0efc1d0e',1,'PS5::ControllerRegistry()']]],
+  ['copy_5fpixel_24',['copy_pixel',['../db/d2a/classled_1_1NeoPixelBase.html#a33aadf6564e4cfac6804a586b8f8c3a6',1,'led::NeoPixelBase']]],
+  ['correctionisblocked_25',['correctionIsBlocked',['../db/d69/classAMTEncoderBase.html#a4205ab6a6f06dad42e03c25bff3febd8',1,'AMTEncoderBase']]],
+  ['countsperrevolution_26',['countsPerRevolution',['../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b',1,'AMTEncoderBase']]],
+  ['criticalsection_27',['CriticalSection',['../d2/dd9/classCriticalSection.html#aaa4d9ea166cd7ce8ef369a7934e26b97',1,'CriticalSection::CriticalSection() noexcept'],['../d2/dd9/classCriticalSection.html#ab1710fdac94ff593dbe298d03b70de66',1,'CriticalSection::CriticalSection(const CriticalSection &amp;)=delete']]]
 ];

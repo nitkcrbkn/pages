@@ -11,12 +11,13 @@ var searchData=
   ['error_5fpassive_5fchanged_8',['error_passive_changed',['../d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#a4ae12cf8cb61484eeb7c20591d2fd70e',1,'CanSystem::SoftwareErrorFlags']]],
   ['error_5fwarning_5fchanged_9',['error_warning_changed',['../d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#ab23e9cd008e1d68c986786815bf753c9',1,'CanSystem::SoftwareErrorFlags']]],
   ['erroractive_10',['ErrorActive',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8ba5e9d039add1e7f63119eb7f36b83fb1f',1,'CanSystem']]],
-  ['errorcounters_11',['ErrorCounters',['../df/d6b/structCanSystem_1_1ErrorCounters.html',1,'CanSystem']]],
-  ['errorpassive_12',['ErrorPassive',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8baf2dddaa52fc350a733bae4d166aed1fe',1,'CanSystem']]],
-  ['errortrack_13',['errorTrack',['../d1/d4a/classCanSystem_1_1CanManager.html#a0a0fce6e96acdf3f6722f34f8841dfa6',1,'CanSystem::CanManager']]],
-  ['esc_14',['ESC',['../d4/d2e/classDJI_1_1ESC.html',1,'DJI::ESC'],['../d4/d2e/classDJI_1_1ESC.html#a5ee5b147d4e6188e8bce0462698845c6',1,'DJI::ESC::ESC()']]],
-  ['escdata_15',['ESCData',['../d2/df4/structDJI_1_1ESCData.html',1,'DJI']]],
-  ['everyindex_16',['EveryIndex',['../d0/d0c/amt__base_8h.html#ae1696575ec7be2b21bd76d2fb0ae52e9a865e1e0b2c02331d39b4ebf670c867a9',1,'amt_base.h']]],
-  ['ext_5ffilters_5fcount_17',['ext_filters_count',['../d7/d93/structCanSystem_1_1CANConfig.html#ae749865e25c3f602a7b4fe962c7c94b2',1,'CanSystem::CANConfig']]],
-  ['extractbits_18',['extractBits',['../d0/d31/namespaceBitUtil.html#a8f4765916b99aace6d247993a64ec6ad',1,'BitUtil']]]
+  ['errorcode_11',['errorCode',['../d2/d69/classAS5600.html#a35142bb6a076b9fc2c9de7c9e644fe65',1,'AS5600']]],
+  ['errorcounters_12',['ErrorCounters',['../df/d6b/structCanSystem_1_1ErrorCounters.html',1,'CanSystem']]],
+  ['errorpassive_13',['ErrorPassive',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8baf2dddaa52fc350a733bae4d166aed1fe',1,'CanSystem']]],
+  ['errortrack_14',['errorTrack',['../d1/d4a/classCanSystem_1_1CanManager.html#a0a0fce6e96acdf3f6722f34f8841dfa6',1,'CanSystem::CanManager']]],
+  ['esc_15',['ESC',['../d4/d2e/classDJI_1_1ESC.html',1,'DJI::ESC'],['../d4/d2e/classDJI_1_1ESC.html#a5ee5b147d4e6188e8bce0462698845c6',1,'DJI::ESC::ESC()']]],
+  ['escdata_16',['ESCData',['../d2/df4/structDJI_1_1ESCData.html',1,'DJI']]],
+  ['everyindex_17',['EveryIndex',['../d0/d0c/amt__base_8h.html#ae1696575ec7be2b21bd76d2fb0ae52e9a865e1e0b2c02331d39b4ebf670c867a9',1,'amt_base.h']]],
+  ['ext_5ffilters_5fcount_18',['ext_filters_count',['../d7/d93/structCanSystem_1_1CANConfig.html#ae749865e25c3f602a7b4fe962c7c94b2',1,'CanSystem::CANConfig']]],
+  ['extractbits_19',['extractBits',['../d0/d31/namespaceBitUtil.html#a8f4765916b99aace6d247993a64ec6ad',1,'BitUtil']]]
 ];

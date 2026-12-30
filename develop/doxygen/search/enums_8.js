@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['spiconfigerror_0',['SpiConfigError',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43',1,'led']]],
-  ['statuslevel_1',['StatusLevel',['../d2/dc4/namespaceCanSystem.html#a59951521d59b8c6cf0ea429dcc6707df',1,'CanSystem']]]
+  ['pixelorder_0',['PixelOrder',['../d9/d83/namespaceled.html#aa7cda71b84eb8e87f7a83880d3c5dfd4',1,'led']]],
+  ['profiletype_1',['ProfileType',['../d3/d3a/motion_8hpp.html#ae5463507f115f3f36a28277995cf711b',1,'motion.hpp']]]
 ];

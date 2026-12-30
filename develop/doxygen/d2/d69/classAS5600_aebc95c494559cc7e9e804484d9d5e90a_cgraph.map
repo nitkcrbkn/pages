@@ -1,0 +1,5 @@
+<map id="AS5600::rotationDirection" name="AS5600::rotationDirection">
+<area shape="rect" id="node1" title="角速度に基づいて回転方向を返します。" alt="" coords="5,5,173,31"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="221,5,331,31"/>
+<area shape="rect" id="node3" href="$d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="379,5,431,31"/>
+</map>

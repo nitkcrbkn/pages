@@ -13,9 +13,12 @@ var searchData=
   ['nominal_5ftiming_10',['nominal_timing',['../d7/d93/structCanSystem_1_1CANConfig.html#afd54df7db91e1cc849d12f0aee232cf0',1,'CanSystem::CANConfig']]],
   ['none_11',['None',['../db/d69/classAMTEncoderBase.html#a55054d9d56f2fecadc158b043d0a31c9a6adf97f83acf6453d4a6a4b1070f3754',1,'AMTEncoderBase']]],
   ['none_12',['NONE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43ab50339a10e1de285ac99d4c3990b8693',1,'led']]],
-  ['normal_13',['Normal',['../d3/d3a/motion_8hpp.html#ae5463507f115f3f36a28277995cf711ba960b44c579bc2f6818d2daaf9e4c16f0',1,'Normal():&#160;motion.hpp'],['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8ba960b44c579bc2f6818d2daaf9e4c16f0',1,'CanSystem::Normal()']]],
-  ['noschema_14',['NoSchema',['../de/d88/structproto__can_1_1NoSchema.html',1,'proto_can']]],
-  ['not_15',['NOT',['../d6/d4e/classGPIO__Mgr.html#a3081e1c791fea0f7be9d5aa9c0238c38',1,'GPIO_Mgr::NOT()'],['../d6/d4e/classGPIO__Mgr.html#a3081e1c791fea0f7be9d5aa9c0238c38',1,'GPIO_Mgr::NOT()']]],
-  ['not_5fmaster_16',['NOT_MASTER',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a1f6fa975f19f4de744a6b4493b90a215',1,'led']]],
-  ['nss_5fpulse_17',['NSS_PULSE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a3ff342046a7b86e94b72c1889affb494',1,'led']]]
+  ['normal_13',['Normal',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8ba960b44c579bc2f6818d2daaf9e4c16f0',1,'CanSystem::Normal()'],['../d3/d3a/motion_8hpp.html#ae5463507f115f3f36a28277995cf711ba960b44c579bc2f6818d2daaf9e4c16f0',1,'Normal():&#160;motion.hpp']]],
+  ['normalize_5faccel_14',['NORMALIZE_ACCEL',['../dc/da9/MPU6050_8h.html#a29ff46b97e0e13e667dc87534da63c97',1,'MPU6050.h']]],
+  ['normalize_5fgyro_15',['NORMALIZE_GYRO',['../dc/da9/MPU6050_8h.html#acb0ce39c1478c576df62b66d19349a30',1,'MPU6050.h']]],
+  ['noschema_16',['NoSchema',['../de/d88/structproto__can_1_1NoSchema.html',1,'proto_can']]],
+  ['not_17',['NOT',['../d6/d4e/classGPIO__Mgr.html#a3081e1c791fea0f7be9d5aa9c0238c38',1,'GPIO_Mgr::NOT()'],['../d6/d4e/classGPIO__Mgr.html#a3081e1c791fea0f7be9d5aa9c0238c38',1,'GPIO_Mgr::NOT()']]],
+  ['not_5fmaster_18',['NOT_MASTER',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a1f6fa975f19f4de744a6b4493b90a215',1,'led']]],
+  ['notdetected_19',['NotDetected',['../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9a89acdd9dd12871d1de93c9828c302097',1,'as5600.h']]],
+  ['nss_5fpulse_20',['NSS_PULSE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a3ff342046a7b86e94b72c1889affb494',1,'led']]]
 ];

@@ -1,0 +1,4 @@
+<map id="AS5600::rawAngle" name="AS5600::rawAngle">
+<area shape="rect" id="node1" title="生の16ビット角度レジスタを読み取ります。" alt="" coords="152,5,280,31"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde" title="磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。" alt="" coords="5,5,104,31"/>
+</map>

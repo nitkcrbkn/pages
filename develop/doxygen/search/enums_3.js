@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['field_0',['Field',['../dc/d65/namespaceproto__can.html#a7a060b08baada58064ca4fd4814e55f0',1,'proto_can']]],
-  ['flagtype_1',['FlagType',['../dc/d65/namespaceproto__can.html#a294eb959cdcd1d2626a32ade4184e698',1,'proto_can']]]
+  ['devicetype_0',['DeviceType',['../dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983',1,'proto_can']]],
+  ['direction_1',['Direction',['../db/d69/classAMTEncoderBase.html#a55054d9d56f2fecadc158b043d0a31c9',1,'AMTEncoderBase']]]
 ];

@@ -1,0 +1,4 @@
+<map id="I2CMemDevice::read" name="I2CMemDevice::read">
+<area shape="rect" id="node1" title="指定レジスタからdata.size()バイトを読み取る。" alt="" coords="164,5,307,31"/>
+<area shape="rect" id="node2" href="$d3/d21/classMPU6050.html#ac6a0f307473b7bc4acc7b5d50e43dc2c" title="加速度・ジャイロデータを読み取る" alt="" coords="5,5,116,31"/>
+</map>

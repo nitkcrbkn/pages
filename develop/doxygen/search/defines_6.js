@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['robomas_5fdefault_5fcontrol_5ftimeout_5fms_0',['ROBOMAS_DEFAULT_CONTROL_TIMEOUT_MS',['../dd/d00/DJI_8h.html#a23ae6cb4a526db306d19a0f05056c3fc',1,'DJI.h']]],
-  ['robomas_5fdefault_5ffeedback_5ftimeout_5fms_1',['ROBOMAS_DEFAULT_FEEDBACK_TIMEOUT_MS',['../dd/d00/DJI_8h.html#a23ab284b5d10c5719e10d5bb91b94978',1,'DJI.h']]]
+  ['normalize_5faccel_0',['NORMALIZE_ACCEL',['../dc/da9/MPU6050_8h.html#a29ff46b97e0e13e667dc87534da63c97',1,'MPU6050.h']]],
+  ['normalize_5fgyro_1',['NORMALIZE_GYRO',['../dc/da9/MPU6050_8h.html#acb0ce39c1478c576df62b66d19349a30',1,'MPU6050.h']]]
 ];

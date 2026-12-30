@@ -1,0 +1,4 @@
+<map id="AS5600::begin" name="AS5600::begin">
+<area shape="rect" id="node1" title="STATUSレジスタを読み取り、通信を確認します。" alt="" coords="5,5,111,31"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#a437762e021a11ee87cc393769528f6e1" title="STATUSレジスタから磁石状態を読み取る。" alt="" coords="159,5,296,31"/>
+</map>

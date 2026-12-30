@@ -8,5 +8,6 @@ var searchData=
   ['motioncontroller_5',['MotionController',['../d9/d58/classMotionController.html',1,'']]],
   ['motionmode_6',['MotionMode',['../df/d66/classMotionMode.html',1,'']]],
   ['motionmode_3c_20positiontype_20_3e_7',['MotionMode&lt; PositionType &gt;',['../df/d66/classMotionMode.html',1,'']]],
-  ['motionmode_3c_20velocitytype_20_3e_8',['MotionMode&lt; VelocityType &gt;',['../df/d66/classMotionMode.html',1,'']]]
+  ['motionmode_3c_20velocitytype_20_3e_8',['MotionMode&lt; VelocityType &gt;',['../df/d66/classMotionMode.html',1,'']]],
+  ['mpu6050_9',['MPU6050',['../d3/d21/classMPU6050.html',1,'']]]
 ];

@@ -1,0 +1,4 @@
+<map id="AS5600::angleRad" name="AS5600::angleRad">
+<area shape="rect" id="node1" title="角度をラジアン単位で読み取ります。" alt="" coords="5,5,133,31"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de" title="角度を度単位で読み取ります。通常は[0, 360)、反転時は(&#45;360, 0]。" alt="" coords="181,5,309,31"/>
+</map>

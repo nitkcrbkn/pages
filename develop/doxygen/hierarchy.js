@@ -10,6 +10,8 @@ var hierarchy =
     [ "AMTEncoderBase", "db/d69/classAMTEncoderBase.html", [
       [ "AMTEncoderExti", "df/d9b/classAMTEncoderExti.html", null ]
     ] ],
+    [ "AS5600", "d2/d69/classAS5600.html", null ],
+    [ "AS5600Status", "dd/d95/structAS5600Status.html", null ],
     [ "IM920sL::BaseIM920sL", "d7/dd8/classIM920sL_1_1BaseIM920sL.html", null ],
     [ "BitRange", "d6/d01/structBitRange.html", null ],
     [ "PS5::Button", "d6/de5/structPS5_1_1Button.html", null ],
@@ -25,6 +27,8 @@ var hierarchy =
     [ "PS5::ControllerRegistry< 8 >", "d7/dea/classPS5_1_1ControllerRegistry.html", null ],
     [ "PS5::ControllerRegistry< MaxNodes >", "d7/dea/classPS5_1_1ControllerRegistry.html", null ],
     [ "CriticalSection", "d2/dd9/classCriticalSection.html", null ],
+    [ "AS5600::Data", "db/d9d/structAS5600_1_1Data.html", null ],
+    [ "MPU6050::Data", "da/dfc/structMPU6050_1_1Data.html", null ],
     [ "proto_can::Device< DeviceTYPE >", "d2/deb/classproto__can_1_1Device.html", null ],
     [ "proto_can::Device< PC::DeviceType::SOLENOID >", "d2/deb/classproto__can_1_1Device.html", null ],
     [ "proto_can::DeviceID< TYPE >", "dd/d82/classproto__can_1_1DeviceID.html", null ],
@@ -49,6 +53,8 @@ var hierarchy =
     [ "GPIO_Mgr< 4 >", "d6/d4e/classGPIO__Mgr.html", null ],
     [ "GPIO_Mgr< 6 >", "d6/d4e/classGPIO__Mgr.html", null ],
     [ "GPIOConfig", "d4/dff/structGPIOConfig.html", null ],
+    [ "I2CMemDevice", "d9/d42/classI2CMemDevice.html", null ],
+    [ "I2CMemTransfer< Size >", "d9/db5/classI2CMemTransfer.html", null ],
     [ "CanSystem::ICanController", "d6/dca/classCanSystem_1_1ICanController.html", [
       [ "CanSystem::MockCanProfile", "d9/d76/classCanSystem_1_1MockCanProfile.html", null ]
     ] ],
@@ -66,6 +72,7 @@ var hierarchy =
     [ "MotionMode< OutputType >", "df/d66/classMotionMode.html", null ],
     [ "MotionMode< PositionType >", "df/d66/classMotionMode.html", null ],
     [ "MotionMode< VelocityType >", "df/d66/classMotionMode.html", null ],
+    [ "MPU6050", "d3/d21/classMPU6050.html", null ],
     [ "led::NeoPixelBase< Derived, Writer, PIXEL_COUNT, ORDER, Codec >", "db/d2a/classled_1_1NeoPixelBase.html", [
       [ "led::LEDTape< Writer, PIXEL_COUNT, ORDER, Codec, REVERSED >", "d4/d91/classled_1_1LEDTape.html", null ]
     ] ],

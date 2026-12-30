@@ -1,0 +1,4 @@
+<map id="MPU6050::init" name="MPU6050::init">
+<area shape="rect" id="node1" title="MPU6050を初期化する" alt="" coords="5,5,108,31"/>
+<area shape="rect" id="node2" href="$d9/d42/classI2CMemDevice.html#a86e94893dbd7443d9f7f65915bf5c31d" title="指定レジスタへdata.size()バイトを書き込む。" alt="" coords="156,5,301,31"/>
+</map>

@@ -7,5 +7,6 @@ var searchData=
   ['none_4',['NONE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43ab50339a10e1de285ac99d4c3990b8693',1,'led']]],
   ['normal_5',['Normal',['../d2/dc4/namespaceCanSystem.html#a817e1a319c49b1dd0df9da487c44cb8ba960b44c579bc2f6818d2daaf9e4c16f0',1,'CanSystem::Normal()'],['../d3/d3a/motion_8hpp.html#ae5463507f115f3f36a28277995cf711ba960b44c579bc2f6818d2daaf9e4c16f0',1,'Normal():&#160;motion.hpp']]],
   ['not_5fmaster_6',['NOT_MASTER',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a1f6fa975f19f4de744a6b4493b90a215',1,'led']]],
-  ['nss_5fpulse_7',['NSS_PULSE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a3ff342046a7b86e94b72c1889affb494',1,'led']]]
+  ['notdetected_7',['NotDetected',['../d5/db0/as5600_8h.html#a853ef555b11ef5d8076e475f0f448ed9a89acdd9dd12871d1de93c9828c302097',1,'as5600.h']]],
+  ['nss_5fpulse_8',['NSS_PULSE',['../d9/d83/namespaceled.html#a3b27174c14fadfd53049a01ee7cbac43a3ff342046a7b86e94b72c1889affb494',1,'led']]]
 ];

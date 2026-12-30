@@ -1,0 +1,4 @@
+<map id="AS5600::speed" name="AS5600::speed">
+<area shape="rect" id="node1" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="221,5,331,31"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a" title="角速度に基づいて回転方向を返します。" alt="" coords="5,5,173,31"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="I2CMemDevice::read" name="I2CMemDevice::read">
+<area shape="rect" id="node1" title="指定レジスタからdata.size()バイトを読み取る。" alt="" coords="5,5,148,31"/>
+<area shape="rect" id="node2" href="$d9/d42/classI2CMemDevice.html#a50d6146da6a3632c5ecaa26da4c25b78" title="ポーリング読み取りのHALステータスを返す。" alt="" coords="196,5,376,31"/>
+</map>

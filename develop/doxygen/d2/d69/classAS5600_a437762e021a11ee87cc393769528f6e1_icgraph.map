@@ -1,0 +1,5 @@
+<map id="AS5600::readStatus" name="AS5600::readStatus">
+<area shape="rect" id="node1" title="STATUSレジスタから磁石状態を読み取る。" alt="" coords="159,31,296,56"/>
+<area shape="rect" id="node2" href="$d2/d69/classAS5600.html#a75d44b2bed4cc8e4aa14eb7457f250f9" title="STATUSレジスタを読み取り、通信を確認します。" alt="" coords="5,5,111,31"/>
+<area shape="rect" id="node3" href="$d2/d69/classAS5600.html#a851d49d4f3f9079bbc298e34d5713dde" title="磁石状態とRAW_ANGLE由来の角度をまとめて読み取ります。" alt="" coords="9,55,107,80"/>
+</map>

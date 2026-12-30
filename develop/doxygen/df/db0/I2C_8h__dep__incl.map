@@ -1,0 +1,5 @@
+<map id="modules/platform/I2C.h" name="modules/platform/I2C.h">
+<area shape="rect" id="node1" title="8bitレジスタを持つI2Cデバイスと、バッファを所有する割り込み転送" alt="" coords="130,5,286,31"/>
+<area shape="rect" id="node2" href="$dc/da9/MPU6050_8h.html" title="MPU6050（加速度・ジャイロセンサ）のドライバ" alt="" coords="5,79,200,104"/>
+<area shape="rect" id="node3" href="$d5/db0/as5600_8h.html" title="AS5600磁気式絶対値エンコーダのドライバ" alt="" coords="224,79,403,104"/>
+</map>

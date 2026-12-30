@@ -1,0 +1,4 @@
+<map id="AS5600::isReady" name="AS5600::isReady">
+<area shape="rect" id="node1" title="デバイスがI2Cアドレスに応答することを確認します。" alt="" coords="5,5,125,31"/>
+<area shape="rect" id="node2" href="$d9/d42/classI2CMemDevice.html#a8b613f38a7f0450e6daec518d1be7684" title="デバイスの応答を確認する。" alt="" coords="173,5,336,31"/>
+</map>
