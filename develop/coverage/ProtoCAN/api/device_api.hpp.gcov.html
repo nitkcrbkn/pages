@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">ProtoCAN/api</a> - device_api.hpp<span style="font-size: 80%;"> (source / <a href="device_api.hpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory ProtoCAN/api">ProtoCAN/api</a> - device_api.hpp<span style="font-size: 80%;"> (source / <a href="device_api.hpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -117,7 +117,7 @@
 <span id="L39"><span class="lineNum">      39</span>                 :             : </span>
 <span id="L40"><span class="lineNum">      40</span>                 :             :     uint64_t start_time_ms;</span>
 <span id="L41"><span class="lineNum">      41</span>                 :             : </span>
-<span id="L42"><span class="lineNum">      42</span>                 :<span class="tlaGNC tlaBgGNC">           3 :     MessageID make_msg_id(MessageType message_type) {</span></span>
+<span id="L42"><span class="lineNum">      42</span>                 :<span class="tlaGNC">           3 :     MessageID make_msg_id(MessageType message_type) {</span></span>
 <span id="L43"><span class="lineNum">      43</span>                 :<span class="tlaGNC">           3 :         MessageID msg_id;</span></span>
 <span id="L44"><span class="lineNum">      44</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         msg_id.setVersion(0);</span></span>
 <span id="L45"><span class="lineNum">      45</span>                 :<span class="tlaGNC">           3 :         msg_id.setDeviceID(device_id);</span></span>
@@ -198,10 +198,10 @@
 <span id="L117"><span class="lineNum">     117</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           1 :         uint32_t start_ms = millis();</span></span>
 <span id="L118"><span class="lineNum">     118</span>                 :             :         do {</span>
 <span id="L119"><span class="lineNum">     119</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           1 :             if(messenger.read_cache(msg_id, cmd)) return cmd;</span></span>
-<span id="L120"><span class="lineNum">     120</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span> :<span class="tlaUNC tlaBgUNC">           0 :         } while(millis() - start_ms &lt; timeout || timeout == -1);</span></span>
+<span id="L120"><span class="lineNum">     120</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span> :<span class="tlaUNC">           0 :         } while(millis() - start_ms &lt; timeout || timeout == -1);</span></span>
 <span class="lineNum">        </span>    <span class="tlaUNC" title="Branch 4 was not executed"> # </span><span class="tlaUNC" title="Branch 5 was not executed"> # </span><span class="tlaUNC" title="Branch 6 was not executed"> # </span><span class="tlaUNC" title="Branch 7 was not executed"> # </span>]
 <span id="L121"><span class="lineNum">     121</span>                 :<span class="tlaUNC">           0 :         return std::nullopt;</span></span>
-<span id="L122"><span class="lineNum">     122</span>                 :<span class="tlaGNC tlaBgGNC">           1 :     }</span></span>
+<span id="L122"><span class="lineNum">     122</span>                 :<span class="tlaGNC">           1 :     }</span></span>
 <span id="L123"><span class="lineNum">     123</span>                 :             : </span>
 <span id="L124"><span class="lineNum">     124</span>                 :             :     /**</span>
 <span id="L125"><span class="lineNum">     125</span>                 :             :      * @brief 自デバイスの状態データを送信する</span>

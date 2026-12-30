@@ -1,0 +1,340 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - coverage_filtered.info - platform/I2C.h</title>
+  <link rel="stylesheet" type="text/css" href="../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">LCOV - code coverage report</td></tr>
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory platform">platform</a> - I2C.h<span style="font-size: 80%;"> (source / <a href="I2C.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only">Hit</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test:</td>
+            <td class="headerValue">coverage_filtered.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">57</td>
+            <td class="headerCovTableEntry">57</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Test Date:</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">15</td>
+            <td class="headerCovTableEntry">15</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Legend:</td>
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
+            <span class="coverLegendCov">hit</span>
+            <span class="coverLegendNoCov">not hit</span>
+            <br>Branches:
+            <span class="coverLegendCov">+</span> taken
+            <span class="coverLegendNoCov">-</span> not taken
+            <span class="coverLegendNoCov">#</span> not executed
+</td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryMed">88.0&nbsp;%</td>
+            <td class="headerCovTableEntry">50</td>
+            <td class="headerCovTableEntry">44</td>
+          </tr>
+                  <tr><td><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">             Branch data     Line data    Source code</pre>
+<pre class="source">
+<span id="L1"><span class="lineNum">       1</span>                 :             : /**</span>
+<span id="L2"><span class="lineNum">       2</span>                 :             :  * @file I2C.h</span>
+<span id="L3"><span class="lineNum">       3</span>                 :             :  * @author Toda Ren</span>
+<span id="L4"><span class="lineNum">       4</span>                 :             :  * @brief 8bitレジスタを持つI2Cデバイスと、バッファを所有する割り込み転送</span>
+<span id="L5"><span class="lineNum">       5</span>                 :             :  */</span>
+<span id="L6"><span class="lineNum">       6</span>                 :             : #pragma once</span>
+<span id="L7"><span class="lineNum">       7</span>                 :             : </span>
+<span id="L8"><span class="lineNum">       8</span>                 :             : #include &lt;main.h&gt;</span>
+<span id="L9"><span class="lineNum">       9</span>                 :             : #include &lt;platform/utils.h&gt;</span>
+<span id="L10"><span class="lineNum">      10</span>                 :             : </span>
+<span id="L11"><span class="lineNum">      11</span>                 :             : #include &lt;algorithm&gt;</span>
+<span id="L12"><span class="lineNum">      12</span>                 :             : #include &lt;array&gt;</span>
+<span id="L13"><span class="lineNum">      13</span>                 :             : #include &lt;cstddef&gt;</span>
+<span id="L14"><span class="lineNum">      14</span>                 :             : #include &lt;cstdint&gt;</span>
+<span id="L15"><span class="lineNum">      15</span>                 :             : #include &lt;limits&gt;</span>
+<span id="L16"><span class="lineNum">      16</span>                 :             : #include &lt;span&gt;</span>
+<span id="L17"><span class="lineNum">      17</span>                 :             : </span>
+<span id="L18"><span class="lineNum">      18</span>                 :             : class I2CMemDevice;</span>
+<span id="L19"><span class="lineNum">      19</span>                 :             : </span>
+<span id="L20"><span class="lineNum">      20</span>                 :             : /**</span>
+<span id="L21"><span class="lineNum">      21</span>                 :             :  * @brief 割り込み転送のバッファと完了状態を所有する。</span>
+<span id="L22"><span class="lineNum">      22</span>                 :             :  * @tparam Size 転送するバイト数（HALの16bitサイズに収まること）</span>
+<span id="L23"><span class="lineNum">      23</span>                 :             :  * @note HALのMemRxCplt/MemTxCplt/Errorコールバックから、対象の転送だけに</span>
+<span id="L24"><span class="lineNum">      24</span>                 :             :  * onComplete()/onError()を通知すること。busy()中は再利用できない。</span>
+<span id="L25"><span class="lineNum">      25</span>                 :             :  */</span>
+<span id="L26"><span class="lineNum">      26</span>                 :             : template &lt;std::size_t Size&gt;</span>
+<span id="L27"><span class="lineNum">      27</span>                 :             : class I2CMemTransfer {</span>
+<span id="L28"><span class="lineNum">      28</span>                 :             :     static_assert(Size &gt; 0 &amp;&amp; Size &lt;= std::numeric_limits&lt;uint16_t&gt;::max());</span>
+<span id="L29"><span class="lineNum">      29</span>                 :             :     friend class I2CMemDevice;</span>
+<span id="L30"><span class="lineNum">      30</span>                 :             : </span>
+<span id="L31"><span class="lineNum">      31</span>                 :             : public:</span>
+<span id="L32"><span class="lineNum">      32</span>                 :             :     /**</span>
+<span id="L33"><span class="lineNum">      33</span>                 :             :      * @brief 割り込み内で呼ばれる完了通知関数の型。</span>
+<span id="L34"><span class="lineNum">      34</span>                 :             :      */</span>
+<span id="L35"><span class="lineNum">      35</span>                 :             :     using Callback = void (*)(bool success);</span>
+<span id="L36"><span class="lineNum">      36</span>                 :             : </span>
+<span id="L37"><span class="lineNum">      37</span>                 :             :     /**</span>
+<span id="L38"><span class="lineNum">      38</span>                 :             :      * @brief 空の転送オブジェクトを作る。</span>
+<span id="L39"><span class="lineNum">      39</span>                 :             :      */</span>
+<span id="L40"><span class="lineNum">      40</span>                 :             :     I2CMemTransfer() = default;</span>
+<span id="L41"><span class="lineNum">      41</span>                 :             :     I2CMemTransfer(const I2CMemTransfer&amp;) = delete;</span>
+<span id="L42"><span class="lineNum">      42</span>                 :             :     I2CMemTransfer&amp; operator=(const I2CMemTransfer&amp;) = delete;</span>
+<span id="L43"><span class="lineNum">      43</span>                 :             :     I2CMemTransfer(I2CMemTransfer&amp;&amp;) = delete;</span>
+<span id="L44"><span class="lineNum">      44</span>                 :             :     I2CMemTransfer&amp; operator=(I2CMemTransfer&amp;&amp;) = delete;</span>
+<span id="L45"><span class="lineNum">      45</span>                 :             : </span>
+<span id="L46"><span class="lineNum">      46</span>                 :             :     /**</span>
+<span id="L47"><span class="lineNum">      47</span>                 :             :      * @brief 転送準備中または実行中かを返す。</span>
+<span id="L48"><span class="lineNum">      48</span>                 :             :      */</span>
+<span id="L49"><span class="lineNum">      49</span>                 :<span class="tlaGNC">           5 :     bool busy() const {</span></span>
+<span id="L50"><span class="lineNum">      50</span>                 :             :         [[maybe_unused]] CriticalSection lock;</span>
+<span id="L51"><span class="lineNum">      51</span>   [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 4 times"> + </span>]:<span class="tlaGNC">           5 :         return state_ == State::Preparing || state_ == State::Busy;</span></span>
+<span id="L52"><span class="lineNum">      52</span>                 :             :     }</span>
+<span id="L53"><span class="lineNum">      53</span>                 :             : </span>
+<span id="L54"><span class="lineNum">      54</span>                 :             :     /**</span>
+<span id="L55"><span class="lineNum">      55</span>                 :             :      * @brief 成功した転送データを返す。未完了・失敗時は空。</span>
+<span id="L56"><span class="lineNum">      56</span>                 :             :      * @note 返したspanは次の転送開始まで有効。</span>
+<span id="L57"><span class="lineNum">      57</span>                 :             :      */</span>
+<span id="L58"><span class="lineNum">      58</span>                 :<span class="tlaGNC">           8 :     std::span&lt;const uint8_t&gt; data() const {</span></span>
+<span id="L59"><span class="lineNum">      59</span>                 :             :         [[maybe_unused]] CriticalSection lock;</span>
+<span id="L60"><span class="lineNum">      60</span>         [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC">           8 :         if(state_ != State::Complete) return {};</span></span>
+<span id="L61"><span class="lineNum">      61</span>                 :<span class="tlaGNC">           4 :         return buffer_;</span></span>
+<span id="L62"><span class="lineNum">      62</span>                 :             :     }</span>
+<span id="L63"><span class="lineNum">      63</span>                 :             : </span>
+<span id="L64"><span class="lineNum">      64</span>                 :             :     /**</span>
+<span id="L65"><span class="lineNum">      65</span>                 :             :      * @brief HALの転送完了コールバックから呼ぶ。</span>
+<span id="L66"><span class="lineNum">      66</span>                 :             :      */</span>
+<span id="L67"><span class="lineNum">      67</span>                 :<span class="tlaGNC">           5 :     void onComplete() { finish(true); }</span></span>
+<span id="L68"><span class="lineNum">      68</span>                 :             : </span>
+<span id="L69"><span class="lineNum">      69</span>                 :             :     /**</span>
+<span id="L70"><span class="lineNum">      70</span>                 :             :      * @brief HALのエラーコールバックから呼ぶ。</span>
+<span id="L71"><span class="lineNum">      71</span>                 :             :      */</span>
+<span id="L72"><span class="lineNum">      72</span>                 :<span class="tlaGNC">           3 :     void onError() { finish(false); }</span></span>
+<span id="L73"><span class="lineNum">      73</span>                 :             : </span>
+<span id="L74"><span class="lineNum">      74</span>                 :             : private:</span>
+<span id="L75"><span class="lineNum">      75</span>                 :             :     enum class State : uint8_t { Idle, Preparing, Busy, Complete, Error };</span>
+<span id="L76"><span class="lineNum">      76</span>                 :             : </span>
+<span id="L77"><span class="lineNum">      77</span>                 :             :     /**</span>
+<span id="L78"><span class="lineNum">      78</span>                 :             :      * @brief 転送状態を確定し、通知関数を一度だけ呼ぶ。</span>
+<span id="L79"><span class="lineNum">      79</span>                 :             :      */</span>
+<span id="L80"><span class="lineNum">      80</span>                 :<span class="tlaGNC">           8 :     void finish(bool success) {</span></span>
+<span id="L81"><span class="lineNum">      81</span>                 :             :         Callback callback;</span>
+<span id="L82"><span class="lineNum">      82</span>                 :             :         {</span>
+<span id="L83"><span class="lineNum">      83</span>                 :             :             [[maybe_unused]] CriticalSection lock;</span>
+<span id="L84"><span class="lineNum">      84</span>         [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC">           8 :             if(state_ != State::Busy) return;</span></span>
+<span id="L85"><span class="lineNum">      85</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           4 :             state_ = success ? State::Complete : State::Error;</span></span>
+<span id="L86"><span class="lineNum">      86</span>                 :<span class="tlaGNC">           4 :             callback = callback_;</span></span>
+<span id="L87"><span class="lineNum">      87</span>                 :<span class="tlaGNC">           4 :             callback_ = nullptr;</span></span>
+<span id="L88"><span class="lineNum">      88</span>                 :             :         }</span>
+<span id="L89"><span class="lineNum">      89</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           4 :         if(callback) callback(success);</span></span>
+<span id="L90"><span class="lineNum">      90</span>                 :             :     }</span>
+<span id="L91"><span class="lineNum">      91</span>                 :             : </span>
+<span id="L92"><span class="lineNum">      92</span>                 :             :     std::array&lt;uint8_t, Size&gt; buffer_{};</span>
+<span id="L93"><span class="lineNum">      93</span>                 :             :     volatile State state_ = State::Idle;</span>
+<span id="L94"><span class="lineNum">      94</span>                 :             :     Callback callback_ = nullptr;</span>
+<span id="L95"><span class="lineNum">      95</span>                 :             : };</span>
+<span id="L96"><span class="lineNum">      96</span>                 :             : </span>
+<span id="L97"><span class="lineNum">      97</span>                 :             : /**</span>
+<span id="L98"><span class="lineNum">      98</span>                 :             :  * @brief I2Cハンドルと7bitデバイスアドレスを保持する。</span>
+<span id="L99"><span class="lineNum">      99</span>                 :             :  * @details レジスタと転送長は呼び出しごとに指定する</span>
+<span id="L100"><span class="lineNum">     100</span>                 :             :  */</span>
+<span id="L101"><span class="lineNum">     101</span>                 :             : class I2CMemDevice {</span>
+<span id="L102"><span class="lineNum">     102</span>                 :             : public:</span>
+<span id="L103"><span class="lineNum">     103</span>                 :             :     /**</span>
+<span id="L104"><span class="lineNum">     104</span>                 :             :      * @brief I2Cハンドルと7bitデバイスアドレスを保持する。</span>
+<span id="L105"><span class="lineNum">     105</span>                 :             :      * @param hi2c 使用するI2Cハンドル</span>
+<span id="L106"><span class="lineNum">     106</span>                 :             :      * @param deviceAddress 7bitデバイスアドレス</span>
+<span id="L107"><span class="lineNum">     107</span>                 :             :      */</span>
+<span id="L108"><span class="lineNum">     108</span>                 :<span class="tlaGNC">           8 :     I2CMemDevice(I2C_HandleTypeDef&amp; hi2c, uint8_t deviceAddress)</span></span>
+<span id="L109"><span class="lineNum">     109</span>                 :<span class="tlaGNC">           8 :         : hi2c_(hi2c), deviceAddress_(deviceAddress) {}</span></span>
+<span id="L110"><span class="lineNum">     110</span>                 :             : </span>
+<span id="L111"><span class="lineNum">     111</span>                 :             :     /**</span>
+<span id="L112"><span class="lineNum">     112</span>                 :             :      * @brief デバイスの応答を確認する。</span>
+<span id="L113"><span class="lineNum">     113</span>                 :             :      * @param trials 試行回数</span>
+<span id="L114"><span class="lineNum">     114</span>                 :             :      * @param timeout タイムアウト時間[ms]</span>
+<span id="L115"><span class="lineNum">     115</span>                 :             :      */</span>
+<span id="L116"><span class="lineNum">     116</span>                 :<span class="tlaGNC">           4 :     bool isReady(uint32_t trials = 3, uint32_t timeout = 100) {</span></span>
+<span id="L117"><span class="lineNum">     117</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           6 :         return isAddressValid() &amp;&amp;</span></span>
+<span id="L118"><span class="lineNum">     118</span>                 :<span class="tlaGNC">           2 :                HAL_I2C_IsDeviceReady(&amp;hi2c_, deviceAddress_ &lt;&lt; 1, trials,</span></span>
+<span id="L119"><span class="lineNum">     119</span>                 :<span class="tlaGNC">           4 :                                      timeout) == HAL_OK;</span></span>
+<span id="L120"><span class="lineNum">     120</span>                 :             :     }</span>
+<span id="L121"><span class="lineNum">     121</span>                 :             : </span>
+<span id="L122"><span class="lineNum">     122</span>                 :             :     /**</span>
+<span id="L123"><span class="lineNum">     123</span>                 :             :      * @brief 指定レジスタからdata.size()バイトを読み取る。</span>
+<span id="L124"><span class="lineNum">     124</span>                 :             :      * @param reg 開始レジスタアドレス</span>
+<span id="L125"><span class="lineNum">     125</span>                 :             :      * @param data 読み取り先バッファ。空とHALのサイズ上限超過は拒否する。</span>
+<span id="L126"><span class="lineNum">     126</span>                 :             :      * @param timeout タイムアウト時間[ms]</span>
+<span id="L127"><span class="lineNum">     127</span>                 :             :      * @return 転送に成功した場合はtrue</span>
+<span id="L128"><span class="lineNum">     128</span>                 :             :      */</span>
+<span id="L129"><span class="lineNum">     129</span>                 :<span class="tlaGNC">          10 :     bool read(uint8_t reg, std::span&lt;uint8_t&gt; data,</span></span>
+<span id="L130"><span class="lineNum">     130</span>                 :             :               uint32_t timeout = HAL_MAX_DELAY) {</span>
+<span id="L131"><span class="lineNum">     131</span>                 :<span class="tlaGNC">          10 :         return readStatus(reg, data, timeout) == HAL_OK;</span></span>
+<span id="L132"><span class="lineNum">     132</span>                 :             :     }</span>
+<span id="L133"><span class="lineNum">     133</span>                 :             : </span>
+<span id="L134"><span class="lineNum">     134</span>                 :             :     /// ポーリング読み取りのHALステータスを返す。</span>
+<span id="L135"><span class="lineNum">     135</span>                 :<span class="tlaGNC">          52 :     HAL_StatusTypeDef readStatus(uint8_t reg, std::span&lt;uint8_t&gt; data,</span></span>
+<span id="L136"><span class="lineNum">     136</span>                 :             :                                  uint32_t timeout = HAL_MAX_DELAY) {</span>
+<span id="L137"><span class="lineNum">     137</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 49 times"> + </span>]:<span class="tlaGNC">          52 :         if(!areTransferParametersValid(data.size())) return HAL_ERROR;</span></span>
+<span id="L138"><span class="lineNum">     138</span>                 :<span class="tlaGNC">          49 :         return HAL_I2C_Mem_Read(&amp;hi2c_, deviceAddress_ &lt;&lt; 1, reg,</span></span>
+<span id="L139"><span class="lineNum">     139</span>                 :             :                                 I2C_MEMADD_SIZE_8BIT, data.data(),</span>
+<span id="L140"><span class="lineNum">     140</span>                 :<span class="tlaGNC">          98 :                                 static_cast&lt;uint16_t&gt;(data.size()), timeout);</span></span>
+<span id="L141"><span class="lineNum">     141</span>                 :             :     }</span>
+<span id="L142"><span class="lineNum">     142</span>                 :             : </span>
+<span id="L143"><span class="lineNum">     143</span>                 :             :     /**</span>
+<span id="L144"><span class="lineNum">     144</span>                 :             :      * @brief 指定レジスタへdata.size()バイトを書き込む。</span>
+<span id="L145"><span class="lineNum">     145</span>                 :             :      * @param reg 開始レジスタアドレス</span>
+<span id="L146"><span class="lineNum">     146</span>                 :             :      * @param data 送信元バッファ。呼び出し終了まで有効であること。</span>
+<span id="L147"><span class="lineNum">     147</span>                 :             :      * @param timeout タイムアウト時間[ms]</span>
+<span id="L148"><span class="lineNum">     148</span>                 :             :      * @return 転送に成功した場合はtrue</span>
+<span id="L149"><span class="lineNum">     149</span>                 :             :      */</span>
+<span id="L150"><span class="lineNum">     150</span>                 :<span class="tlaGNC">          17 :     bool write(uint8_t reg, std::span&lt;const uint8_t&gt; data,</span></span>
+<span id="L151"><span class="lineNum">     151</span>                 :             :                uint32_t timeout = HAL_MAX_DELAY) {</span>
+<span id="L152"><span class="lineNum">     152</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 14 times"> + </span>]:<span class="tlaGNC">          17 :         if(!areTransferParametersValid(data.size())) return false;</span></span>
+<span id="L153"><span class="lineNum">     153</span>                 :<span class="tlaGNC">          28 :         return HAL_I2C_Mem_Write(</span></span>
+<span id="L154"><span class="lineNum">     154</span>                 :<span class="tlaGNC">          14 :                    &amp;hi2c_, deviceAddress_ &lt;&lt; 1, reg, I2C_MEMADD_SIZE_8BIT,</span></span>
+<span id="L155"><span class="lineNum">     155</span>                 :<span class="tlaGNC">          14 :                    const_cast&lt;uint8_t*&gt;(data.data()),</span></span>
+<span id="L156"><span class="lineNum">     156</span>                 :<span class="tlaGNC">          28 :                    static_cast&lt;uint16_t&gt;(data.size()), timeout) == HAL_OK;</span></span>
+<span id="L157"><span class="lineNum">     157</span>                 :             :     }</span>
+<span id="L158"><span class="lineNum">     158</span>                 :             : </span>
+<span id="L159"><span class="lineNum">     159</span>                 :             :     /**</span>
+<span id="L160"><span class="lineNum">     160</span>                 :             :      * @brief transferが所有するSizeバイトのバッファへ非同期で読み取る。</span>
+<span id="L161"><span class="lineNum">     161</span>                 :             :      * @tparam Size 転送バイト数</span>
+<span id="L162"><span class="lineNum">     162</span>                 :             :      * @param reg 開始レジスタアドレス</span>
+<span id="L163"><span class="lineNum">     163</span>                 :             :      * @param transfer 完了まで生存する転送オブジェクト（static/グローバルを推奨）</span>
+<span id="L164"><span class="lineNum">     164</span>                 :             :      * @param callback 成功/失敗通知。開始失敗時は呼ばない。</span>
+<span id="L165"><span class="lineNum">     165</span>                 :             :      * @return 転送を開始できた場合はtrue</span>
+<span id="L166"><span class="lineNum">     166</span>                 :             :      */</span>
+<span id="L167"><span class="lineNum">     167</span>                 :             :     template &lt;std::size_t Size&gt;</span>
+<span id="L168"><span class="lineNum">     168</span>                 :<span class="tlaGNC">           6 :     bool readIT(uint8_t reg, I2CMemTransfer&lt;Size&gt;&amp; transfer,</span></span>
+<span id="L169"><span class="lineNum">     169</span>                 :             :                 typename I2CMemTransfer&lt;Size&gt;::Callback callback = nullptr) {</span>
+<span id="L170"><span class="lineNum">     170</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           6 :         return startTransfer(reg, transfer, {}, false, callback);</span></span>
+<span id="L171"><span class="lineNum">     171</span>                 :             :     }</span>
+<span id="L172"><span class="lineNum">     172</span>                 :             : </span>
+<span id="L173"><span class="lineNum">     173</span>                 :             :     /**</span>
+<span id="L174"><span class="lineNum">     174</span>                 :             :      * @brief dataをtransferのバッファへコピーして非同期送信する。</span>
+<span id="L175"><span class="lineNum">     175</span>                 :             :      * @tparam Size 転送バイト数</span>
+<span id="L176"><span class="lineNum">     176</span>                 :             :      * @param reg 開始レジスタアドレス</span>
+<span id="L177"><span class="lineNum">     177</span>                 :             :      * @param data 送信するSizeバイトのデータ</span>
+<span id="L178"><span class="lineNum">     178</span>                 :             :      * @param transfer 完了まで生存する転送オブジェクト</span>
+<span id="L179"><span class="lineNum">     179</span>                 :             :      * @param callback 成功/失敗通知。開始失敗時は呼ばない。</span>
+<span id="L180"><span class="lineNum">     180</span>                 :             :      * @return 転送を開始できた場合はtrue</span>
+<span id="L181"><span class="lineNum">     181</span>                 :             :      * @note dataはこの呼び出し後に破棄・変更できる。</span>
+<span id="L182"><span class="lineNum">     182</span>                 :             :      * transferの生存期間と通知方法はreadIT()と同じ。</span>
+<span id="L183"><span class="lineNum">     183</span>                 :             :      */</span>
+<span id="L184"><span class="lineNum">     184</span>                 :             :     template &lt;std::size_t Size&gt;</span>
+<span id="L185"><span class="lineNum">     185</span>                 :<span class="tlaGNC">           3 :     bool writeIT(uint8_t reg, std::span&lt;const uint8_t&gt; data,</span></span>
+<span id="L186"><span class="lineNum">     186</span>                 :             :                  I2CMemTransfer&lt;Size&gt;&amp; transfer,</span>
+<span id="L187"><span class="lineNum">     187</span>                 :             :                  typename I2CMemTransfer&lt;Size&gt;::Callback callback = nullptr) {</span>
+<span id="L188"><span class="lineNum">     188</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">           3 :         if(data.size() != Size) return false;</span></span>
+<span id="L189"><span class="lineNum">     189</span>                 :<span class="tlaGNC">           2 :         return startTransfer(reg, transfer, data, true, callback);</span></span>
+<span id="L190"><span class="lineNum">     190</span>                 :             :     }</span>
+<span id="L191"><span class="lineNum">     191</span>                 :             : </span>
+<span id="L192"><span class="lineNum">     192</span>                 :             : private:</span>
+<span id="L193"><span class="lineNum">     193</span>                 :             :     /**</span>
+<span id="L194"><span class="lineNum">     194</span>                 :             :      * @brief 保持する7bitアドレスが有効かを返す。</span>
+<span id="L195"><span class="lineNum">     195</span>                 :             :      */</span>
+<span id="L196"><span class="lineNum">     196</span>                 :<span class="tlaGNC">          81 :     bool isAddressValid() const {</span></span>
+<span id="L197"><span class="lineNum">     197</span>   [<span class="tlaGBC" title="Branch 0 was taken 80 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 2 was taken 77 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 3 times"> + </span>]:<span class="tlaGNC">          81 :         return deviceAddress_ != 0U &amp;&amp; deviceAddress_ &lt;= 0x7FU;</span></span>
+<span id="L198"><span class="lineNum">     198</span>                 :             :     }</span>
+<span id="L199"><span class="lineNum">     199</span>                 :             : </span>
+<span id="L200"><span class="lineNum">     200</span>                 :             :     /**</span>
+<span id="L201"><span class="lineNum">     201</span>                 :             :      * @brief アドレスとサイズを検証する。通信結果と生存期間は検証しない。</span>
+<span id="L202"><span class="lineNum">     202</span>                 :             :      */</span>
+<span id="L203"><span class="lineNum">     203</span>                 :<span class="tlaGNC">          77 :     bool areTransferParametersValid(std::size_t size) const {</span></span>
+<span id="L204"><span class="lineNum">     204</span>   [<span class="tlaGBC" title="Branch 0 was taken 75 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 73 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 2 times"> + </span>]:<span class="tlaGNC">         150 :         return isAddressValid() &amp;&amp; size != 0U &amp;&amp;</span></span>
+<span id="L205"><span class="lineNum">     205</span>         [<span class="tlaGBC" title="Branch 0 was taken 71 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">         150 :                size &lt;= std::numeric_limits&lt;uint16_t&gt;::max();</span></span>
+<span id="L206"><span class="lineNum">     206</span>                 :             :     }</span>
+<span id="L207"><span class="lineNum">     207</span>                 :             : </span>
+<span id="L208"><span class="lineNum">     208</span>                 :             :     /**</span>
+<span id="L209"><span class="lineNum">     209</span>                 :             :      * @brief 転送オブジェクトを確保して割り込み転送を開始する。</span>
+<span id="L210"><span class="lineNum">     210</span>                 :             :      */</span>
+<span id="L211"><span class="lineNum">     211</span>                 :             :     template &lt;std::size_t Size&gt;</span>
+<span id="L212"><span class="lineNum">     212</span>                 :<span class="tlaGNC">           8 :     bool startTransfer(uint8_t reg, I2CMemTransfer&lt;Size&gt;&amp; transfer,</span></span>
+<span id="L213"><span class="lineNum">     213</span>                 :             :                        std::span&lt;const uint8_t&gt; source, bool write,</span>
+<span id="L214"><span class="lineNum">     214</span>                 :             :                        typename I2CMemTransfer&lt;Size&gt;::Callback callback) {</span>
+<span id="L215"><span class="lineNum">     215</span>                 :             :         using State = typename I2CMemTransfer&lt;Size&gt;::State;</span>
+<span id="L216"><span class="lineNum">     216</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">           8 :         if(!areTransferParametersValid(Size)) return false;</span></span>
+<span id="L217"><span class="lineNum">     217</span>                 :             :         // 状態とバッファの確保だけを保護し、コピー中は割り込みを禁止しない。</span>
+<span id="L218"><span class="lineNum">     218</span>                 :             :         {</span>
+<span id="L219"><span class="lineNum">     219</span>                 :             :             [[maybe_unused]] CriticalSection lock;</span>
+<span id="L220"><span class="lineNum">     220</span>   [<span class="tlaGBC" title="Branch 0 was taken 8 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 6 times"> + </span>]:<span class="tlaGNC">          16 :             if(transfer.state_ == State::Preparing ||</span></span>
+<span id="L221"><span class="lineNum">     221</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span>]:<span class="tlaGNC">           8 :                transfer.state_ == State::Busy)</span></span>
+<span id="L222"><span class="lineNum">     222</span>                 :<span class="tlaGNC">           2 :                 return false;</span></span>
+<span id="L223"><span class="lineNum">     223</span>                 :<span class="tlaGNC">           6 :             transfer.state_ = State::Preparing;</span></span>
+<span id="L224"><span class="lineNum">     224</span>                 :             :         }</span>
+<span id="L225"><span class="lineNum">     225</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">           6 :         if(write) {</span></span>
+<span id="L226"><span class="lineNum">     226</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           1 :             std::copy(source.begin(), source.end(), transfer.buffer_.begin());</span></span>
+<span id="L227"><span class="lineNum">     227</span>                 :             :         }</span>
+<span id="L228"><span class="lineNum">     228</span>                 :             : </span>
+<span id="L229"><span class="lineNum">     229</span>                 :             :         [[maybe_unused]] CriticalSection lock;</span>
+<span id="L230"><span class="lineNum">     230</span>                 :<span class="tlaGNC">           6 :         transfer.state_ = State::Busy;</span></span>
+<span id="L231"><span class="lineNum">     231</span>                 :<span class="tlaGNC">           6 :         transfer.callback_ = callback;</span></span>
+<span id="L232"><span class="lineNum">     232</span>                 :             :         const auto status =</span>
+<span id="L233"><span class="lineNum">     233</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">           7 :             write ? HAL_I2C_Mem_Write_IT(&amp;hi2c_, deviceAddress_ &lt;&lt; 1, reg,</span></span>
+<span id="L234"><span class="lineNum">     234</span>                 :             :                                          I2C_MEMADD_SIZE_8BIT,</span>
+<span id="L235"><span class="lineNum">     235</span>                 :             :                                          transfer.buffer_.data(), Size)</span>
+<span id="L236"><span class="lineNum">     236</span>                 :<span class="tlaGNC">          10 :                   : HAL_I2C_Mem_Read_IT(&amp;hi2c_, deviceAddress_ &lt;&lt; 1, reg,</span></span>
+<span id="L237"><span class="lineNum">     237</span>                 :             :                                         I2C_MEMADD_SIZE_8BIT,</span>
+<span id="L238"><span class="lineNum">     238</span>                 :             :                                         transfer.buffer_.data(), Size);</span>
+<span id="L239"><span class="lineNum">     239</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC">           6 :         if(status != HAL_OK) {</span></span>
+<span id="L240"><span class="lineNum">     240</span>                 :<span class="tlaGNC">           2 :             transfer.state_ = State::Error;</span></span>
+<span id="L241"><span class="lineNum">     241</span>                 :<span class="tlaGNC">           2 :             transfer.callback_ = nullptr;</span></span>
+<span id="L242"><span class="lineNum">     242</span>                 :             :         }</span>
+<span id="L243"><span class="lineNum">     243</span>                 :<span class="tlaGNC">           6 :         return status == HAL_OK;</span></span>
+<span id="L244"><span class="lineNum">     244</span>                 :             :     }</span>
+<span id="L245"><span class="lineNum">     245</span>                 :             : </span>
+<span id="L246"><span class="lineNum">     246</span>                 :             :     I2C_HandleTypeDef&amp; hi2c_;</span>
+<span id="L247"><span class="lineNum">     247</span>                 :             :     const uint8_t deviceAddress_;</span>
+<span id="L248"><span class="lineNum">     248</span>                 :             : };</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com//linux-test-project/lcov" target="_parent">LCOV version 2.0-1</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>

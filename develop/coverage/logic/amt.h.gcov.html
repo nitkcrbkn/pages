@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">logic</a> - amt.h<span style="font-size: 80%;"> (source / <a href="amt.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory logic">logic</a> - amt.h<span style="font-size: 80%;"> (source / <a href="amt.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -101,7 +101,7 @@
 <span id="L23"><span class="lineNum">      23</span>                 :             :     volatile uint32_t a_count_ = 0;</span>
 <span id="L24"><span class="lineNum">      24</span>                 :             :     volatile uint32_t b_count_ = 0;</span>
 <span id="L25"><span class="lineNum">      25</span>                 :             : </span>
-<span id="L26"><span class="lineNum">      26</span>                 :<span class="tlaGNC tlaBgGNC">          25 :     void refreshRawCount() override {}</span></span>
+<span id="L26"><span class="lineNum">      26</span>                 :<span class="tlaGNC">          25 :     void refreshRawCount() override {}</span></span>
 <span id="L27"><span class="lineNum">      27</span>                 :<span class="tlaGNC">          42 :     void resetBackend() override {</span></span>
 <span id="L28"><span class="lineNum">      28</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 36 times"> + </span>]:<span class="tlaGNC">          42 :         if(initialized_)</span></span>
 <span id="L29"><span class="lineNum">      29</span>   [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 5 times"> + </span>]:<span class="tlaGNC">          12 :             previous_ab_ = static_cast&lt;uint8_t&gt;((gpio_.read(PIN_A) ? 2U : 0U) |</span></span>
@@ -340,11 +340,11 @@
 <span id="L257"><span class="lineNum">     257</span>                 :             :             // solely responsible for the subsequent Update callback.</span>
 <span id="L258"><span class="lineNum">     258</span>         [<span class="tlaGBC" title="Branch 0 was taken 32910 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">       32918 :             if(!update_pending &amp;&amp;</span></span>
 <span id="L259"><span class="lineNum">     259</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 32910 times"> + </span>]:<span class="tlaGNC">       32910 :                __HAL_TIM_GET_FLAG(&amp;timer_, TIM_FLAG_UPDATE) != 0U) {</span></span>
-<span id="L260"><span class="lineNum">     260</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 current = static_cast&lt;uint16_t&gt;(__HAL_TIM_GET_COUNTER(&amp;timer_));</span></span>
+<span id="L260"><span class="lineNum">     260</span>                 :<span class="tlaUNC">           0 :                 current = static_cast&lt;uint16_t&gt;(__HAL_TIM_GET_COUNTER(&amp;timer_));</span></span>
 <span id="L261"><span class="lineNum">     261</span>                 :<span class="tlaUNC">           0 :                 effective_wrap +=</span></span>
 <span id="L262"><span class="lineNum">     262</span>                 :<span class="tlaUNC">           0 :                     pendingWrapDelta(static_cast&lt;uint16_t&gt;(current));</span></span>
 <span id="L263"><span class="lineNum">     263</span>                 :             :             }</span>
-<span id="L264"><span class="lineNum">     264</span>                 :<span class="tlaGNC tlaBgGNC">       32918 :             const int64_t extended =</span></span>
+<span id="L264"><span class="lineNum">     264</span>                 :<span class="tlaGNC">       32918 :             const int64_t extended =</span></span>
 <span id="L265"><span class="lineNum">     265</span>                 :<span class="tlaGNC">       32918 :                 effective_wrap * COUNTER16_MODULUS + current;</span></span>
 <span id="L266"><span class="lineNum">     266</span>                 :<span class="tlaGNC">       32918 :             raw_count_ = checkedInt32(extended);</span></span>
 <span id="L267"><span class="lineNum">     267</span>                 :             :         }</span>
@@ -498,12 +498,12 @@
 <span id="L411"><span class="lineNum">     411</span>                 :             :         const int64_t target_raw_extended =</span>
 <span id="L412"><span class="lineNum">     412</span>                 :<span class="tlaGNC">          22 :             static_cast&lt;int64_t&gt;(target_position_count) - correction_offset_;</span></span>
 <span id="L413"><span class="lineNum">     413</span>   [<span class="tlaGBC" title="Branch 0 was taken 22 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 22 times"> + </span>]:<span class="tlaGNC">          22 :         if(target_raw_extended &lt; INT32_MIN || target_raw_extended &gt; INT32_MAX) {</span></span>
-<span id="L414"><span class="lineNum">     414</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             return false;</span></span>
+<span id="L414"><span class="lineNum">     414</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L415"><span class="lineNum">     415</span>                 :             :         }</span>
-<span id="L416"><span class="lineNum">     416</span>                 :<span class="tlaGNC tlaBgGNC">          22 :         const int32_t target_raw = static_cast&lt;int32_t&gt;(target_raw_extended);</span></span>
+<span id="L416"><span class="lineNum">     416</span>                 :<span class="tlaGNC">          22 :         const int32_t target_raw = static_cast&lt;int32_t&gt;(target_raw_extended);</span></span>
 <span id="L417"><span class="lineNum">     417</span>                 :<span class="tlaGNC">          22 :         const int32_t arm_start_raw = raw_count_;</span></span>
-<span id="L418"><span class="lineNum">     418</span>                 :<span class="tlaGNC">          22 :         const Direction arm_direction =</span></span>
-<span id="L419"><span class="lineNum">     419</span>         [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 11 times"> + </span>]:<span class="tlaGNC">          33 :             direction == TriggerDirection::Forward   ? Direction::Forward</span></span>
+<span id="L418"><span class="lineNum">     418</span>                 :<span class="tlaGNC">          14 :         const Direction arm_direction =</span></span>
+<span id="L419"><span class="lineNum">     419</span>         [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 11 times"> + </span>]:<span class="tlaGNC">          22 :             direction == TriggerDirection::Forward   ? Direction::Forward</span></span>
 <span id="L420"><span class="lineNum">     420</span>         [<span class="tlaGBC" title="Branch 0 was taken 8 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          11 :             : direction == TriggerDirection::Reverse ? Direction::Reverse</span></span>
 <span id="L421"><span class="lineNum">     421</span>                 :<span class="tlaGNC">           8 :             : target_raw &gt; arm_start_raw             ? Direction::Forward</span></span>
 <span id="L422"><span class="lineNum">     422</span>                 :             :                                                      : Direction::Reverse;</span>
@@ -528,7 +528,7 @@
 <span id="L441"><span class="lineNum">     441</span>                 :<span class="tlaGNC">          19 :         snapshotRawCount();</span></span>
 <span id="L442"><span class="lineNum">     442</span>                 :             :         const bool target_passed = arm_direction == Direction::Forward</span>
 <span id="L443"><span class="lineNum">     443</span>         [<span class="tlaGBC" title="Branch 0 was taken 16 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          19 :                                        ? raw_count_ &gt;= target_raw</span></span>
-<span id="L444"><span class="lineNum">     444</span>                 :<span class="tlaGNC">           3 :                                        : raw_count_ &lt;= target_raw;</span></span>
+<span id="L444"><span class="lineNum">     444</span>                 :<span class="tlaGNC">          19 :                                        : raw_count_ &lt;= target_raw;</span></span>
 <span id="L445"><span class="lineNum">     445</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 18 times"> + </span>]:<span class="tlaGNC">          19 :         if(target_passed) {</span></span>
 <span id="L446"><span class="lineNum">     446</span>                 :<span class="tlaGNC">           1 :             trigger_callback_ = nullptr;</span></span>
 <span id="L447"><span class="lineNum">     447</span>                 :<span class="tlaGNC">           1 :             trigger_context_ = nullptr;</span></span>
@@ -542,12 +542,12 @@
 <span id="L455"><span class="lineNum">     455</span>                 :             :     /** @brief 予約中のPosition Triggerを取り消す。 */</span>
 <span id="L456"><span class="lineNum">     456</span>                 :<span class="tlaGNC">          46 :     void cancelPositionTrigger() {</span></span>
 <span id="L457"><span class="lineNum">     457</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 46 times"> + </span>]:<span class="tlaGNC">          46 :         if(!initialized_) {</span></span>
-<span id="L458"><span class="lineNum">     458</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             trigger_armed_ = false;</span></span>
+<span id="L458"><span class="lineNum">     458</span>                 :<span class="tlaUNC">           0 :             trigger_armed_ = false;</span></span>
 <span id="L459"><span class="lineNum">     459</span>                 :<span class="tlaUNC">           0 :             trigger_callback_ = nullptr;</span></span>
 <span id="L460"><span class="lineNum">     460</span>                 :<span class="tlaUNC">           0 :             trigger_context_ = nullptr;</span></span>
 <span id="L461"><span class="lineNum">     461</span>                 :<span class="tlaUNC">           0 :             return;</span></span>
 <span id="L462"><span class="lineNum">     462</span>                 :             :         }</span>
-<span id="L463"><span class="lineNum">     463</span>                 :<span class="tlaGNC tlaBgGNC">          46 :         CompareChannelInfo compare_info{};</span></span>
+<span id="L463"><span class="lineNum">     463</span>                 :<span class="tlaGNC">          46 :         CompareChannelInfo compare_info{};</span></span>
 <span id="L464"><span class="lineNum">     464</span>                 :             :         CriticalSection cs;</span>
 <span id="L465"><span class="lineNum">     465</span>         [<span class="tlaGBC" title="Branch 0 was taken 43 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          46 :         if(resolveCompareChannel(compare_channel_, compare_info))</span></span>
 <span id="L466"><span class="lineNum">     466</span>                 :<span class="tlaGNC">          43 :             __HAL_TIM_DISABLE_IT(&amp;timer_, compare_info.interrupt_mask);</span></span>
@@ -624,8 +624,8 @@
 <span id="L535"><span class="lineNum">     535</span>   [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 10 times"> + </span>]:<span class="tlaGNC">          16 :             if(event_direction == Direction::Forward &amp;&amp; current &lt; compare)</span></span>
 <span id="L536"><span class="lineNum">     536</span>                 :<span class="tlaGNC">           1 :                 event_base -= COUNTER16_MODULUS;</span></span>
 <span id="L537"><span class="lineNum">     537</span>   [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 5 times"> + </span>]:<span class="tlaGNC">          15 :             else if(event_direction == Direction::Reverse &amp;&amp; current &gt; compare)</span></span>
-<span id="L538"><span class="lineNum">     538</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 event_base += COUNTER16_MODULUS;</span></span>
-<span id="L539"><span class="lineNum">     539</span>                 :<span class="tlaGNC tlaBgGNC">          16 :             event_raw = checkedInt32(event_base + compare);</span></span>
+<span id="L538"><span class="lineNum">     538</span>                 :<span class="tlaUNC">           0 :                 event_base += COUNTER16_MODULUS;</span></span>
+<span id="L539"><span class="lineNum">     539</span>                 :<span class="tlaGNC">          16 :             event_raw = checkedInt32(event_base + compare);</span></span>
 <span id="L540"><span class="lineNum">     540</span>                 :             :         }</span>
 <span id="L541"><span class="lineNum">     541</span>                 :             :         // A 16-bit CCR matches once per hardware wrap. Ignore earlier/later</span>
 <span id="L542"><span class="lineNum">     542</span>                 :             :         // aliases and keep the one-shot armed for the intended cumulative turn.</span>

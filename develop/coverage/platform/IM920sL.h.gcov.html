@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">platform</a> - IM920sL.h<span style="font-size: 80%;"> (source / <a href="IM920sL.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory platform">platform</a> - IM920sL.h<span style="font-size: 80%;"> (source / <a href="IM920sL.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -228,7 +228,7 @@
 <span id="L150"><span class="lineNum">     150</span>                 :             :         Packet,</span>
 <span id="L151"><span class="lineNum">     151</span>                 :             :     };</span>
 <span id="L152"><span class="lineNum">     152</span>                 :             : </span>
-<span id="L153"><span class="lineNum">     153</span>                 :<span class="tlaGNC tlaBgGNC">           7 :     bool captureLatestPacket() {</span></span>
+<span id="L153"><span class="lineNum">     153</span>                 :<span class="tlaGNC">           7 :     bool captureLatestPacket() {</span></span>
 <span id="L154"><span class="lineNum">     154</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           7 :         if(latestPacketCallback == nullptr || rxLength &lt; 11 ||</span></span>
 <span id="L155"><span class="lineNum">     155</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           2 :            rxLine[2] != ',' || rxLine[7] != ',' || rxLine[10] != ':') {</span></span>
 <span class="lineNum">        </span>          <span class="tlaUNC" title="Branch 4 was not taken"> - </span><span class="tlaGBC" title="Branch 5 was taken 2 times"> + </span>]
@@ -244,10 +244,10 @@
 <span id="L165"><span class="lineNum">     165</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           6 :         if(hexValue(rxLine[0]) &lt; 0 || hexValue(rxLine[1]) &lt; 0 ||</span></span>
 <span id="L166"><span class="lineNum">     166</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 2 times"> + </span> :<span class="tlaGNC">           6 :            hexValue(rxLine[8]) &lt; 0 || hexValue(rxLine[9]) &lt; 0) {</span></span>
 <span class="lineNum">        </span>          <span class="tlaUNC" title="Branch 4 was not taken"> - </span><span class="tlaGBC" title="Branch 5 was taken 2 times"> + </span>]
-<span id="L167"><span class="lineNum">     167</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             return false;</span></span>
+<span id="L167"><span class="lineNum">     167</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L168"><span class="lineNum">     168</span>                 :             :         }</span>
 <span id="L169"><span class="lineNum">     169</span>                 :             : </span>
-<span id="L170"><span class="lineNum">     170</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC tlaBgGNC">           6 :         return latestPacketCallback(</span></span>
+<span id="L170"><span class="lineNum">     170</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           6 :         return latestPacketCallback(</span></span>
 <span id="L171"><span class="lineNum">     171</span>                 :             :             latestPacketCallbackContext, static_cast&lt;uint16_t&gt;(senderNode),</span>
 <span id="L172"><span class="lineNum">     172</span>                 :<span class="tlaGNC">           4 :             std::string_view(rxLine + 11, rxLength - 11), millis());</span></span>
 <span id="L173"><span class="lineNum">     173</span>                 :             :     }</span>
@@ -267,11 +267,11 @@
 <span id="L187"><span class="lineNum">     187</span>                 :             :                                                            RX_QUEUE_SIZE);</span>
 <span id="L188"><span class="lineNum">     188</span>                 :<span class="tlaGNC">           6 :                         ++rxQueueCount;</span></span>
 <span id="L189"><span class="lineNum">     189</span>                 :             :                     } else {</span>
-<span id="L190"><span class="lineNum">     190</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                         rxQueueOverflow = true;</span></span>
+<span id="L190"><span class="lineNum">     190</span>                 :<span class="tlaUNC">           0 :                         rxQueueOverflow = true;</span></span>
 <span id="L191"><span class="lineNum">     191</span>                 :             :                     }</span>
 <span id="L192"><span class="lineNum">     192</span>                 :             :                 }</span>
 <span id="L193"><span class="lineNum">     193</span>                 :             :             }</span>
-<span id="L194"><span class="lineNum">     194</span>                 :<span class="tlaGNC tlaBgGNC">           7 :             rxLength = 0;</span></span>
+<span id="L194"><span class="lineNum">     194</span>                 :<span class="tlaGNC">           7 :             rxLength = 0;</span></span>
 <span id="L195"><span class="lineNum">     195</span>                 :<span class="tlaGNC">           7 :             rxLine[0] = '\0';</span></span>
 <span id="L196"><span class="lineNum">     196</span>                 :<span class="tlaGNC">           7 :             lineOverflow = false;</span></span>
 <span id="L197"><span class="lineNum">     197</span>                 :<span class="tlaGNC">           7 :             return;</span></span>
@@ -282,19 +282,19 @@
 <span id="L202"><span class="lineNum">     202</span>                 :<span class="tlaGNC">          83 :                 rxLine[rxLength++] = static_cast&lt;char&gt;(value);</span></span>
 <span id="L203"><span class="lineNum">     203</span>                 :<span class="tlaGNC">          83 :                 rxLine[rxLength] = '\0';</span></span>
 <span id="L204"><span class="lineNum">     204</span>                 :             :             } else {</span>
-<span id="L205"><span class="lineNum">     205</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 lineOverflow = true;</span></span>
+<span id="L205"><span class="lineNum">     205</span>                 :<span class="tlaUNC">           0 :                 lineOverflow = true;</span></span>
 <span id="L206"><span class="lineNum">     206</span>                 :             :             }</span>
 <span id="L207"><span class="lineNum">     207</span>                 :             :         }</span>
 <span id="L208"><span class="lineNum">     208</span>                 :             :     }</span>
 <span id="L209"><span class="lineNum">     209</span>                 :             : </span>
-<span id="L210"><span class="lineNum">     210</span>                 :<span class="tlaGNC tlaBgGNC">          34 :     static int hexValue(char c) {</span></span>
+<span id="L210"><span class="lineNum">     210</span>                 :<span class="tlaGNC">          34 :     static int hexValue(char c) {</span></span>
 <span id="L211"><span class="lineNum">     211</span>   [<span class="tlaGBC" title="Branch 0 was taken 34 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 25 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 9 times"> + </span>]:<span class="tlaGNC">          34 :         if(c &gt;= '0' &amp;&amp; c &lt;= '9') return c - '0';</span></span>
 <span id="L212"><span class="lineNum">     212</span>   [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           9 :         if(c &gt;= 'A' &amp;&amp; c &lt;= 'F') return c - 'A' + 10;</span></span>
-<span id="L213"><span class="lineNum">     213</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC tlaBgUNC">           0 :         if(c &gt;= 'a' &amp;&amp; c &lt;= 'f') return c - 'a' + 10;</span></span>
+<span id="L213"><span class="lineNum">     213</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC">           0 :         if(c &gt;= 'a' &amp;&amp; c &lt;= 'f') return c - 'a' + 10;</span></span>
 <span id="L214"><span class="lineNum">     214</span>                 :<span class="tlaUNC">           0 :         return -1;</span></span>
 <span id="L215"><span class="lineNum">     215</span>                 :             :     }</span>
 <span id="L216"><span class="lineNum">     216</span>                 :             : </span>
-<span id="L217"><span class="lineNum">     217</span>                 :<span class="tlaGNC tlaBgGNC">           6 :     static bool parseHex(std::string_view value, unsigned int &amp;result) {</span></span>
+<span id="L217"><span class="lineNum">     217</span>                 :<span class="tlaGNC">           6 :     static bool parseHex(std::string_view value, unsigned int &amp;result) {</span></span>
 <span id="L218"><span class="lineNum">     218</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span>]:<span class="tlaGNC">           6 :         if(value.empty()) return false;</span></span>
 <span id="L219"><span class="lineNum">     219</span>                 :<span class="tlaGNC">           6 :         result = 0;</span></span>
 <span id="L220"><span class="lineNum">     220</span>         [<span class="tlaGBC" title="Branch 0 was taken 18 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span>]:<span class="tlaGNC">          24 :         for(char c : value) {</span></span>
@@ -324,10 +324,10 @@
 <span id="L244"><span class="lineNum">     244</span>   [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           6 :            !parseHex(lineView.substr(secondComma + 1, 2), rssi) ||</span></span>
 <span class="lineNum">        </span>    <span class="tlaGBC" title="Branch 4 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span><span class="tlaUNC" title="Branch 6 was not taken"> - </span><span class="tlaGBC" title="Branch 7 was taken 3 times"> + </span>]
 <span id="L245"><span class="lineNum">     245</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">           3 :            sender &gt; 0xFFFF) {</span></span>
-<span id="L246"><span class="lineNum">     246</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             return false;</span></span>
+<span id="L246"><span class="lineNum">     246</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L247"><span class="lineNum">     247</span>                 :             :         }</span>
 <span id="L248"><span class="lineNum">     248</span>                 :             : </span>
-<span id="L249"><span class="lineNum">     249</span>                 :<span class="tlaGNC tlaBgGNC">           3 :         packet.senderNode = static_cast&lt;uint16_t&gt;(sender);</span></span>
+<span id="L249"><span class="lineNum">     249</span>                 :<span class="tlaGNC">           3 :         packet.senderNode = static_cast&lt;uint16_t&gt;(sender);</span></span>
 <span id="L250"><span class="lineNum">     250</span>                 :<span class="tlaGNC">           3 :         packet.rssi = static_cast&lt;int8_t&gt;(rssi);</span></span>
 <span id="L251"><span class="lineNum">     251</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         packet.rawPayload = lineView.substr(colon + 1);</span></span>
 <span id="L252"><span class="lineNum">     252</span>                 :<span class="tlaGNC">           3 :         return true;</span></span>
@@ -343,7 +343,7 @@
 <span id="L261"><span class="lineNum">     261</span>                 :<span class="tlaGNC">           6 :             return;</span></span>
 <span id="L262"><span class="lineNum">     262</span>                 :             :         }</span>
 <span id="L263"><span class="lineNum">     263</span>                 :             : </span>
-<span id="L264"><span class="lineNum">     264</span>                 :<span class="tlaUNC tlaBgUNC">           0 :         const size_t colon = lineView.find(':');</span></span>
+<span id="L264"><span class="lineNum">     264</span>                 :<span class="tlaUNC">           0 :         const size_t colon = lineView.find(':');</span></span>
 <span id="L265"><span class="lineNum">     265</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC">           0 :         if(colon == std::string_view::npos) {</span></span>
 <span id="L266"><span class="lineNum">     266</span>                 :<span class="tlaUNC">           0 :             reserved = -1;</span></span>
 <span id="L267"><span class="lineNum">     267</span>                 :<span class="tlaUNC">           0 :             return;</span></span>
@@ -366,7 +366,7 @@
 <span id="L283"><span class="lineNum">     283</span>                 :             :      * @param uartManager IM920sLと接続されたUARTのUartManagerです。</span>
 <span id="L284"><span class="lineNum">     284</span>                 :             :      * @param callback 従来形式の受信値コールバックです。不要な場合はnullptrを指定します。</span>
 <span id="L285"><span class="lineNum">     285</span>                 :             :      */</span>
-<span id="L286"><span class="lineNum">     286</span>                 :<span class="tlaGNC tlaBgGNC">           2 :     BaseIM920sL(UartManager &amp;uartManager, CallBack callback = nullptr)</span></span>
+<span id="L286"><span class="lineNum">     286</span>                 :<span class="tlaGNC">           2 :     BaseIM920sL(UartManager &amp;uartManager, CallBack callback = nullptr)</span></span>
 <span id="L287"><span class="lineNum">     287</span>                 :<span class="tlaGNC">           2 :         : uart(uartManager), rxCallback(callback) {</span></span>
 <span id="L288"><span class="lineNum">     288</span>                 :<span class="tlaGNC">           2 :         uart.set_callback(this, [](void *owner, uint8_t *data, size_t length) {</span></span>
 <span id="L289"><span class="lineNum">     289</span>                 :<span class="tlaGNC">          97 :             auto *self = static_cast&lt;BaseIM920sL *&gt;(owner);</span></span>
@@ -551,10 +551,10 @@
 <span id="L468"><span class="lineNum">     468</span>   [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           6 :         if(parsed &amp;&amp; packetCallback) packetCallback(packet);</span></span>
 <span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
 <span id="L469"><span class="lineNum">     469</span>   [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 3 times"> + </span>]:<span class="tlaGNC">           6 :         if(parsed &amp;&amp; packetCallbackWithContext) {</span></span>
-<span id="L470"><span class="lineNum">     470</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC tlaBgUNC">           0 :             packetCallbackWithContext(packetCallbackContext, packet);</span></span>
+<span id="L470"><span class="lineNum">     470</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC">           0 :             packetCallbackWithContext(packetCallbackContext, packet);</span></span>
 <span id="L471"><span class="lineNum">     471</span>                 :             :         }</span>
 <span id="L472"><span class="lineNum">     472</span>                 :             : </span>
-<span id="L473"><span class="lineNum">     473</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC tlaBgGNC">           6 :         bufToReserved();</span></span>
+<span id="L473"><span class="lineNum">     473</span>         [<span class="tlaGBC" title="Branch 0 was taken 6 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           6 :         bufToReserved();</span></span>
 <span id="L474"><span class="lineNum">     474</span>   [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 6 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           6 :         if(rxCallback) rxCallback(reserved);</span></span>
 <span id="L475"><span class="lineNum">     475</span>                 :             : </span>
 <span id="L476"><span class="lineNum">     476</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">           6 :         return parsed ? ProcessLineResult::Packet</span></span>

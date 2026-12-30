@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">logic</a> - DJI.h<span style="font-size: 80%;"> (source / <a href="DJI.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory logic">logic</a> - DJI.h<span style="font-size: 80%;"> (source / <a href="DJI.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -207,7 +207,7 @@
 <span id="L129"><span class="lineNum">     129</span>                 :             :      * @brief Construct a new ESC object</span>
 <span id="L130"><span class="lineNum">     130</span>                 :             :      * @param canmgr can,fdcanどちらでもよい 依存注入で入れ替え可能</span>
 <span id="L131"><span class="lineNum">     131</span>                 :             :      */</span>
-<span id="L132"><span class="lineNum">     132</span>                 :<span class="tlaGNC tlaBgGNC">          44 :     ESC(CanSystem::ICanController &amp;canmgr)</span></span>
+<span id="L132"><span class="lineNum">     132</span>                 :<span class="tlaGNC">          44 :     ESC(CanSystem::ICanController &amp;canmgr)</span></span>
 <span id="L133"><span class="lineNum">     133</span>   [<span class="tlaGBC" title="Branch 0 was taken 44 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 44 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">         220 :         : canMgr(canmgr)  //!&lt; インスタンス参照を渡す</span></span>
 <span id="L134"><span class="lineNum">     134</span>                 :<span class="tlaGNC">          44 :     {}</span></span>
 <span id="L135"><span class="lineNum">     135</span>                 :             : </span>
@@ -259,7 +259,7 @@
 <span id="L181"><span class="lineNum">     181</span>                 :<span class="tlaGNC">         376 :             isC610[i] = true;</span></span>
 <span id="L182"><span class="lineNum">     182</span>                 :             :         }</span>
 <span id="L183"><span class="lineNum">     183</span>                 :             : </span>
-<span id="L184"><span class="lineNum">     184</span>         [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 47 times"> + </span>]:<span class="tlaGNC">          58 :         for(int v : C620IDX) {</span></span>
+<span id="L184"><span class="lineNum">     184</span>         [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 47 times"> + </span>]:<span class="tlaGNC">         105 :         for(int v : C620IDX) {</span></span>
 <span id="L185"><span class="lineNum">     185</span>   [<span class="tlaGBC" title="Branch 0 was taken 11 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 11 times"> + </span>]:<span class="tlaGNC">          11 :             if((v - 1) &lt; 0 || (v - 1) &gt;= numOfMotor) continue;</span></span>
 <span id="L186"><span class="lineNum">     186</span>                 :<span class="tlaGNC">          11 :             isC610[v - 1] = false;</span></span>
 <span id="L187"><span class="lineNum">     187</span>                 :<span class="tlaGNC">          11 :             scaleFactor[v - 1] = C620_SCALE_FACTOR;</span></span>
@@ -317,14 +317,14 @@
 <span id="L238"><span class="lineNum">     238</span>                 :             :         }</span>
 <span id="L239"><span class="lineNum">     239</span>                 :             : </span>
 <span id="L240"><span class="lineNum">     240</span>   [<span class="tlaGBC" title="Branch 0 was taken 19 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 19 times"> + </span>]:<span class="tlaGNC">          19 :         if(!canMgr.send(CAN_ID1, txData1)) {</span></span>
-<span id="L241"><span class="lineNum">     241</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             return false;</span></span>
+<span id="L241"><span class="lineNum">     241</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L242"><span class="lineNum">     242</span>                 :             :         }</span>
-<span id="L243"><span class="lineNum">     243</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 18 times"> + </span>]:<span class="tlaGNC tlaBgGNC">          19 :         if(numOfMotor &gt; 4) {</span></span>
+<span id="L243"><span class="lineNum">     243</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 18 times"> + </span>]:<span class="tlaGNC">          19 :         if(numOfMotor &gt; 4) {</span></span>
 <span id="L244"><span class="lineNum">     244</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 1 time"> + </span>]:<span class="tlaGNC">           1 :             if(!canMgr.send(CAN_ID2, txData2)) {</span></span>
-<span id="L245"><span class="lineNum">     245</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 return false;</span></span>
+<span id="L245"><span class="lineNum">     245</span>                 :<span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L246"><span class="lineNum">     246</span>                 :             :             }</span>
 <span id="L247"><span class="lineNum">     247</span>                 :             :         }</span>
-<span id="L248"><span class="lineNum">     248</span>                 :<span class="tlaGNC tlaBgGNC">          19 :         return true;</span></span>
+<span id="L248"><span class="lineNum">     248</span>                 :<span class="tlaGNC">          19 :         return true;</span></span>
 <span id="L249"><span class="lineNum">     249</span>                 :             :     }</span>
 <span id="L250"><span class="lineNum">     250</span>                 :             : </span>
 <span id="L251"><span class="lineNum">     251</span>                 :             :     void registerRxCallback(CallBack cb) { rxCallback = cb; }</span>
@@ -355,11 +355,11 @@
 <span id="L276"><span class="lineNum">     276</span>                 :<span class="tlaGNC">           1 :             received[motorID].speed -= 1 &lt;&lt; 16;  // two's complement補正</span></span>
 <span id="L277"><span class="lineNum">     277</span>                 :             :         }</span>
 <span id="L278"><span class="lineNum">     278</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 16 times"> + </span>]:<span class="tlaGNC">          16 :         if(received[motorID].torqueCurrent &amp; 0x8000) {</span></span>
-<span id="L279"><span class="lineNum">     279</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             received[motorID].torqueCurrent -= 1 &lt;&lt; 16;</span></span>
+<span id="L279"><span class="lineNum">     279</span>                 :<span class="tlaUNC">           0 :             received[motorID].torqueCurrent -= 1 &lt;&lt; 16;</span></span>
 <span id="L280"><span class="lineNum">     280</span>                 :             :         }</span>
 <span id="L281"><span class="lineNum">     281</span>                 :             : </span>
 <span id="L282"><span class="lineNum">     282</span>                 :             :         // 多回転トラッキング (8192 → 0 / 0 → 8192 のwrapを検出)</span>
-<span id="L283"><span class="lineNum">     283</span>         [<span class="tlaGBC" title="Branch 0 was taken 12 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC tlaBgGNC">          16 :         if(!roundReady[motorID]) {</span></span>
+<span id="L283"><span class="lineNum">     283</span>         [<span class="tlaGBC" title="Branch 0 was taken 12 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC">          16 :         if(!roundReady[motorID]) {</span></span>
 <span id="L284"><span class="lineNum">     284</span>                 :<span class="tlaGNC">          12 :             roundReady[motorID] = true;</span></span>
 <span id="L285"><span class="lineNum">     285</span>                 :             :         } else {</span>
 <span id="L286"><span class="lineNum">     286</span>                 :<span class="tlaGNC">           4 :             int diff = newAngle - prevRawAngle[motorID];</span></span>
@@ -372,10 +372,10 @@
 <span id="L293"><span class="lineNum">     293</span>                 :<span class="tlaGNC">          16 :         prevRawAngle[motorID] = newAngle;</span></span>
 <span id="L294"><span class="lineNum">     294</span>                 :             : </span>
 <span id="L295"><span class="lineNum">     295</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 16 times"> + </span>]:<span class="tlaGNC">          16 :         if(rxCallback) {</span></span>
-<span id="L296"><span class="lineNum">     296</span>                 :<span class="tlaUNC tlaBgUNC">           0 :             rxCallback(motorID, received[motorID]);</span></span>
+<span id="L296"><span class="lineNum">     296</span>                 :<span class="tlaUNC">           0 :             rxCallback(motorID, received[motorID]);</span></span>
 <span id="L297"><span class="lineNum">     297</span>                 :             :         }</span>
 <span id="L298"><span class="lineNum">     298</span>                 :             : </span>
-<span id="L299"><span class="lineNum">     299</span>                 :<span class="tlaGNC tlaBgGNC">          16 :         return true;</span></span>
+<span id="L299"><span class="lineNum">     299</span>                 :<span class="tlaGNC">          16 :         return true;</span></span>
 <span id="L300"><span class="lineNum">     300</span>                 :             :     }</span>
 <span id="L301"><span class="lineNum">     301</span>                 :             : </span>
 <span id="L302"><span class="lineNum">     302</span>                 :             :     /**</span>
@@ -456,19 +456,19 @@
 <span id="L377"><span class="lineNum">     377</span>                 :             : </span>
 <span id="L378"><span class="lineNum">     378</span>                 :             :         // minMa &gt;= maxMa は無効</span>
 <span id="L379"><span class="lineNum">     379</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">           3 :         if(minMa &gt;= maxMa) {</span></span>
-<span id="L380"><span class="lineNum">     380</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC tlaBgUNC">           0 :             LOGE(&quot;[DJI] setCurrentLimit: invalid range (minMa=%d &gt;= maxMa=%d)&quot;,</span></span>
+<span id="L380"><span class="lineNum">     380</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC">           0 :             LOGE(&quot;[DJI] setCurrentLimit: invalid range (minMa=%d &gt;= maxMa=%d)&quot;,</span></span>
 <span id="L381"><span class="lineNum">     381</span>                 :             :                  minMa, maxMa);</span>
 <span id="L382"><span class="lineNum">     382</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L383"><span class="lineNum">     383</span>                 :             :         }</span>
 <span id="L384"><span class="lineNum">     384</span>                 :             : </span>
 <span id="L385"><span class="lineNum">     385</span>                 :             :         // 0Aが区間に含まれるかチェック</span>
-<span id="L386"><span class="lineNum">     386</span>   [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 3 times"> + </span>]:<span class="tlaGNC tlaBgGNC">           3 :         if(minMa &gt; 0 || maxMa &lt; 0) {</span></span>
-<span id="L387"><span class="lineNum">     387</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC tlaBgUNC">           0 :             LOGW(&quot;[DJI] setCurrentLimit: 0mA not in range [%d, %d]&quot;, minMa,</span></span>
+<span id="L386"><span class="lineNum">     386</span>   [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 3 times"> + </span>]:<span class="tlaGNC">           3 :         if(minMa &gt; 0 || maxMa &lt; 0) {</span></span>
+<span id="L387"><span class="lineNum">     387</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC">           0 :             LOGW(&quot;[DJI] setCurrentLimit: 0mA not in range [%d, %d]&quot;, minMa,</span></span>
 <span id="L388"><span class="lineNum">     388</span>                 :             :                  maxMa);</span>
 <span id="L389"><span class="lineNum">     389</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
 <span id="L390"><span class="lineNum">     390</span>                 :             :         }</span>
 <span id="L391"><span class="lineNum">     391</span>                 :             : </span>
-<span id="L392"><span class="lineNum">     392</span>                 :<span class="tlaGNC tlaBgGNC">           3 :         int i = motorNumber - 1;</span></span>
+<span id="L392"><span class="lineNum">     392</span>                 :<span class="tlaGNC">           3 :         int i = motorNumber - 1;</span></span>
 <span id="L393"><span class="lineNum">     393</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         int hardMin = isC610[i] ? C610_MIN_CURRENT : C620_MIN_CURRENT;</span></span>
 <span id="L394"><span class="lineNum">     394</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         int hardMax = isC610[i] ? C610_MAX_CURRENT : C620_MAX_CURRENT;</span></span>
 <span id="L395"><span class="lineNum">     395</span>                 :             :         CriticalSection lock;</span>

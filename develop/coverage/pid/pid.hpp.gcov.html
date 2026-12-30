@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">pid</a> - pid.hpp<span style="font-size: 80%;"> (source / <a href="pid.hpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory pid">pid</a> - pid.hpp<span style="font-size: 80%;"> (source / <a href="pid.hpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,19 +37,19 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
-            <td class="headerCovTableEntryLo">72.0&nbsp;%</td>
-            <td class="headerCovTableEntry">50</td>
-            <td class="headerCovTableEntry">36</td>
+            <td class="headerCovTableEntryLo">70.2&nbsp;%</td>
+            <td class="headerCovTableEntry">47</td>
+            <td class="headerCovTableEntry">33</td>
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -100,7 +100,7 @@
 <span id="L22"><span class="lineNum">      22</span>                 :             : namespace pid_detail {</span>
 <span id="L23"><span class="lineNum">      23</span>                 :             : </span>
 <span id="L24"><span class="lineNum">      24</span>                 :             : /** @brief [lo, hi] にクランプする。lo &gt; hi の場合の挙動は未定義扱い */</span>
-<span id="L25"><span class="lineNum">      25</span>                 :<span class="tlaGNC tlaBgGNC">        3300 : inline float clamp(float value, float lo, float hi) noexcept {</span></span>
+<span id="L25"><span class="lineNum">      25</span>                 :<span class="tlaGNC">        3300 : inline float clamp(float value, float lo, float hi) noexcept {</span></span>
 <span id="L26"><span class="lineNum">      26</span>                 :<span class="tlaGNC">        3300 :     return std::fmax(lo, std::fmin(hi, value));</span></span>
 <span id="L27"><span class="lineNum">      27</span>                 :             : }</span>
 <span id="L28"><span class="lineNum">      28</span>                 :             : </span>
@@ -152,7 +152,7 @@
 <span id="L74"><span class="lineNum">      74</span>                 :             : template &lt;class InputType, class OutputType&gt;</span>
 <span id="L75"><span class="lineNum">      75</span>                 :             : class PID : public AbstractController&lt;InputType, OutputType&gt; {</span>
 <span id="L76"><span class="lineNum">      76</span>                 :             : public:</span>
-<span id="L77"><span class="lineNum">      77</span>                 :<span class="tlaGNC">          39 :     PID() = default;</span></span>
+<span id="L77"><span class="lineNum">      77</span>                 :<span class="tlaGNC">          16 :     PID() = default;</span></span>
 <span id="L78"><span class="lineNum">      78</span>                 :             : </span>
 <span id="L79"><span class="lineNum">      79</span>                 :<span class="tlaGNC">          19 :     explicit PID(const PIDProfile&amp; pidProfile) : _pidProfile(pidProfile) {}</span></span>
 <span id="L80"><span class="lineNum">      80</span>                 :             : </span>
@@ -208,7 +208,7 @@
 <span id="L130"><span class="lineNum">     130</span>                 :             :      */</span>
 <span id="L131"><span class="lineNum">     131</span>                 :<span class="tlaGNC">        1100 :     OutputType calculate() override {</span></span>
 <span id="L132"><span class="lineNum">     132</span>                 :<span class="tlaGNC">        1100 :         const float dt = updateDt();</span></span>
-<span id="L133"><span class="lineNum">     133</span>   [<span class="tlaGBC" title="Branch 0 was taken 1100 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 62 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 1038 times"> + </span>]:<span class="tlaGNC">        1100 :         const bool validDt = std::isfinite(dt) &amp;&amp; (dt &gt; 0.0f);</span></span>
+<span id="L133"><span class="lineNum">     133</span>   [<span class="tlaGBC" title="Branch 0 was taken 1100 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 60 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 1040 times"> + </span>]:<span class="tlaGNC">        1100 :         const bool validDt = std::isfinite(dt) &amp;&amp; (dt &gt; 0.0f);</span></span>
 <span id="L134"><span class="lineNum">     134</span>                 :             : </span>
 <span id="L135"><span class="lineNum">     135</span>                 :<span class="tlaGNC">        1100 :         const float err = computeError();</span></span>
 <span id="L136"><span class="lineNum">     136</span>                 :             : </span>
@@ -288,11 +288,11 @@
 <span id="L210"><span class="lineNum">     210</span>                 :             : </span>
 <span id="L211"><span class="lineNum">     211</span>                 :             :     /** @brief D項(フィードバックベース微分)を計算する。初回/無効dt時は0 */</span>
 <span id="L212"><span class="lineNum">     212</span>                 :<span class="tlaGNC">        1100 :     float computeDerivative(bool validDt, float dt) const noexcept {</span></span>
-<span id="L213"><span class="lineNum">     213</span>   [<span class="tlaGBC" title="Branch 0 was taken 62 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1038 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 32 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 30 times"> + </span>]:<span class="tlaGNC">        1100 :         if(!validDt || !_hasLastFeedback) {</span></span>
-<span id="L214"><span class="lineNum">     214</span>                 :<span class="tlaGNC">        1070 :             return 0.0f;</span></span>
+<span id="L213"><span class="lineNum">     213</span>   [<span class="tlaGBC" title="Branch 0 was taken 60 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1040 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 32 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 28 times"> + </span>]:<span class="tlaGNC">        1100 :         if(!validDt || !_hasLastFeedback) {</span></span>
+<span id="L214"><span class="lineNum">     214</span>                 :<span class="tlaGNC">        1072 :             return 0.0f;</span></span>
 <span id="L215"><span class="lineNum">     215</span>                 :             :         }</span>
-<span id="L216"><span class="lineNum">     216</span>                 :<span class="tlaGNC">          30 :         return -_pidProfile.pidGain.dGain * (_feedback - _state.lastFeedback) /</span></span>
-<span id="L217"><span class="lineNum">     217</span>                 :<span class="tlaGNC">          30 :                dt;</span></span>
+<span id="L216"><span class="lineNum">     216</span>                 :<span class="tlaGNC">          28 :         return -_pidProfile.pidGain.dGain * (_feedback - _state.lastFeedback) /</span></span>
+<span id="L217"><span class="lineNum">     217</span>                 :<span class="tlaGNC">          28 :                dt;</span></span>
 <span id="L218"><span class="lineNum">     218</span>                 :             :     }</span>
 <span id="L219"><span class="lineNum">     219</span>                 :             : </span>
 <span id="L220"><span class="lineNum">     220</span>                 :             :     /**</span>

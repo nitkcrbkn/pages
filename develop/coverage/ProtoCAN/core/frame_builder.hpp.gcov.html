@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">ProtoCAN/core</a> - frame_builder.hpp<span style="font-size: 80%;"> (source / <a href="frame_builder.hpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory ProtoCAN/core">ProtoCAN/core</a> - frame_builder.hpp<span style="font-size: 80%;"> (source / <a href="frame_builder.hpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -105,7 +105,7 @@
 <span id="L27"><span class="lineNum">      27</span>                 :             :     // message id: data</span>
 <span id="L28"><span class="lineNum">      28</span>                 :             :     std::map&lt;uint16_t, FrameBuffer&gt; receive_cache;</span>
 <span id="L29"><span class="lineNum">      29</span>                 :             : </span>
-<span id="L30"><span class="lineNum">      30</span>                 :<span class="tlaGNC tlaBgGNC">          33 :     void read_cb(const CanSystem::CANMessage&amp; can_msg) {</span></span>
+<span id="L30"><span class="lineNum">      30</span>                 :<span class="tlaGNC">          33 :     void read_cb(const CanSystem::CANMessage&amp; can_msg) {</span></span>
 <span id="L31"><span class="lineNum">      31</span>                 :<span class="tlaGNC">          33 :         ProtocolHeader header;</span></span>
 <span id="L32"><span class="lineNum">      32</span>         [<span class="tlaGBC" title="Branch 0 was taken 33 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          33 :         header.parseFrom(can_msg.id);</span></span>
 <span id="L33"><span class="lineNum">      33</span>                 :<span class="tlaGNC">          33 :         MessageID msg_id;</span></span>
@@ -196,9 +196,9 @@
 <span id="L118"><span class="lineNum">     118</span>   [<span class="tlaGBC" title="Branch 0 was taken 33 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 33 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">          33 :             LOGD(&quot;sending: %s&quot;, msg_id.to_str().c_str());</span></span>
 <span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 33 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
 <span id="L119"><span class="lineNum">     119</span>   [<span class="tlaGBC" title="Branch 0 was taken 33 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 33 times"> + </span>]:<span class="tlaGNC">          33 :             if(!canMgr.send(header.toRaw(), &amp;raw.data[offset], chunk_size))</span></span>
-<span id="L120"><span class="lineNum">     120</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 return false;</span></span>
+<span id="L120"><span class="lineNum">     120</span>                 :<span class="tlaUNC">           0 :                 return false;</span></span>
 <span id="L121"><span class="lineNum">     121</span>                 :             : </span>
-<span id="L122"><span class="lineNum">     122</span>         [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 24 times"> + </span>]:<span class="tlaGNC tlaBgGNC">          33 :             if(offset == 0) {</span></span>
+<span id="L122"><span class="lineNum">     122</span>         [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 24 times"> + </span>]:<span class="tlaGNC">          33 :             if(offset == 0) {</span></span>
 <span id="L123"><span class="lineNum">     123</span>                 :<span class="tlaGNC">           9 :                 header.setFlag(FlagType::HEADER, false);</span></span>
 <span id="L124"><span class="lineNum">     124</span>                 :             :             }</span>
 <span id="L125"><span class="lineNum">     125</span>                 :<span class="tlaGNC">          33 :             offset += chunk_size;</span></span>

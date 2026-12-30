@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../../index.html">top level</a> - <a href="index.html">ProtoCAN/common</a> - bitwise_ops.hpp<span style="font-size: 80%;"> (source / <a href="bitwise_ops.hpp.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory ProtoCAN/common">ProtoCAN/common</a> - bitwise_ops.hpp<span style="font-size: 80%;"> (source / <a href="bitwise_ops.hpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -31,13 +31,13 @@
             <td class="headerValue">coverage_filtered.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryHi">93.8&nbsp;%</td>
+            <td class="headerCovTableEntryMed">87.5&nbsp;%</td>
             <td class="headerCovTableEntry">16</td>
-            <td class="headerCovTableEntry">15</td>
+            <td class="headerCovTableEntry">14</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -87,12 +87,12 @@
 <span id="L9"><span class="lineNum">       9</span>                 :             : /**</span>
 <span id="L10"><span class="lineNum">      10</span>                 :             :  * 指定したオフセットから指定した幅のビットを抽出する</span>
 <span id="L11"><span class="lineNum">      11</span>                 :             :  */</span>
-<span id="L12"><span class="lineNum">      12</span>                 :<span class="tlaGNC tlaBgGNC">           8 : inline constexpr uint32_t extractBits(uint32_t value, BitRange range) {</span></span>
+<span id="L12"><span class="lineNum">      12</span>                 :<span class="tlaGNC">           8 : inline constexpr uint32_t extractBits(uint32_t value, BitRange range) {</span></span>
 <span id="L13"><span class="lineNum">      13</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">           8 :     if(range.width == 0) return 0;</span></span>
 <span id="L14"><span class="lineNum">      14</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">           8 :     if(range.width &gt;= 32)</span></span>
-<span id="L15"><span class="lineNum">      15</span>                 :<span class="tlaUNC tlaBgUNC">           0 :         return value &gt;&gt; range.offset;  // 32ビット以上の場合はシフトのみ</span></span>
+<span id="L15"><span class="lineNum">      15</span>                 :<span class="tlaUNC">           0 :         return value &gt;&gt; range.offset;  // 32ビット以上の場合はシフトのみ</span></span>
 <span id="L16"><span class="lineNum">      16</span>                 :             : </span>
-<span id="L17"><span class="lineNum">      17</span>                 :<span class="tlaGNC tlaBgGNC">           8 :     uint32_t mask = (1ULL &lt;&lt; range.width) - 1;</span></span>
+<span id="L17"><span class="lineNum">      17</span>                 :<span class="tlaGNC">           8 :     uint32_t mask = (1ULL &lt;&lt; range.width) - 1;</span></span>
 <span id="L18"><span class="lineNum">      18</span>                 :<span class="tlaGNC">           8 :     return (value &gt;&gt; range.offset) &amp; mask;</span></span>
 <span id="L19"><span class="lineNum">      19</span>                 :             : }</span>
 <span id="L20"><span class="lineNum">      20</span>                 :             : </span>
@@ -103,7 +103,7 @@
 <span id="L25"><span class="lineNum">      25</span>                 :             :                                      uint8_t offset, uint8_t width) {</span>
 <span id="L26"><span class="lineNum">      26</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 164 times"> + </span>]:<span class="tlaGNC">         164 :     if(width == 0) return target;</span></span>
 <span id="L27"><span class="lineNum">      27</span>                 :             : </span>
-<span id="L28"><span class="lineNum">      28</span>                 :<span class="tlaGNC">         164 :     uint32_t mask =</span></span>
+<span id="L28"><span class="lineNum">      28</span>                 :<span class="tlaUNC">           0 :     uint32_t mask =</span></span>
 <span id="L29"><span class="lineNum">      29</span>         [<span class="tlaGBC" title="Branch 0 was taken 164 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">         164 :         (width &gt;= 32) ? 0xFFFFFFFF : (uint32_t)((1ULL &lt;&lt; width) - 1);</span></span>
 <span id="L30"><span class="lineNum">      30</span>                 :<span class="tlaGNC">         164 :     uint32_t targetMask = ~(mask &lt;&lt; offset);</span></span>
 <span id="L31"><span class="lineNum">      31</span>                 :             : </span>

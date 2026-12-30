@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">logic</a> - DualsenseCore.h<span style="font-size: 80%;"> (source / <a href="DualsenseCore.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory logic">logic</a> - DualsenseCore.h<span style="font-size: 80%;"> (source / <a href="DualsenseCore.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -140,7 +140,7 @@
 <span id="L62"><span class="lineNum">      62</span>                 :             :      * @param outputSize outputの容量</span>
 <span id="L63"><span class="lineNum">      63</span>                 :             :      * @return バッファが有効で変換できた場合はtrue</span>
 <span id="L64"><span class="lineNum">      64</span>                 :             :      */</span>
-<span id="L65"><span class="lineNum">      65</span>                 :<span class="tlaGNC tlaBgGNC">          47 :     [[nodiscard]] static bool encode(const Button &amp;source, uint8_t *output,</span></span>
+<span id="L65"><span class="lineNum">      65</span>                 :<span class="tlaGNC">          47 :     [[nodiscard]] static bool encode(const Button &amp;source, uint8_t *output,</span></span>
 <span id="L66"><span class="lineNum">      66</span>                 :             :                                      size_t outputSize) noexcept {</span>
 <span id="L67"><span class="lineNum">      67</span>   [<span class="tlaGBC" title="Branch 0 was taken 47 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 47 times"> + </span>]:<span class="tlaGNC">          47 :         if(output == nullptr || outputSize &lt; ENCODED_DATA_SIZE) return false;</span></span>
 <span id="L68"><span class="lineNum">      68</span>                 :             : </span>
@@ -294,10 +294,10 @@
 <span id="L216"><span class="lineNum">     216</span>                 :<span class="tlaGNC">           8 :         TimeoutOverride *available = nullptr;</span></span>
 <span id="L217"><span class="lineNum">     217</span>         [<span class="tlaGBC" title="Branch 0 was taken 44 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">          52 :         for(auto &amp;setting : timeoutOverrides_) {</span></span>
 <span id="L218"><span class="lineNum">     218</span>   [<span class="tlaGBC" title="Branch 0 was taken 13 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 31 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 13 times"> + </span>]:<span class="tlaGNC">          44 :             if(setting.used &amp;&amp; setting.senderNode == senderNode) {</span></span>
-<span id="L219"><span class="lineNum">     219</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                 setting.timeoutMs = timeoutMs;</span></span>
+<span id="L219"><span class="lineNum">     219</span>                 :<span class="tlaUNC">           0 :                 setting.timeoutMs = timeoutMs;</span></span>
 <span id="L220"><span class="lineNum">     220</span>                 :<span class="tlaUNC">           0 :                 return true;</span></span>
 <span id="L221"><span class="lineNum">     221</span>                 :             :             }</span>
-<span id="L222"><span class="lineNum">     222</span>   [<span class="tlaGBC" title="Branch 0 was taken 31 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 13 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 7 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 24 times"> + </span>]:<span class="tlaGNC tlaBgGNC">          44 :             if(!setting.used &amp;&amp; available == nullptr) available = &amp;setting;</span></span>
+<span id="L222"><span class="lineNum">     222</span>   [<span class="tlaGBC" title="Branch 0 was taken 31 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 13 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 7 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 24 times"> + </span>]:<span class="tlaGNC">          44 :             if(!setting.used &amp;&amp; available == nullptr) available = &amp;setting;</span></span>
 <span id="L223"><span class="lineNum">     223</span>                 :             :         }</span>
 <span id="L224"><span class="lineNum">     224</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 7 times"> + </span>]:<span class="tlaGNC">           8 :         if(available == nullptr) return false;</span></span>
 <span id="L225"><span class="lineNum">     225</span>                 :             : </span>
@@ -418,9 +418,9 @@
 <span id="L340"><span class="lineNum">     340</span>                 :<span class="tlaGNC">           3 :         Slot *oldestDisconnected = nullptr;</span></span>
 <span id="L341"><span class="lineNum">     341</span>         [<span class="tlaGBC" title="Branch 0 was taken 20 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          23 :         for(auto &amp;slot : slots_) {</span></span>
 <span id="L342"><span class="lineNum">     342</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 19 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 1 time"> + </span>]:<span class="tlaGNC">          20 :             if(!slot.connected &amp;&amp;</span></span>
-<span id="L343"><span class="lineNum">     343</span>                 :<span class="tlaUNC tlaBgUNC">           0 :                (oldestDisconnected == nullptr ||</span></span>
+<span id="L343"><span class="lineNum">     343</span>                 :<span class="tlaUNC">           0 :                (oldestDisconnected == nullptr ||</span></span>
 <span id="L344"><span class="lineNum">     344</span>         [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span>]:<span class="tlaUNC">           0 :                 slot.lastReceivedMs &lt; oldestDisconnected-&gt;lastReceivedMs)) {</span></span>
-<span id="L345"><span class="lineNum">     345</span>                 :<span class="tlaGNC tlaBgGNC">           1 :                 oldestDisconnected = &amp;slot;</span></span>
+<span id="L345"><span class="lineNum">     345</span>                 :<span class="tlaGNC">           1 :                 oldestDisconnected = &amp;slot;</span></span>
 <span id="L346"><span class="lineNum">     346</span>                 :             :             }</span>
 <span id="L347"><span class="lineNum">     347</span>                 :             :         }</span>
 <span id="L348"><span class="lineNum">     348</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           3 :         if(oldestDisconnected == nullptr) return nullptr;</span></span>

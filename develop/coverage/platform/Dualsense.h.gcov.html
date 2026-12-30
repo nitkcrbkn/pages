@@ -19,7 +19,7 @@
                 <table cellpadding=1 border=0 width="100%">
           <tr>
             <td width="10%" class="headerItem">Current view:</td>
-            <td width="10%" class="headerValue"><a href="../index.html">top level</a> - <a href="index.html">platform</a> - Dualsense.h<span style="font-size: 80%;"> (source / <a href="Dualsense.h.func-c.html">functions</a>)</span></td>
+            <td width="10%" class="headerValue"><a href="../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory platform">platform</a> - Dualsense.h<span style="font-size: 80%;"> (source / <a href="Dualsense.h.func-c.html" title="Click to go to function table">functions</a>)</span></td>
             <td width="5%"></td>
             <td width="5%"></td>
             <td width="5%" class="headerCovTableHead">Coverage</td>
@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-10-21 12:43:52</td>
+            <td class="headerValue">2026-12-30 08:20:46</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
@@ -46,10 +46,10 @@
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
-            <td class="headerValueLeg">            Lines:
+            <td class="headerValueLeg">            Lines:&nbsp&nbsp&nbsp&nbsp
             <span class="coverLegendCov">hit</span>
             <span class="coverLegendNoCov">not hit</span>
-            | Branches:
+            <br>Branches:
             <span class="coverLegendCov">+</span> taken
             <span class="coverLegendNoCov">-</span> not taken
             <span class="coverLegendNoCov">#</span> not executed
@@ -145,7 +145,7 @@
 <span id="L67"><span class="lineNum">      67</span>                 :             :      * タイムアウト判定で中立化されます。担当外NodeのパケットはIM920sLの</span>
 <span id="L68"><span class="lineNum">      68</span>                 :             :      * 通常受信経路へ戻されます。</span>
 <span id="L69"><span class="lineNum">      69</span>                 :             :      */</span>
-<span id="L70"><span class="lineNum">      70</span>                 :<span class="tlaGNC tlaBgGNC">          18 :     explicit DualSense(Radio &amp;radio, uint32_t communicationTimeoutMs = 500,</span></span>
+<span id="L70"><span class="lineNum">      70</span>                 :<span class="tlaGNC">          18 :     explicit DualSense(Radio &amp;radio, uint32_t communicationTimeoutMs = 500,</span></span>
 <span id="L71"><span class="lineNum">      71</span>                 :             :                        TimeSource timeSource = millis,</span>
 <span id="L72"><span class="lineNum">      72</span>                 :             :                        NodeFilter nodeFilter = nullptr)</span>
 <span id="L73"><span class="lineNum">      73</span>                 :<span class="tlaGNC">          18 :         : radio_(radio), registry_(communicationTimeoutMs),</span></span>
