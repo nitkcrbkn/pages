@@ -1,11 +1,13 @@
 <map id="AMTEncoderBase::checkedInt32" name="AMTEncoderBase::checkedInt32">
-<area shape="rect" id="node1" title=" " alt="" coords="948,84,1159,109"/>
-<area shape="rect" id="node2" href="$db/d69/classAMTEncoderBase.html#ad7a9880f3a6dc1e3a9db9dedcac8cde3" title=" " alt="" coords="707,5,890,31"/>
-<area shape="rect" id="node4" href="$db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="697,55,900,80"/>
-<area shape="rect" id="node5" href="$db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="709,105,888,145"/>
-<area shape="rect" id="node8" href="$df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,111,155,151"/>
-<area shape="rect" id="node3" href="$df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="457,12,639,37"/>
-<area shape="rect" id="node6" href="$db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,68,649,93"/>
-<area shape="rect" id="node9" href="$db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="203,119,399,144"/>
-<area shape="rect" id="node7" href="$db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="219,69,383,95"/>
+<area shape="rect" id="node1" title=" " alt="" coords="980,84,1191,109"/>
+<area shape="rect" id="node2" href="$db/d69/classAMTEncoderBase.html#ad7a9880f3a6dc1e3a9db9dedcac8cde3" title=" " alt="" coords="739,5,922,31"/>
+<area shape="rect" id="node4" href="$db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="729,55,932,80"/>
+<area shape="rect" id="node5" href="$db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="741,105,920,145"/>
+<area shape="rect" id="node8" href="$df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,161,171,201"/>
+<area shape="rect" id="node3" href="$df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="489,7,671,32"/>
+<area shape="rect" id="node6" href="$db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="479,111,681,136"/>
+<area shape="rect" id="node10" href="$df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,61,175,87"/>
+<area shape="rect" id="node11" href="$db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="235,161,431,187"/>
+<area shape="rect" id="node7" href="$db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="251,111,415,136"/>
+<area shape="rect" id="node9" href="$d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,111,187,136"/>
 </map>

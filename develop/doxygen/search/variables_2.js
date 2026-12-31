@@ -7,6 +7,7 @@ var searchData=
   ['buf_4',['buf',['../de/d83/structFormatStr.html#ac373db59fbc8ed84734a2223e89c42a4',1,'FormatStr']]],
   ['buff_5fsize_5',['BUFF_SIZE',['../d2/dc4/namespaceCanSystem.html#a021af703669a4b190df9175b8fe97569',1,'CanSystem::BUFF_SIZE()'],['../dc/d65/namespaceproto__can.html#a57421a8ebeae36fb1223662193e81be5',1,'proto_can::BUFF_SIZE()']]],
   ['buffer_5f_6',['buffer_',['../db/d2a/classled_1_1NeoPixelBase.html#a23a8b4663f1c6668eb310e6e0e93bce4',1,'led::NeoPixelBase']]],
-  ['buffer_5fsize_7',['BUFFER_SIZE',['../db/d2a/classled_1_1NeoPixelBase.html#ac651524285f410a79015471631b85978',1,'led::NeoPixelBase']]],
-  ['bus_5foff_5fchanged_8',['bus_off_changed',['../d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#a1d086fae0f0faf8f463e69ff2a24b678',1,'CanSystem::SoftwareErrorFlags']]]
+  ['buffer_5foverflow_7',['buffer_overflow',['../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a80caf3a4928caec4220cf25cff3ec6ad',1,'proto_can::FrameLayer::FrameErrorCounters']]],
+  ['buffer_5fsize_8',['BUFFER_SIZE',['../db/d2a/classled_1_1NeoPixelBase.html#ac651524285f410a79015471631b85978',1,'led::NeoPixelBase']]],
+  ['bus_5foff_5fchanged_9',['bus_off_changed',['../d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#a1d086fae0f0faf8f463e69ff2a24b678',1,'CanSystem::SoftwareErrorFlags']]]
 ];

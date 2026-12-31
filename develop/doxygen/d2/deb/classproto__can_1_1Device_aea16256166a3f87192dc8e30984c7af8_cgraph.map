@@ -1,0 +1,7 @@
+<map id="proto_can::Device::get_command" name="proto_can::Device::get_command">
+<area shape="rect" id="node1" title="直近に受信した Command をキャッシュから取得する（ポーリング） キャッシュは Messenger が保持し、新しいフレームが来るたびに上書きされる。" alt="" coords="5,27,136,67"/>
+<area shape="rect" id="node2" href="$d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="233,5,285,31"/>
+<area shape="rect" id="node3" href="$d8/dd9/classproto__can_1_1Messenger.html#a464d36d1c7dab18fb7a3a2a8bb291946" title="受信キャッシュから指定IDのメッセージを復号する。" alt="" coords="184,55,333,95"/>
+<area shape="rect" id="node4" href="$d9/d34/classproto__can_1_1MessageID.html#a5e9e515a937a9a4bbe18fff4b18b32ab" title=" " alt="" coords="381,55,532,95"/>
+<area shape="rect" id="node5" href="$dc/d65/namespaceproto__can.html#acd877652e7007b1e567f85448bc1a4cb" title=" " alt="" coords="580,63,715,88"/>
+</map>

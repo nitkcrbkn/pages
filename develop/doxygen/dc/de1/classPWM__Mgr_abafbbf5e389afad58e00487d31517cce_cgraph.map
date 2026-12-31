@@ -1,0 +1,4 @@
+<map id="PWM_Mgr::sameChannel" name="PWM_Mgr::sameChannel">
+<area shape="rect" id="node1" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="5,5,173,31"/>
+<area shape="rect" id="node2" href="$dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="221,5,379,31"/>
+</map>

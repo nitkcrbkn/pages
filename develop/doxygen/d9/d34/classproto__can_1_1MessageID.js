@@ -5,6 +5,7 @@ var classproto__can_1_1MessageID =
     [ "getDeviceNumber", "d9/d34/classproto__can_1_1MessageID.html#a4799569f7bee21b100e0e7e2804ee1e4", null ],
     [ "getVersion", "d9/d34/classproto__can_1_1MessageID.html#aafd320439a68ebff3a1762c3805c62b2", null ],
     [ "same_device_id", "d9/d34/classproto__can_1_1MessageID.html#ace01390d4e5bd244852f0e9a9fcdcf96", null ],
+    [ "same_msg_id", "d9/d34/classproto__can_1_1MessageID.html#a3955becfce4860c94fe6b2a4759c0377", null ],
     [ "setDeviceID", "d9/d34/classproto__can_1_1MessageID.html#a3723a47b4d730c476c8598828817ac6a", null ],
     [ "setDeviceNumber", "d9/d34/classproto__can_1_1MessageID.html#a931f5a25720a155c474e56a642fe404c", null ],
     [ "setDeviceType", "d9/d34/classproto__can_1_1MessageID.html#a784e1f88bcba631ebc911f76640b2fe9", null ],

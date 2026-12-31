@@ -1,0 +1,26 @@
+<map id="Node::md_slave::send_data" name="Node::md_slave::send_data">
+<area shape="rect" id="node1" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,198,187,223"/>
+<area shape="rect" id="node2" href="$db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="247,47,411,73"/>
+<area shape="rect" id="node8" href="$dd/d82/classproto__can_1_1DeviceID.html#ac6d236665a12f504dfab33faffb126b6" title=" " alt="" coords="259,97,398,137"/>
+<area shape="rect" id="node9" href="$df/d9b/classAMTEncoderExti.html#abc1c6685e4661057012b8b412bec6c64" title=" " alt="" coords="237,161,420,201"/>
+<area shape="rect" id="node10" href="$db/d69/classAMTEncoderBase.html#af0976e5639b34434d80ba396dd34151b" title="有効なX相で位置を確定済みか返す。" alt="" coords="235,226,423,251"/>
+<area shape="rect" id="node11" href="$d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="303,275,355,301"/>
+<area shape="rect" id="node12" href="$d2/deb/classproto__can_1_1Device.html#aea37529ec65085915e3c62c0a4f0652e" title="自デバイスの状態データを送信する" alt="" coords="263,325,394,365"/>
+<area shape="rect" id="node3" href="$db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="721,5,913,45"/>
+<area shape="rect" id="node4" href="$db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="471,74,673,99"/>
+<area shape="rect" id="node5" href="$db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="728,69,907,109"/>
+<area shape="rect" id="node7" href="$db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="728,133,907,173"/>
+<area shape="rect" id="node6" href="$db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="961,77,1172,102"/>
+<area shape="rect" id="node13" href="$d8/dd9/classproto__can_1_1Messenger.html#a73496e6553cc62d298c07b963cad55db" title=" " alt="" coords="497,325,647,365"/>
+<area shape="rect" id="node14" href="$d9/d34/classproto__can_1_1MessageID.html#a4799569f7bee21b100e0e7e2804ee1e4" title=" " alt="" coords="742,261,893,301"/>
+<area shape="rect" id="node15" href="$d6/d2e/classproto__can_1_1FrameLayer.html#ae6b7acaba683fa57ad448b3cbe2c1b10" title=" " alt="" coords="740,325,895,365"/>
+<area shape="rect" id="node23" href="$d9/d34/classproto__can_1_1MessageID.html#a5e9e515a937a9a4bbe18fff4b18b32ab" title=" " alt="" coords="742,417,893,457"/>
+<area shape="rect" id="node16" href="$d6/dca/classCanSystem_1_1ICanController.html#a7cce95936f3abb54916401062daa9103" title="send()で使用可能なデータサイズ一覧を取得する" alt="" coords="978,197,1155,237"/>
+<area shape="rect" id="node17" href="$d6/dca/classCanSystem_1_1ICanController.html#a8ea0009f60e51e971a3f3a1b70762343" title="送信する" alt="" coords="978,261,1155,301"/>
+<area shape="rect" id="node18" href="$df/db1/classproto__can_1_1ProtocolHeader.html#ad9369f977263ee8e6eb14e5c118821ab" title=" " alt="" coords="979,325,1154,365"/>
+<area shape="rect" id="node22" href="$df/db1/classproto__can_1_1ProtocolHeader.html#ac890ac50b7d8dda0d82af01a3ec629e4" title=" " alt="" coords="979,389,1154,429"/>
+<area shape="rect" id="node19" href="$df/db1/classproto__can_1_1ProtocolHeader.html#aecc7e5a9c66d59abae7e425614d42d96" title=" " alt="" coords="1220,293,1395,333"/>
+<area shape="rect" id="node21" href="$df/db1/classproto__can_1_1ProtocolHeader.html#a7b32acb2310d563695f00d2d025ba624" title=" " alt="" coords="1220,357,1395,397"/>
+<area shape="rect" id="node20" href="$dc/d65/namespaceproto__can.html#aaa9b2a7eca25af5dac27895170131e60" title=" " alt="" coords="1443,333,1593,358"/>
+<area shape="rect" id="node24" href="$dc/d65/namespaceproto__can.html#acd877652e7007b1e567f85448bc1a4cb" title=" " alt="" coords="999,454,1134,479"/>
+</map>

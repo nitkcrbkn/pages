@@ -1,11 +1,13 @@
 <map id="modules/ProtoCAN/common/protocol_types.hpp" name="modules/ProtoCAN/common/protocol_types.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="63,5,251,45"/>
-<area shape="rect" id="node2" href="$d2/d68/device__api_8hpp.html" title=" " alt="" coords="97,357,252,397"/>
-<area shape="rect" id="node3" href="$df/d58/proto__can_8hpp.html" title=" " alt="" coords="91,445,258,485"/>
-<area shape="rect" id="node5" href="$d8/d47/master__api_8hpp.html" title=" " alt="" coords="287,357,441,397"/>
-<area shape="rect" id="node6" href="$d8/da2/device__catalog_8hpp.html" title=" " alt="" coords="281,269,469,309"/>
-<area shape="rect" id="node7" href="$dd/d37/frame__builder_8hpp.html" title=" " alt="" coords="144,181,307,221"/>
-<area shape="rect" id="node8" href="$d2/d80/messenger_8hpp.html" title=" " alt="" coords="93,269,256,309"/>
-<area shape="rect" id="node9" href="$d1/d1d/frame__header_8hpp.html" title=" " alt="" coords="195,93,357,133"/>
-<area shape="rect" id="node4" href="$dc/d07/solenoid_8h.html" title=" " alt="" coords="83,533,267,559"/>
+<area shape="rect" id="node1" title=" " alt="" coords="208,5,396,45"/>
+<area shape="rect" id="node2" href="$d2/d68/device__api_8hpp.html" title=" " alt="" coords="242,357,397,397"/>
+<area shape="rect" id="node3" href="$df/d58/proto__can_8hpp.html" title=" " alt="" coords="236,445,403,485"/>
+<area shape="rect" id="node7" href="$d8/d47/master__api_8hpp.html" title=" " alt="" coords="431,357,586,397"/>
+<area shape="rect" id="node8" href="$d8/da2/device__catalog_8hpp.html" title=" " alt="" coords="425,269,613,309"/>
+<area shape="rect" id="node9" href="$dd/d37/frame__builder_8hpp.html" title=" " alt="" coords="289,181,451,221"/>
+<area shape="rect" id="node10" href="$d2/d80/messenger_8hpp.html" title=" " alt="" coords="238,269,401,309"/>
+<area shape="rect" id="node11" href="$d1/d1d/frame__header_8hpp.html" title=" " alt="" coords="339,93,502,133"/>
+<area shape="rect" id="node4" href="$d2/dc2/md__master_8hpp.html" title=" " alt="" coords="5,533,201,559"/>
+<area shape="rect" id="node5" href="$d0/d58/md__slave_8hpp.html" title=" " alt="" coords="226,533,413,559"/>
+<area shape="rect" id="node6" href="$dc/d07/solenoid_8h.html" title=" " alt="" coords="437,533,621,559"/>
 </map>

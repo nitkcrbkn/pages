@@ -1,21 +1,27 @@
 <map id="millis" name="millis">
-<area shape="rect" id="node1" title=" " alt="" coords="460,411,512,436"/>
+<area shape="rect" id="node1" title=" " alt="" coords="460,563,512,588"/>
 <area shape="rect" id="node2" href="$d4/d2e/classDJI_1_1ESC.html#af488713d799bed458d1cf011303dda31" title="全チャンネルのデバッグ情報を表示する関数" alt="" coords="227,5,406,31"/>
-<area shape="rect" id="node3" href="$d7/d78/classTickMonitor.html#a0c0f0e6570277be0b0fee0780a10ac35" title="減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する" alt="" coords="231,55,402,80"/>
-<area shape="rect" id="node4" href="$d0/dc3/classTelemSender.html#ade5fba311c349d8e1b5c507ab4c94645" title="タイムスタンプとバージョンを注入した TelemetryT を新規に返す" alt="" coords="245,104,388,129"/>
-<area shape="rect" id="node6" href="$d2/deb/classproto__can_1_1Device.html#ad33778b61710bf2e0fca9fa065ca4c69" title="直近に受信した Command をキャッシュから取得する（ポーリング） キャッシュは Messenger が保持し、新しいフレームが来るたびに上書きされる。 未受信の場合は nullopt を返す。" alt="" coords="251,154,382,194"/>
-<area shape="rect" id="node7" href="$d3/da4/classproto__can_1_1Master.html#ad60b32f09a9e2dc7921153a042eda447" title="指定デバイスの直近 Data をキャッシュから取得する（ポーリング）" alt="" coords="251,218,382,258"/>
-<area shape="rect" id="node8" href="$d4/d2e/classDJI_1_1ESC.html#a1f7f55cfce5bf196de2edee6968c3323" title=" " alt="" coords="249,282,384,322"/>
-<area shape="rect" id="node9" href="$d8/dd9/classproto__can_1_1Messenger.html#a93a9ec79a718432ac0c0246673def142" title=" " alt="" coords="242,346,391,386"/>
-<area shape="rect" id="node10" href="$dc/d22/classstdr_1_1PID.html#a420dc94f002e0f7381f3775e0b609f7d" title=" " alt="" coords="263,411,370,436"/>
-<area shape="rect" id="node11" href="$d1/d4a/classCanSystem_1_1CanManager.html#ae5b1649331355f4410c1540b33e50e03" title="エラー時の自動復旧トリガー" alt="" coords="233,461,401,501"/>
-<area shape="rect" id="node12" href="$dc/d22/classstdr_1_1PID.html#a44884cd03a2a9a68e58d5cef61e35854" title=" " alt="" coords="269,525,365,551"/>
-<area shape="rect" id="node13" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a981dc57820e261be95013fd0e4d16716" title="メインループから毎サイクル呼ぶ。 send_rate_ms 経過していれば現在のGPIO状態を送信する。" alt="" coords="221,575,412,615"/>
-<area shape="rect" id="node14" href="$d4/d2e/classDJI_1_1ESC.html#a7a09571eedd927b4c66f59873571e689" title=" " alt="" coords="241,640,392,665"/>
-<area shape="rect" id="node15" href="$db/d2a/classled_1_1NeoPixelBase.html#a4a8d94a2ea7ac85bd5f257fd55f2956b" title="バッファをLEDへ送出する" alt="" coords="235,689,399,715"/>
-<area shape="rect" id="node17" href="$db/d2a/classled_1_1NeoPixelBase.html#a747b3effca27208469a76fd079686c14" title="一定周期でのみ送出する。メインループから毎周期呼ぶ用途。" alt="" coords="23,730,156,770"/>
-<area shape="rect" id="node18" href="$d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="262,792,371,817"/>
-<area shape="rect" id="node5" href="$d0/dc3/classTelemSender.html#a9e2820288e4a27a2d95e6f75afd30015" title="ログ文字列を format + send する" alt="" coords="11,104,168,129"/>
-<area shape="rect" id="node16" href="$db/d2a/classled_1_1NeoPixelBase.html#ab781bee707721e19b806cbc32c11530e" title="変更があるときだけ送出する" alt="" coords="23,666,156,706"/>
-<area shape="rect" id="node19" href="$d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a" title="角速度に基づいて回転方向を返します。" alt="" coords="5,795,173,820"/>
+<area shape="rect" id="node3" href="$d3/d94/classNode_1_1md__master.html#a3b2e103c63f09e2357b0793605413917" title="保存済みの指令・送受信状態・AMT状態を1行に表示する。" alt="" coords="231,55,402,95"/>
+<area shape="rect" id="node4" href="$d7/d78/classTickMonitor.html#a0c0f0e6570277be0b0fee0780a10ac35" title="減衰を有効化する。常に100ms毎にヒストグラム/統計を減衰させ、直近の傾向を重視する" alt="" coords="231,120,402,145"/>
+<area shape="rect" id="node5" href="$d0/dc3/classTelemSender.html#ade5fba311c349d8e1b5c507ab4c94645" title="タイムスタンプとバージョンを注入した TelemetryT を新規に返す" alt="" coords="245,169,388,195"/>
+<area shape="rect" id="node7" href="$d8/dd9/classproto__can_1_1Messenger.html#a407291867568778cc115470ebb06d8f7" title="受信メッセージをキャッシュし、登録済みコールバックに渡す。" alt="" coords="242,219,391,259"/>
+<area shape="rect" id="node9" href="$d2/deb/classproto__can_1_1Device.html#aea16256166a3f87192dc8e30984c7af8" title="直近に受信した Command をキャッシュから取得する（ポーリング） キャッシュは Messenger が保持し、新しいフレームが来るたびに上書きされる。" alt="" coords="251,283,382,323"/>
+<area shape="rect" id="node10" href="$d3/da4/classproto__can_1_1Master.html#ad60b32f09a9e2dc7921153a042eda447" title="指定デバイスの直近 Data をキャッシュから取得する（ポーリング）" alt="" coords="251,347,382,387"/>
+<area shape="rect" id="node11" href="$d4/d2e/classDJI_1_1ESC.html#a1f7f55cfce5bf196de2edee6968c3323" title=" " alt="" coords="249,411,384,451"/>
+<area shape="rect" id="node12" href="$d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041" title="PWM指令を制限範囲内に収め、受信時刻とともに保存する。" alt="" coords="242,476,391,501"/>
+<area shape="rect" id="node13" href="$d8/dd9/classproto__can_1_1Messenger.html#ae96219d4b4b083781583df2c696b00e4" title="有効なキャッシュが見つかるまで検索し、見つかったメッセージを復号する。" alt="" coords="242,526,391,566"/>
+<area shape="rect" id="node14" href="$dc/d22/classstdr_1_1PID.html#a420dc94f002e0f7381f3775e0b609f7d" title=" " alt="" coords="263,591,370,616"/>
+<area shape="rect" id="node15" href="$d1/d4a/classCanSystem_1_1CanManager.html#ae5b1649331355f4410c1540b33e50e03" title="エラー時の自動復旧トリガー" alt="" coords="233,641,401,681"/>
+<area shape="rect" id="node16" href="$dc/d22/classstdr_1_1PID.html#a44884cd03a2a9a68e58d5cef61e35854" title=" " alt="" coords="269,705,365,731"/>
+<area shape="rect" id="node17" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a981dc57820e261be95013fd0e4d16716" title="メインループから毎サイクル呼ぶ。 send_rate_ms 経過していれば現在のGPIO状態を送信する。" alt="" coords="221,755,412,795"/>
+<area shape="rect" id="node18" href="$d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="226,820,407,845"/>
+<area shape="rect" id="node19" href="$d4/d2e/classDJI_1_1ESC.html#a7a09571eedd927b4c66f59873571e689" title=" " alt="" coords="241,869,392,895"/>
+<area shape="rect" id="node20" href="$db/d2a/classled_1_1NeoPixelBase.html#a4a8d94a2ea7ac85bd5f257fd55f2956b" title="バッファをLEDへ送出する" alt="" coords="235,919,399,944"/>
+<area shape="rect" id="node22" href="$db/d2a/classled_1_1NeoPixelBase.html#a747b3effca27208469a76fd079686c14" title="一定周期でのみ送出する。メインループから毎周期呼ぶ用途。" alt="" coords="23,958,156,998"/>
+<area shape="rect" id="node23" href="$d2/d69/classAS5600.html#a874e7a24cd3632281289ec8114062540" title="角速度を毎秒あたりの度数で計算します。" alt="" coords="262,1020,371,1045"/>
+<area shape="rect" id="node25" href="$d3/dc7/classNode_1_1md__slave.html#a2194c4fcdcffefb69c897ead422040d3" title="mainループで指令を反映し、途絶時はPWMとENを停止する。" alt="" coords="237,1069,397,1095"/>
+<area shape="rect" id="node6" href="$d0/dc3/classTelemSender.html#a9e2820288e4a27a2d95e6f75afd30015" title="ログ文字列を format + send する" alt="" coords="11,169,168,195"/>
+<area shape="rect" id="node8" href="$d8/dd9/classproto__can_1_1Messenger.html#a650dfe22dfcf40ed7dbb18fb5980bba5" title=" " alt="" coords="15,219,164,259"/>
+<area shape="rect" id="node21" href="$db/d2a/classled_1_1NeoPixelBase.html#ab781bee707721e19b806cbc32c11530e" title="変更があるときだけ送出する" alt="" coords="23,894,156,934"/>
+<area shape="rect" id="node24" href="$d2/d69/classAS5600.html#aebc95c494559cc7e9e804484d9d5e90a" title="角速度に基づいて回転方向を返します。" alt="" coords="5,1023,173,1048"/>
 </map>

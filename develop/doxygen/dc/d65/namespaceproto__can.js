@@ -1,10 +1,13 @@
 var namespaceproto__can =
 [
+    [ "CallbackEntry", "d1/dc3/structproto__can_1_1CallbackEntry.html", "d1/dc3/structproto__can_1_1CallbackEntry" ],
     [ "Device", "d2/deb/classproto__can_1_1Device.html", "d2/deb/classproto__can_1_1Device" ],
     [ "DeviceID", "dd/d82/classproto__can_1_1DeviceID.html", "dd/d82/classproto__can_1_1DeviceID" ],
     [ "DeviceSchema", "d9/de8/structproto__can_1_1DeviceSchema.html", null ],
+    [ "DeviceSchema< DeviceType::AMT >", "dc/d24/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1AMT_01_4.html", "dc/d24/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1AMT_01_4" ],
     [ "DeviceSchema< DeviceType::MOCK_MOTOR >", "d2/de2/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOCK__MOTOR_01_4.html", "d2/de2/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOCK__MOTOR_01_4" ],
     [ "DeviceSchema< DeviceType::MOTOR >", "d5/d25/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR_01_4.html", "d5/d25/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR_01_4" ],
+    [ "DeviceSchema< DeviceType::MOTOR_DRIVER >", "d7/df4/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR__DRIVER_01_4.html", "d7/df4/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR__DRIVER_01_4" ],
     [ "DeviceSchema< DeviceType::SENSOR >", "dd/d4e/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SENSOR_01_4.html", "dd/d4e/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SENSOR_01_4" ],
     [ "DeviceSchema< DeviceType::SOLENOID >", "d0/d8c/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SOLENOID_01_4.html", "d0/d8c/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SOLENOID_01_4" ],
     [ "FrameLayer", "d6/d2e/classproto__can_1_1FrameLayer.html", "d6/d2e/classproto__can_1_1FrameLayer" ],
@@ -14,7 +17,7 @@ var namespaceproto__can =
     [ "NoSchema", "de/d88/structproto__can_1_1NoSchema.html", null ],
     [ "ProtocolHeader", "df/db1/classproto__can_1_1ProtocolHeader.html", "df/db1/classproto__can_1_1ProtocolHeader" ],
     [ "RawMessage", "df/d58/structproto__can_1_1RawMessage.html", "df/d58/structproto__can_1_1RawMessage" ],
-    [ "MessageCB", "dc/d65/namespaceproto__can.html#ab12fb9b9c563d62859b739bd008a3315", null ],
+    [ "MessageCB", "dc/d65/namespaceproto__can.html#a25514c53aa384c5a37526a69632a74e3", null ],
     [ "BusType", "dc/d65/namespaceproto__can.html#aa0dba0a8211b520aa7abb32d80e435ea", [
       [ "BUS_CAN", "dc/d65/namespaceproto__can.html#aa0dba0a8211b520aa7abb32d80e435eaa15bdd9f5b9dbaca0cca09fd42f91895a", null ],
       [ "BUS_FDCAN", "dc/d65/namespaceproto__can.html#aa0dba0a8211b520aa7abb32d80e435eaab62c62d6d6ebf091f32a860eaf87be96", null ]
@@ -28,6 +31,8 @@ var namespaceproto__can =
       [ "ROBOMAS", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983abd377d731b0ccb183c03c570a2a3cf90", null ],
       [ "MOCK_MOTOR", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983acd026760762e9afa91efb4737b898015", null ],
       [ "SOLENOID", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983aa47524fdf667e74db7623a394212fcc8", null ],
+      [ "AMT", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983a93037c7a3d3b1a0cbac0a08bc747c258", null ],
+      [ "MOTOR_DRIVER", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983aef2f278882c5090b495fea73f0f14150", null ],
       [ "COUNT", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983a4905ac9d6a22bdfc1ae096094ce6248d", null ],
       [ "INVALID", "dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983accc0377a8afbf50e7094f5c23a8af223", null ]
     ] ],

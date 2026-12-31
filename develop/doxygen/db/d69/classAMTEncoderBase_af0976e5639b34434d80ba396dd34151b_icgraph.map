@@ -1,0 +1,5 @@
+<map id="AMTEncoderBase::isIndexed" name="AMTEncoderBase::isIndexed">
+<area shape="rect" id="node1" title="有効なX相で位置を確定済みか返す。" alt="" coords="235,31,423,56"/>
+<area shape="rect" id="node2" href="$d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,5,187,31"/>
+<area shape="rect" id="node3" href="$df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,55,175,80"/>
+</map>

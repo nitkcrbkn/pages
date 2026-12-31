@@ -9,5 +9,6 @@ var searchData=
   ['has_5ferror_6',['has_error',['../d0/d45/classCommandReceiver.html#a9c1d5f61a9592c4888eeb72d8361911e',1,'CommandReceiver']]],
   ['has_5fwhite_7',['has_white',['../d9/d83/namespaceled.html#a275f183c28c3ae78b038403b4c6ea16b',1,'led']]],
   ['has_5fwriter_8',['has_writer',['../d9/d24/classLogLite.html#ad097dea5854ab3755ba776bac08c2780',1,'LogLite']]],
-  ['hsv_9',['hsv',['../d9/d83/namespaceled.html#a0fc9533e2faa0bd43845d94000f03220',1,'led']]]
+  ['hasupdated_9',['hasUpdated',['../dc/de1/classPWM__Mgr.html#a1f199cb885443cfadc0c6a4c741b963b',1,'PWM_Mgr']]],
+  ['hsv_10',['hsv',['../d9/d83/namespaceled.html#a0fc9533e2faa0bd43845d94000f03220',1,'led']]]
 ];

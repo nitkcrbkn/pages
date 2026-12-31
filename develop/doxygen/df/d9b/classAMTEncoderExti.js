@@ -10,5 +10,6 @@ var classAMTEncoderExti =
     [ "operator=", "df/d9b/classAMTEncoderExti.html#a8353ff87ffd238862badad606b04970a", null ],
     [ "phaseAEdgeCount", "df/d9b/classAMTEncoderExti.html#aabc96cce6dabaead15cd04b4368a2ab2", null ],
     [ "phaseBEdgeCount", "df/d9b/classAMTEncoderExti.html#a32a48a3b02e3633dc787d9816591f6fa", null ],
-    [ "print_state", "df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5", null ]
+    [ "print_state", "df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5", null ],
+    [ "to_str", "df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d", null ]
 ];

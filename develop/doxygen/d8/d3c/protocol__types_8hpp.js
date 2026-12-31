@@ -3,7 +3,8 @@ var protocol__types_8hpp =
     [ "proto_can::RawMessage", "df/d58/structproto__can_1_1RawMessage.html", "df/d58/structproto__can_1_1RawMessage" ],
     [ "proto_can::DeviceID< TYPE >", "dd/d82/classproto__can_1_1DeviceID.html", "dd/d82/classproto__can_1_1DeviceID" ],
     [ "proto_can::MessageID", "d9/d34/classproto__can_1_1MessageID.html", "d9/d34/classproto__can_1_1MessageID" ],
-    [ "MessageCB", "d8/d3c/protocol__types_8hpp.html#ab12fb9b9c563d62859b739bd008a3315", null ],
+    [ "proto_can::CallbackEntry", "d1/dc3/structproto__can_1_1CallbackEntry.html", "d1/dc3/structproto__can_1_1CallbackEntry" ],
+    [ "MessageCB", "d8/d3c/protocol__types_8hpp.html#a25514c53aa384c5a37526a69632a74e3", null ],
     [ "BusType", "d8/d3c/protocol__types_8hpp.html#aa0dba0a8211b520aa7abb32d80e435ea", [
       [ "BUS_CAN", "d8/d3c/protocol__types_8hpp.html#aa0dba0a8211b520aa7abb32d80e435eaa15bdd9f5b9dbaca0cca09fd42f91895a", null ],
       [ "BUS_FDCAN", "d8/d3c/protocol__types_8hpp.html#aa0dba0a8211b520aa7abb32d80e435eaab62c62d6d6ebf091f32a860eaf87be96", null ]
@@ -17,6 +18,8 @@ var protocol__types_8hpp =
       [ "ROBOMAS", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983abd377d731b0ccb183c03c570a2a3cf90", null ],
       [ "MOCK_MOTOR", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983acd026760762e9afa91efb4737b898015", null ],
       [ "SOLENOID", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983aa47524fdf667e74db7623a394212fcc8", null ],
+      [ "AMT", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983a93037c7a3d3b1a0cbac0a08bc747c258", null ],
+      [ "MOTOR_DRIVER", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983aef2f278882c5090b495fea73f0f14150", null ],
       [ "COUNT", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983a4905ac9d6a22bdfc1ae096094ce6248d", null ],
       [ "INVALID", "d8/d3c/protocol__types_8hpp.html#ad0abaf53719eff1c05379fec43e5c983accc0377a8afbf50e7094f5c23a8af223", null ]
     ] ],

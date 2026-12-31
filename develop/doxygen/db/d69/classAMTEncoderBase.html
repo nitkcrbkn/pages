@@ -179,9 +179,9 @@ AMTEncoderBase の継承関係図</div>
 <tr class="memitem:a4b2727b32cad9b71878172fcf676e76a"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d69/classAMTEncoderBase.html#a4b2727b32cad9b71878172fcf676e76a">ppr</a> () const</td></tr>
 <tr class="memdesc:a4b2727b32cad9b71878172fcf676e76a"><td class="mdescLeft">&#160;</td><td class="mdescRight">構築時に指定したPPRを返す。  <a href="../../db/d69/classAMTEncoderBase.html#a4b2727b32cad9b71878172fcf676e76a">[詳解]</a><br /></td></tr>
 <tr class="separator:a4b2727b32cad9b71878172fcf676e76a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae14dfc3adf99244a727b055eb71a420b"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b">countsPerRevolution</a> () const</td></tr>
-<tr class="memdesc:ae14dfc3adf99244a727b055eb71a420b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quadrature x4後の1回転当たりカウントを返す。  <a href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b">[詳解]</a><br /></td></tr>
-<tr class="separator:ae14dfc3adf99244a727b055eb71a420b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a648bc85b7ae3cd02bce643e331286332"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332">countsPerRevolution</a> () const</td></tr>
+<tr class="memdesc:a648bc85b7ae3cd02bce643e331286332"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quadrature x4後の1回転当たりカウントを返す。  <a href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332">[詳解]</a><br /></td></tr>
+<tr class="separator:a648bc85b7ae3cd02bce643e331286332"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a14f5ab76e205b91cb81e1a435362fe"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/d69/classAMTEncoderBase.html#a2a14f5ab76e205b91cb81e1a435362fe">reset</a> ()</td></tr>
 <tr class="memdesc:a2a14f5ab76e205b91cb81e1a435362fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">共通状態とbackend固有状態を初期化する。  <a href="../../db/d69/classAMTEncoderBase.html#a2a14f5ab76e205b91cb81e1a435362fe">[詳解]</a><br /></td></tr>
 <tr class="separator:a2a14f5ab76e205b91cb81e1a435362fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -432,7 +432,7 @@ AMTEncoderBase の継承関係図</div>
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_cgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_cgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_cgraph" id="adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_cgraph">
 <area shape="rect" title="Position Count基準の角度を返す。" alt="" coords="5,45,169,70"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="468,5,660,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="468,5,660,45"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="217,70,420,95"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="475,69,653,109"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="475,133,653,173"/>
@@ -444,8 +444,10 @@ AMTEncoderBase の継承関係図</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_icgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_icgraph" id="adb/d69/classAMTEncoderBase_adfc765f8d461644c810cac685298d1d7_icgraph">
-<area shape="rect" title="Position Count基準の角度を返す。" alt="" coords="203,13,367,38"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,5,155,45"/>
+<area shape="rect" title="Position Count基準の角度を返す。" alt="" coords="235,70,399,95"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,5,171,45"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,70,187,95"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,119,175,145"/>
 </map>
 </div>
 
@@ -506,15 +508,17 @@ AMTEncoderBase の継承関係図</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_a6a1523d65ca792eaaf9eb32ea02824c4_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a6a1523d65ca792eaaf9eb32ea02824c4_icgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_a6a1523d65ca792eaaf9eb32ea02824c4_icgraph" id="adb/d69/classAMTEncoderBase_a6a1523d65ca792eaaf9eb32ea02824c4_icgraph">
-<area shape="rect" title=" " alt="" coords="948,84,1159,109"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ad7a9880f3a6dc1e3a9db9dedcac8cde3" title=" " alt="" coords="707,5,890,31"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="697,55,900,80"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="709,105,888,145"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,111,155,151"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="457,12,639,37"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,68,649,93"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="203,119,399,144"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="219,69,383,95"/>
+<area shape="rect" title=" " alt="" coords="980,84,1191,109"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ad7a9880f3a6dc1e3a9db9dedcac8cde3" title=" " alt="" coords="739,5,922,31"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="729,55,932,80"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="741,105,920,145"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,161,171,201"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="489,7,671,32"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="479,111,681,136"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,61,175,87"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="235,161,431,187"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="251,111,415,136"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,111,187,136"/>
 </map>
 </div>
 
@@ -556,8 +560,8 @@ AMTEncoderBase の継承関係図</div>
 
 </div>
 </div>
-<a id="ae14dfc3adf99244a727b055eb71a420b" name="ae14dfc3adf99244a727b055eb71a420b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae14dfc3adf99244a727b055eb71a420b">&#9670;&#160;</a></span>countsPerRevolution()</h2>
+<a id="a648bc85b7ae3cd02bce643e331286332" name="a648bc85b7ae3cd02bce643e331286332"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a648bc85b7ae3cd02bce643e331286332">&#9670;&#160;</a></span>countsPerRevolution()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -566,7 +570,7 @@ AMTEncoderBase の継承関係図</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint32_t AMTEncoderBase::countsPerRevolution </td>
+          <td class="memname">int32_t AMTEncoderBase::countsPerRevolution </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td> const</td>
@@ -584,17 +588,19 @@ AMTEncoderBase の継承関係図</div>
 <div class="dynheader">
 被呼び出し関係図:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../db/d69/classAMTEncoderBase_ae14dfc3adf99244a727b055eb71a420b_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_ae14dfc3adf99244a727b055eb71a420b_icgraph" alt=""/></div>
-<map name="adb/d69/classAMTEncoderBase_ae14dfc3adf99244a727b055eb71a420b_icgraph" id="adb/d69/classAMTEncoderBase_ae14dfc3adf99244a727b055eb71a420b_icgraph">
-<area shape="rect" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="697,131,889,171"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="219,37,383,63"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,81,155,121"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="447,139,649,164"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,37,649,63"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="203,188,399,213"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#aab64121063fc31a15f3cf7cfbffc84a9" title="指定時間のRaw Count差分からRPMを更新する。" alt="" coords="449,240,647,265"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a7b4fcf49fa955ca187c55b1cbfc82758" title="HAL tickで指定間隔が経過したときだけRPMを更新する。" alt="" coords="449,290,647,330"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="209,139,392,164"/>
+<div class="center"><img src="../../db/d69/classAMTEncoderBase_a648bc85b7ae3cd02bce643e331286332_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a648bc85b7ae3cd02bce643e331286332_icgraph" alt=""/></div>
+<map name="adb/d69/classAMTEncoderBase_a648bc85b7ae3cd02bce643e331286332_icgraph" id="adb/d69/classAMTEncoderBase_a648bc85b7ae3cd02bce643e331286332_icgraph">
+<area shape="rect" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="729,151,921,191"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="251,55,415,80"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,105,171,145"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="479,159,681,184"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="479,57,681,83"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="235,208,431,233"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#aab64121063fc31a15f3cf7cfbffc84a9" title="指定時間のRaw Count差分からRPMを更新する。" alt="" coords="481,260,679,285"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a7b4fcf49fa955ca187c55b1cbfc82758" title="HAL tickで指定間隔が経過したときだけRPMを更新する。" alt="" coords="481,310,679,350"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,5,187,31"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,55,175,80"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="241,159,424,184"/>
 </map>
 </div>
 
@@ -661,7 +667,7 @@ AMTEncoderBase の継承関係図</div>
 <area shape="rect" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="5,127,208,152"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="256,5,467,31"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a4205ab6a6f06dad42e03c25bff3febd8" title=" " alt="" coords="266,55,457,95"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="265,119,457,159"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="265,119,457,159"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="272,183,451,223"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a4637831d48dad7c92fc0da162cf5f6b9" title=" " alt="" coords="262,247,461,287"/>
 </map>
@@ -731,6 +737,16 @@ AMTEncoderBase の継承関係図</div>
 
 <p>有効なX相で位置を確定済みか返す。 </p>
 <dl class="section return"><dt>戻り値</dt><dd>初回X相を処理してindexed状態になっていればtrue。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../db/d69/classAMTEncoderBase_af0976e5639b34434d80ba396dd34151b_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_af0976e5639b34434d80ba396dd34151b_icgraph" alt=""/></div>
+<map name="adb/d69/classAMTEncoderBase_af0976e5639b34434d80ba396dd34151b_icgraph" id="adb/d69/classAMTEncoderBase_af0976e5639b34434d80ba396dd34151b_icgraph">
+<area shape="rect" title="有効なX相で位置を確定済みか返す。" alt="" coords="235,31,423,56"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,5,187,31"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,55,175,80"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -793,7 +809,7 @@ AMTEncoderBase の継承関係図</div>
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_cgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_cgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_cgraph" id="adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_cgraph">
 <area shape="rect" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="5,77,208,102"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="256,5,448,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="256,5,448,45"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="263,69,441,109"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="263,133,441,173"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="496,77,707,102"/>
@@ -804,9 +820,11 @@ AMTEncoderBase の継承関係図</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_icgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_icgraph" id="adb/d69/classAMTEncoderBase_a654571a2feca11fd0162001a7d1ba4d0_icgraph">
-<area shape="rect" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="415,13,617,38"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="203,13,367,38"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,5,155,45"/>
+<area shape="rect" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,70,649,95"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="235,70,399,95"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,5,171,45"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,70,187,95"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,119,175,145"/>
 </map>
 </div>
 
@@ -851,11 +869,13 @@ AMTEncoderBase の継承関係図</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_ab5e8195146be5110c3d0eeeda1735776_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_ab5e8195146be5110c3d0eeeda1735776_icgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_ab5e8195146be5110c3d0eeeda1735776_icgraph" id="adb/d69/classAMTEncoderBase_ab5e8195146be5110c3d0eeeda1735776_icgraph">
-<area shape="rect" title="補正後のPosition Countを原子的に返す。" alt="" coords="697,23,876,63"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,5,649,31"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="203,56,399,81"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="219,7,383,32"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,25,155,65"/>
+<area shape="rect" title="補正後のPosition Countを原子的に返す。" alt="" coords="729,49,908,89"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="479,56,681,81"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,5,175,31"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="235,111,431,136"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="251,56,415,81"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,105,171,145"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,55,187,80"/>
 </map>
 </div>
 
@@ -899,12 +919,14 @@ AMTEncoderBase の継承関係図</div>
 <div class="dyncontent">
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_a6c2fbb99f62ed34cd6676350ad25349d_icgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a6c2fbb99f62ed34cd6676350ad25349d_icgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_a6c2fbb99f62ed34cd6676350ad25349d_icgraph" id="adb/d69/classAMTEncoderBase_a6c2fbb99f62ed34cd6676350ad25349d_icgraph">
-<area shape="rect" title=" " alt="" coords="684,47,863,87"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="433,5,636,31"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="433,55,636,80"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="5,73,155,113"/>
-<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="203,5,385,31"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="212,55,376,80"/>
+<area shape="rect" title=" " alt="" coords="716,49,895,89"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="465,5,668,31"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="465,107,668,132"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,46,171,86"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="235,5,417,31"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="244,108,408,133"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,111,187,136"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,160,175,185"/>
 </map>
 </div>
 
@@ -1248,7 +1270,7 @@ AMTEncoderBase の継承関係図</div>
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_af646d5366eb3ead60831d4ede5e06c9a_cgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_af646d5366eb3ead60831d4ede5e06c9a_cgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_af646d5366eb3ead60831d4ede5e06c9a_cgraph" id="adb/d69/classAMTEncoderBase_af646d5366eb3ead60831d4ede5e06c9a_cgraph">
 <area shape="rect" title="Position Count基準の累積回転数を返す。" alt="" coords="5,45,201,70"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="249,5,441,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="249,5,441,45"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="256,69,435,109"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="489,77,700,102"/>
 </map>
@@ -1374,7 +1396,7 @@ AMTEncoderBase の継承関係図</div>
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_aab64121063fc31a15f3cf7cfbffc84a9_cgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_aab64121063fc31a15f3cf7cfbffc84a9_cgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_aab64121063fc31a15f3cf7cfbffc84a9_cgraph" id="adb/d69/classAMTEncoderBase_aab64121063fc31a15f3cf7cfbffc84a9_cgraph">
 <area shape="rect" title="指定時間のRaw Count差分からRPMを更新する。" alt="" coords="5,42,204,67"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="252,5,444,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="252,5,444,45"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af0be96e5e9240afed6b8d016a7b38b93" title="ハードウェアの現在値をキャッシュへ明示的に反映する。" alt="" coords="261,70,435,95"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a4637831d48dad7c92fc0da162cf5f6b9" title=" " alt="" coords="492,63,691,103"/>
 </map>
@@ -1420,7 +1442,7 @@ AMTEncoderBase の継承関係図</div>
 <div class="center"><img src="../../db/d69/classAMTEncoderBase_a7b4fcf49fa955ca187c55b1cbfc82758_cgraph.png" border="0" usemap="#adb/d69/classAMTEncoderBase_a7b4fcf49fa955ca187c55b1cbfc82758_cgraph" alt=""/></div>
 <map name="adb/d69/classAMTEncoderBase_a7b4fcf49fa955ca187c55b1cbfc82758_cgraph" id="adb/d69/classAMTEncoderBase_a7b4fcf49fa955ca187c55b1cbfc82758_cgraph">
 <area shape="rect" title="HAL tickで指定間隔が経過したときだけRPMを更新する。" alt="" coords="5,35,204,75"/>
-<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="252,5,444,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="252,5,444,45"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af0be96e5e9240afed6b8d016a7b38b93" title="ハードウェアの現在値をキャッシュへ明示的に反映する。" alt="" coords="261,70,435,95"/>
 <area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a4637831d48dad7c92fc0da162cf5f6b9" title=" " alt="" coords="492,63,691,103"/>
 </map>

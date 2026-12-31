@@ -1,0 +1,13 @@
+<map id="AMTEncoderBase::countsPerRevolution" name="AMTEncoderBase::countsPerRevolution">
+<area shape="rect" id="node1" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="729,151,921,191"/>
+<area shape="rect" id="node2" href="$db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="251,55,415,80"/>
+<area shape="rect" id="node3" href="$df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5" title="現在状態を1回だけ更新し、一貫したsnapshotを出力する。" alt="" coords="21,105,171,145"/>
+<area shape="rect" id="node6" href="$db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c" title="X相割り込みを処理し、indexed状態・補正offsetを更新する。" alt="" coords="479,159,681,184"/>
+<area shape="rect" id="node8" href="$db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="479,57,681,83"/>
+<area shape="rect" id="node9" href="$db/d69/classAMTEncoderBase.html#af646d5366eb3ead60831d4ede5e06c9a" title="Position Count基準の累積回転数を返す。" alt="" coords="235,208,431,233"/>
+<area shape="rect" id="node10" href="$db/d69/classAMTEncoderBase.html#aab64121063fc31a15f3cf7cfbffc84a9" title="指定時間のRaw Count差分からRPMを更新する。" alt="" coords="481,260,679,285"/>
+<area shape="rect" id="node11" href="$db/d69/classAMTEncoderBase.html#a7b4fcf49fa955ca187c55b1cbfc82758" title="HAL tickで指定間隔が経過したときだけRPMを更新する。" alt="" coords="481,310,679,350"/>
+<area shape="rect" id="node4" href="$d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,5,187,31"/>
+<area shape="rect" id="node5" href="$df/d9b/classAMTEncoderExti.html#a1c54b574b455a3c7af61247b0574097d" title=" " alt="" coords="17,55,175,80"/>
+<area shape="rect" id="node7" href="$df/d9b/classAMTEncoderExti.html#a31cd58800fdfe19e7743ecc84088fb0a" title="HAL GPIO EXTI callbackからeventを渡す。" alt="" coords="241,159,424,184"/>
+</map>

@@ -1,0 +1,238 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: proto_can::FrameLayer::FrameErrorCounters 構造体</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-attribs">公開変数類</a> &#124;
+<a href="../../d2/dc9/structproto__can_1_1FrameLayer_1_1FrameErrorCounters-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">proto_can::FrameLayer::FrameErrorCounters 構造体</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>受信ISR内（read_cb）で発生するエラー/警告の発生回数を記録する。  
+ <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;frame_builder.hpp&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+公開変数類</h2></td></tr>
+<tr class="memitem:a3e5d293c0a50d8d5fec3ee3d8cd6231a"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a3e5d293c0a50d8d5fec3ee3d8cd6231a">invalid_header</a> = 0</td></tr>
+<tr class="memdesc:a3e5d293c0a50d8d5fec3ee3d8cd6231a"><td class="mdescLeft">&#160;</td><td class="mdescRight">CAN IDからヘッダをパースできなかった回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a3e5d293c0a50d8d5fec3ee3d8cd6231a">[詳解]</a><br /></td></tr>
+<tr class="separator:a3e5d293c0a50d8d5fec3ee3d8cd6231a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab59f03d88e5c2365602144be616aef4e"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#ab59f03d88e5c2365602144be616aef4e">invalid_payload_size</a> = 0</td></tr>
+<tr class="memdesc:ab59f03d88e5c2365602144be616aef4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">ヘッダのSIZEフィールドがBUFF_SIZEを超えていた回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#ab59f03d88e5c2365602144be616aef4e">[詳解]</a><br /></td></tr>
+<tr class="separator:ab59f03d88e5c2365602144be616aef4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a6a28c89f8a567d65544abad881f3af"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a5a6a28c89f8a567d65544abad881f3af">cache_timeout_reuse</a> = 0</td></tr>
+<tr class="memdesc:a5a6a28c89f8a567d65544abad881f3af"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信キャッシュが満杯でタイムアウト済みスロットを再利用した回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a5a6a28c89f8a567d65544abad881f3af">[詳解]</a><br /></td></tr>
+<tr class="separator:a5a6a28c89f8a567d65544abad881f3af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af72f459572e6558f40334d92f5eaf037"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#af72f459572e6558f40334d92f5eaf037">cache_full</a> = 0</td></tr>
+<tr class="memdesc:af72f459572e6558f40334d92f5eaf037"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信キャッシュが満杯で再利用可能なスロットもなく、フレームを破棄した回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#af72f459572e6558f40334d92f5eaf037">[詳解]</a><br /></td></tr>
+<tr class="separator:af72f459572e6558f40334d92f5eaf037"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5811880be1d3b04bb80618419fcbe234"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a5811880be1d3b04bb80618419fcbe234">invalid_buffer_state</a> = 0</td></tr>
+<tr class="memdesc:a5811880be1d3b04bb80618419fcbe234"><td class="mdescLeft">&#160;</td><td class="mdescRight">継続フレーム受信時にバッファ状態が不整合だった回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a5811880be1d3b04bb80618419fcbe234">[詳解]</a><br /></td></tr>
+<tr class="separator:a5811880be1d3b04bb80618419fcbe234"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a80caf3a4928caec4220cf25cff3ec6ad"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a80caf3a4928caec4220cf25cff3ec6ad">buffer_overflow</a> = 0</td></tr>
+<tr class="memdesc:a80caf3a4928caec4220cf25cff3ec6ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">受信完了時にtotal_sizeがBUFF_SIZEを超えていた回数  <a href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html#a80caf3a4928caec4220cf25cff3ec6ad">[詳解]</a><br /></td></tr>
+<tr class="separator:a80caf3a4928caec4220cf25cff3ec6ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p >受信ISR内（read_cb）で発生するエラー/警告の発生回数を記録する。 </p>
+</div><h2 class="groupheader">メンバ詳解</h2>
+<a id="a80caf3a4928caec4220cf25cff3ec6ad" name="a80caf3a4928caec4220cf25cff3ec6ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80caf3a4928caec4220cf25cff3ec6ad">&#9670;&#160;</a></span>buffer_overflow</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::buffer_overflow = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>受信完了時にtotal_sizeがBUFF_SIZEを超えていた回数 </p>
+
+</div>
+</div>
+<a id="af72f459572e6558f40334d92f5eaf037" name="af72f459572e6558f40334d92f5eaf037"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af72f459572e6558f40334d92f5eaf037">&#9670;&#160;</a></span>cache_full</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::cache_full = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>受信キャッシュが満杯で再利用可能なスロットもなく、フレームを破棄した回数 </p>
+
+</div>
+</div>
+<a id="a5a6a28c89f8a567d65544abad881f3af" name="a5a6a28c89f8a567d65544abad881f3af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a6a28c89f8a567d65544abad881f3af">&#9670;&#160;</a></span>cache_timeout_reuse</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::cache_timeout_reuse = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>受信キャッシュが満杯でタイムアウト済みスロットを再利用した回数 </p>
+
+</div>
+</div>
+<a id="a5811880be1d3b04bb80618419fcbe234" name="a5811880be1d3b04bb80618419fcbe234"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5811880be1d3b04bb80618419fcbe234">&#9670;&#160;</a></span>invalid_buffer_state</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::invalid_buffer_state = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>継続フレーム受信時にバッファ状態が不整合だった回数 </p>
+
+</div>
+</div>
+<a id="a3e5d293c0a50d8d5fec3ee3d8cd6231a" name="a3e5d293c0a50d8d5fec3ee3d8cd6231a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e5d293c0a50d8d5fec3ee3d8cd6231a">&#9670;&#160;</a></span>invalid_header</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::invalid_header = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>CAN IDからヘッダをパースできなかった回数 </p>
+
+</div>
+</div>
+<a id="ab59f03d88e5c2365602144be616aef4e" name="ab59f03d88e5c2365602144be616aef4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab59f03d88e5c2365602144be616aef4e">&#9670;&#160;</a></span>invalid_payload_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t proto_can::FrameLayer::FrameErrorCounters::invalid_payload_size = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ヘッダのSIZEフィールドがBUFF_SIZEを超えていた回数 </p>
+
+</div>
+</div>
+<hr/>この構造体詳解は次のファイルから抽出されました:<ul>
+<li>modules/ProtoCAN/core/<a class="el" href="../../dd/d37/frame__builder_8hpp.html">frame_builder.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../dc/d65/namespaceproto__can.html">proto_can</a></li><li class="navelem"><a class="el" href="../../d6/d2e/classproto__can_1_1FrameLayer.html">FrameLayer</a></li><li class="navelem"><a class="el" href="../../dc/d28/structproto__can_1_1FrameLayer_1_1FrameErrorCounters.html">FrameErrorCounters</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

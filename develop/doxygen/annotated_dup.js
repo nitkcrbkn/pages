@@ -34,12 +34,19 @@ var annotated_dup =
     [ "Motoron", "d5/d02/namespaceMotoron.html", [
       [ "Master", "da/d4c/classMotoron_1_1Master.html", "da/d4c/classMotoron_1_1Master" ]
     ] ],
+    [ "Node", "d5/d2d/namespaceNode.html", [
+      [ "md_master", "d3/d94/classNode_1_1md__master.html", "d3/d94/classNode_1_1md__master" ],
+      [ "md_slave", "d3/dc7/classNode_1_1md__slave.html", "d3/dc7/classNode_1_1md__slave" ]
+    ] ],
     [ "proto_can", "dc/d65/namespaceproto__can.html", [
+      [ "CallbackEntry", "d1/dc3/structproto__can_1_1CallbackEntry.html", "d1/dc3/structproto__can_1_1CallbackEntry" ],
       [ "Device", "d2/deb/classproto__can_1_1Device.html", "d2/deb/classproto__can_1_1Device" ],
       [ "DeviceID", "dd/d82/classproto__can_1_1DeviceID.html", "dd/d82/classproto__can_1_1DeviceID" ],
       [ "DeviceSchema", "d9/de8/structproto__can_1_1DeviceSchema.html", null ],
+      [ "DeviceSchema< DeviceType::AMT >", "dc/d24/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1AMT_01_4.html", "dc/d24/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1AMT_01_4" ],
       [ "DeviceSchema< DeviceType::MOCK_MOTOR >", "d2/de2/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOCK__MOTOR_01_4.html", "d2/de2/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOCK__MOTOR_01_4" ],
       [ "DeviceSchema< DeviceType::MOTOR >", "d5/d25/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR_01_4.html", "d5/d25/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR_01_4" ],
+      [ "DeviceSchema< DeviceType::MOTOR_DRIVER >", "d7/df4/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR__DRIVER_01_4.html", "d7/df4/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1MOTOR__DRIVER_01_4" ],
       [ "DeviceSchema< DeviceType::SENSOR >", "dd/d4e/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SENSOR_01_4.html", "dd/d4e/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SENSOR_01_4" ],
       [ "DeviceSchema< DeviceType::SOLENOID >", "d0/d8c/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SOLENOID_01_4.html", "d0/d8c/structproto__can_1_1DeviceSchema_3_01DeviceType_1_1SOLENOID_01_4" ],
       [ "FrameLayer", "d6/d2e/classproto__can_1_1FrameLayer.html", "d6/d2e/classproto__can_1_1FrameLayer" ],
@@ -88,7 +95,10 @@ var annotated_dup =
     [ "PIDConfig", "dc/df1/structPIDConfig.html", "dc/df1/structPIDConfig" ],
     [ "PIDGain", "d4/d2c/structPIDGain.html", "d4/d2c/structPIDGain" ],
     [ "PIDProfile", "d8/daf/structPIDProfile.html", "d8/daf/structPIDProfile" ],
+    [ "PWM_Mgr", "dc/de1/classPWM__Mgr.html", "dc/de1/classPWM__Mgr" ],
+    [ "PWMConfig", "df/da4/structPWMConfig.html", "df/da4/structPWMConfig" ],
     [ "RamMonitor", "dd/d39/classRamMonitor.html", "dd/d39/classRamMonitor" ],
+    [ "ReverseCriticalSection", "d0/daa/classReverseCriticalSection.html", "d0/daa/classReverseCriticalSection" ],
     [ "TelemSender", "d0/dc3/classTelemSender.html", "d0/dc3/classTelemSender" ],
     [ "TickMonitor", "d7/d78/classTickMonitor.html", "d7/d78/classTickMonitor" ],
     [ "TimerMgr", "d5/db3/classTimerMgr.html", "d5/db3/classTimerMgr" ],

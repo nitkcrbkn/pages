@@ -1,4 +1,5 @@
 <map id="proto_can::MessageID::setVersion" name="proto_can::MessageID::setVersion">
-<area shape="rect" id="node1" title=" " alt="" coords="204,5,355,45"/>
-<area shape="rect" id="node2" href="$d9/d34/classproto__can_1_1MessageID.html#a825c6f7d7fe01c4927733ecec9aab939" title=" " alt="" coords="5,5,156,45"/>
+<area shape="rect" id="node1" title=" " alt="" coords="240,27,391,67"/>
+<area shape="rect" id="node2" href="$d3/d94/classNode_1_1md__master.html#ac058ef87b6c84bb97c3017f0a4afc8c1" title="PWM指令を送信する。有限値は&#45;100〜100に制限する。" alt="" coords="5,5,192,31"/>
+<area shape="rect" id="node3" href="$d9/d34/classproto__can_1_1MessageID.html#a825c6f7d7fe01c4927733ecec9aab939" title=" " alt="" coords="23,55,174,95"/>
 </map>

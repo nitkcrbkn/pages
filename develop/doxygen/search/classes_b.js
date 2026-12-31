@@ -7,5 +7,8 @@ var searchData=
   ['pidconfig_4',['PIDConfig',['../dc/df1/structPIDConfig.html',1,'']]],
   ['pidgain_5',['PIDGain',['../d4/d2c/structPIDGain.html',1,'']]],
   ['pidprofile_6',['PIDProfile',['../d8/daf/structPIDProfile.html',1,'']]],
-  ['protocolheader_7',['ProtocolHeader',['../df/db1/classproto__can_1_1ProtocolHeader.html',1,'proto_can']]]
+  ['protocolheader_7',['ProtocolHeader',['../df/db1/classproto__can_1_1ProtocolHeader.html',1,'proto_can']]],
+  ['pwm_5fmgr_8',['PWM_Mgr',['../dc/de1/classPWM__Mgr.html',1,'']]],
+  ['pwm_5fmgr_3c_201_20_3e_9',['PWM_Mgr&lt; 1 &gt;',['../dc/de1/classPWM__Mgr.html',1,'']]],
+  ['pwmconfig_10',['PWMConfig',['../df/da4/structPWMConfig.html',1,'']]]
 ];

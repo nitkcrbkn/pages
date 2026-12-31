@@ -10,5 +10,6 @@ var searchData=
   ['_7eicommunication_7',['~ICommunication',['../d7/d4a/classICommunication.html#a5628f18d6cdc581191f698730c3c044a',1,'ICommunication']]],
   ['_7emockcanprofile_8',['~MockCanProfile',['../d9/d76/classCanSystem_1_1MockCanProfile.html#a270cb7be30e2bbb4d2c00710c6597e21',1,'CanSystem::MockCanProfile']]],
   ['_7eneopixelbase_9',['~NeoPixelBase',['../db/d2a/classled_1_1NeoPixelBase.html#a2bff9f543982b4a9d81b53c262296f5d',1,'led::NeoPixelBase']]],
-  ['_7euartmanager_10',['~UartManager',['../dd/d1a/classUartManager.html#ada3be903d853fb64dae51a2e1ff714bb',1,'UartManager']]]
+  ['_7ereversecriticalsection_10',['~ReverseCriticalSection',['../d0/daa/classReverseCriticalSection.html#ab437ec234f0308b6387383e95ab8c62b',1,'ReverseCriticalSection']]],
+  ['_7euartmanager_11',['~UartManager',['../dd/d1a/classUartManager.html#ada3be903d853fb64dae51a2e1ff714bb',1,'UartManager']]]
 ];

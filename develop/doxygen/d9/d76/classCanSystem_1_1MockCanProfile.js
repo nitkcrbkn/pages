@@ -15,7 +15,9 @@ var classCanSystem_1_1MockCanProfile =
     [ "register_cb", "d9/d76/classCanSystem_1_1MockCanProfile.html#a037ebed03a28de1841d54d1122b58e7b", null ],
     [ "restart", "d9/d76/classCanSystem_1_1MockCanProfile.html#a3783babd06f218582ce6c7c819f0bf2c", null ],
     [ "send", "d9/d76/classCanSystem_1_1MockCanProfile.html#a04d4b4c7e3e9ba993547398beeebb2f2", null ],
+    [ "set_max_size", "d9/d76/classCanSystem_1_1MockCanProfile.html#a08a510b539fb3eea5df3c368d21bccb9", null ],
     [ "setCanMode", "d9/d76/classCanSystem_1_1MockCanProfile.html#afe44c454af25e8ce56761d2026761bc0", null ],
     [ "setConfig", "d9/d76/classCanSystem_1_1MockCanProfile.html#ab538700f194452af1e4b32df82e71082", null ],
+    [ "setHistoryEnabled", "d9/d76/classCanSystem_1_1MockCanProfile.html#ad84daa2d99121b1151dd1b9faf66ef5f", null ],
     [ "setInterrupt", "d9/d76/classCanSystem_1_1MockCanProfile.html#a20a75be6bf851011c8fc5580153dfaeb", null ]
 ];

@@ -1,0 +1,5 @@
+<map id="PWM_Mgr::set_compare" name="PWM_Mgr::set_compare">
+<area shape="rect" id="node1" title="指定チャンネルのCCRに比較値を書き込む。" alt="" coords="335,31,499,56"/>
+<area shape="rect" id="node2" href="$dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="168,5,287,31"/>
+<area shape="rect" id="node3" href="$dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="5,31,120,56"/>
+</map>

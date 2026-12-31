@@ -1,0 +1,829 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: PWM_Mgr&lt; PWM_COUNT &gt; クラステンプレート</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('dc/de1/classPWM__Mgr.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="../../df/d59/classPWM__Mgr-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">PWM_Mgr&lt; PWM_COUNT &gt; クラステンプレート</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>複数のタイマPWM出力を管理するクラス  
+ <a href="../../dc/de1/classPWM__Mgr.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;pwm.hpp&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:ad0dba6c808ec41c2a461e8df17a7d430"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#ad0dba6c808ec41c2a461e8df17a7d430">PWM_Mgr</a> (const <a class="el" href="../../df/da4/structPWMConfig.html">PWMConfig</a>(&amp;configs)[PWM_COUNT], int _stream_ch=-1)</td></tr>
+<tr class="separator:ad0dba6c808ec41c2a461e8df17a7d430"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca9901fcd6f9757eebf9b5c1ce3d99d5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5">start</a> (bool latchBeforeStart=false)</td></tr>
+<tr class="memdesc:aca9901fcd6f9757eebf9b5c1ce3d99d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">設定を検証し、全チャンネルのPWMを開始する。  <a href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5">[詳解]</a><br /></td></tr>
+<tr class="separator:aca9901fcd6f9757eebf9b5c1ce3d99d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8f0a466d9eac33f5304899f2acdfd6b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#aa8f0a466d9eac33f5304899f2acdfd6b">clear</a> ()</td></tr>
+<tr class="memdesc:aa8f0a466d9eac33f5304899f2acdfd6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">保持している比較値をゼロにする。出力への反映にはapply()を呼ぶ。  <a href="../../dc/de1/classPWM__Mgr.html#aa8f0a466d9eac33f5304899f2acdfd6b">[詳解]</a><br /></td></tr>
+<tr class="separator:aa8f0a466d9eac33f5304899f2acdfd6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35725d31f1c0420bbb38d4b0196975bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a35725d31f1c0420bbb38d4b0196975bf">set_compare</a> (size_t pin, uint32_t compare)</td></tr>
+<tr class="memdesc:a35725d31f1c0420bbb38d4b0196975bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定チャンネルのCCRに比較値を書き込む。  <a href="../../dc/de1/classPWM__Mgr.html#a35725d31f1c0420bbb38d4b0196975bf">[詳解]</a><br /></td></tr>
+<tr class="separator:a35725d31f1c0420bbb38d4b0196975bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acb52f840a0af5c6b22c00fe934f88296"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296">same_timer</a> (int a, int b) const</td></tr>
+<tr class="memdesc:acb52f840a0af5c6b22c00fe934f88296"><td class="mdescLeft">&#160;</td><td class="mdescRight">2つのPWM出力が使用するタイマの周辺回路を比較する。  <a href="../../dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296">[詳解]</a><br /></td></tr>
+<tr class="separator:acb52f840a0af5c6b22c00fe934f88296"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abafbbf5e389afad58e00487d31517cce"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#abafbbf5e389afad58e00487d31517cce">sameChannel</a> (int a, int b) const</td></tr>
+<tr class="memdesc:abafbbf5e389afad58e00487d31517cce"><td class="mdescLeft">&#160;</td><td class="mdescRight">2つの設定が同じ物理PWM出力を指すか判定する。  <a href="../../dc/de1/classPWM__Mgr.html#abafbbf5e389afad58e00487d31517cce">[詳解]</a><br /></td></tr>
+<tr class="separator:abafbbf5e389afad58e00487d31517cce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fb706b8e0bc042b4aea11fec78dad63"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a2fb706b8e0bc042b4aea11fec78dad63">clearUpdateFlag</a> (size_t pin)</td></tr>
+<tr class="memdesc:a2fb706b8e0bc042b4aea11fec78dad63"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定出力のタイマの更新フラグをクリアする。  <a href="../../dc/de1/classPWM__Mgr.html#a2fb706b8e0bc042b4aea11fec78dad63">[詳解]</a><br /></td></tr>
+<tr class="separator:a2fb706b8e0bc042b4aea11fec78dad63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f199cb885443cfadc0c6a4c741b963b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a1f199cb885443cfadc0c6a4c741b963b">hasUpdated</a> (size_t pin) const</td></tr>
+<tr class="memdesc:a1f199cb885443cfadc0c6a4c741b963b"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定出力のタイマの更新フラグを読み取る。  <a href="../../dc/de1/classPWM__Mgr.html#a1f199cb885443cfadc0c6a4c741b963b">[詳解]</a><br /></td></tr>
+<tr class="separator:a1f199cb885443cfadc0c6a4c741b963b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a876f2ec07e3550f36afad9fe61cc05da"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a876f2ec07e3550f36afad9fe61cc05da">setPercent</a> (int pin, float percent)</td></tr>
+<tr class="memdesc:a876f2ec07e3550f36afad9fe61cc05da"><td class="mdescLeft">&#160;</td><td class="mdescRight">デューティ比を比較値に変換して保存する。  <a href="../../dc/de1/classPWM__Mgr.html#a876f2ec07e3550f36afad9fe61cc05da">[詳解]</a><br /></td></tr>
+<tr class="separator:a876f2ec07e3550f36afad9fe61cc05da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61b8cc59163ef7edf19214c5a35db8f6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a61b8cc59163ef7edf19214c5a35db8f6">setRaw</a> (int pin, int value)</td></tr>
+<tr class="memdesc:a61b8cc59163ef7edf19214c5a35db8f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">0～max_valueの整数値でPWMを設定  <a href="../../dc/de1/classPWM__Mgr.html#a61b8cc59163ef7edf19214c5a35db8f6">[詳解]</a><br /></td></tr>
+<tr class="separator:a61b8cc59163ef7edf19214c5a35db8f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3fbdca6b0dbfb777289bcfc7141e17db"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a3fbdca6b0dbfb777289bcfc7141e17db">get</a> (int pin)</td></tr>
+<tr class="memdesc:a3fbdca6b0dbfb777289bcfc7141e17db"><td class="mdescLeft">&#160;</td><td class="mdescRight">保持中のデューティ比[%]を返す。添字や設定が無効なら0を返す。  <a href="../../dc/de1/classPWM__Mgr.html#a3fbdca6b0dbfb777289bcfc7141e17db">[詳解]</a><br /></td></tr>
+<tr class="separator:a3fbdca6b0dbfb777289bcfc7141e17db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0372a517faf658e76f708e9ac84396da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da">apply</a> ()</td></tr>
+<tr class="memdesc:a0372a517faf658e76f708e9ac84396da"><td class="mdescLeft">&#160;</td><td class="mdescRight">保持中の比較値を全チャンネルのCCRに書き込む。  <a href="../../dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da">[詳解]</a><br /></td></tr>
+<tr class="separator:a0372a517faf658e76f708e9ac84396da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae21d779a8b5ae53b2243c9a1f0b8d7cd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#ae21d779a8b5ae53b2243c9a1f0b8d7cd">stop</a> (int pin)</td></tr>
+<tr class="memdesc:ae21d779a8b5ae53b2243c9a1f0b8d7cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定チャンネルのPWMを停止  <a href="../../dc/de1/classPWM__Mgr.html#ae21d779a8b5ae53b2243c9a1f0b8d7cd">[詳解]</a><br /></td></tr>
+<tr class="separator:ae21d779a8b5ae53b2243c9a1f0b8d7cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd504b026bbf3cb75a634c260bd82e2e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#abd504b026bbf3cb75a634c260bd82e2e">stop_all</a> ()</td></tr>
+<tr class="memdesc:abd504b026bbf3cb75a634c260bd82e2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">全PWMチャンネルを停止  <a href="../../dc/de1/classPWM__Mgr.html#abd504b026bbf3cb75a634c260bd82e2e">[詳解]</a><br /></td></tr>
+<tr class="separator:abd504b026bbf3cb75a634c260bd82e2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb02873d89ba371b26f8de5c9e2c7a61"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/de1/classPWM__Mgr.html#afb02873d89ba371b26f8de5c9e2c7a61">logstate</a> (bool stream=true)</td></tr>
+<tr class="separator:afb02873d89ba371b26f8de5c9e2c7a61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;size_t PWM_COUNT&gt;<br />
+class PWM_Mgr&lt; PWM_COUNT &gt;</div><p >複数のタイマPWM出力を管理するクラス </p>
+<p >pinはPWMConfig配列のインデックスを表す。 </p>
+</div><h2 class="groupheader">構築子と解体子</h2>
+<a id="ad0dba6c808ec41c2a461e8df17a7d430" name="ad0dba6c808ec41c2a461e8df17a7d430"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0dba6c808ec41c2a461e8df17a7d430">&#9670;&#160;</a></span>PWM_Mgr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;<a class="el" href="../../dc/de1/classPWM__Mgr.html">::PWM_Mgr</a> </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../df/da4/structPWMConfig.html">PWMConfig</a>(&amp;)&#160;</td>
+          <td class="paramname"><em>configs</em>[PWM_COUNT], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>_stream_ch</em> = <code>-1</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a0372a517faf658e76f708e9ac84396da" name="a0372a517faf658e76f708e9ac84396da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0372a517faf658e76f708e9ac84396da">&#9670;&#160;</a></span>apply()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::apply </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>保持中の比較値を全チャンネルのCCRに書き込む。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_cgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_cgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_cgraph" id="adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_cgraph">
+<area shape="rect" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="5,5,124,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#a35725d31f1c0420bbb38d4b0196975bf" title="指定チャンネルのCCRに比較値を書き込む。" alt="" coords="172,5,336,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_icgraph" id="adc/de1/classPWM__Mgr_a0372a517faf658e76f708e9ac84396da_icgraph">
+<area shape="rect" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="168,5,287,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="5,5,120,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa8f0a466d9eac33f5304899f2acdfd6b" name="aa8f0a466d9eac33f5304899f2acdfd6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8f0a466d9eac33f5304899f2acdfd6b">&#9670;&#160;</a></span>clear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::clear </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>保持している比較値をゼロにする。出力への反映にはapply()を呼ぶ。 </p>
+
+</div>
+</div>
+<a id="a2fb706b8e0bc042b4aea11fec78dad63" name="a2fb706b8e0bc042b4aea11fec78dad63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fb706b8e0bc042b4aea11fec78dad63">&#9670;&#160;</a></span>clearUpdateFlag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::clearUpdateFlag </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>pin</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定出力のタイマの更新フラグをクリアする。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pin</td><td>出力の配列添字。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>事前条件</dt><dd>有効なタイマが設定された出力を指定すること。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>更新フラグは同じタイマの全チャンネルで共有される。 </dd></dl>
+
+</div>
+</div>
+<a id="a3fbdca6b0dbfb777289bcfc7141e17db" name="a3fbdca6b0dbfb777289bcfc7141e17db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fbdca6b0dbfb777289bcfc7141e17db">&#9670;&#160;</a></span>get()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::get </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pin</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>保持中のデューティ比[%]を返す。添字や設定が無効なら0を返す。 </p>
+
+</div>
+</div>
+<a id="a1f199cb885443cfadc0c6a4c741b963b" name="a1f199cb885443cfadc0c6a4c741b963b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f199cb885443cfadc0c6a4c741b963b">&#9670;&#160;</a></span>hasUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::hasUpdated </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>pin</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定出力のタイマの更新フラグを読み取る。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pin</td><td>出力の配列添字。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>事前条件</dt><dd>有効なタイマが設定された出力を指定すること。 </dd></dl>
+<dl class="section return"><dt>戻り値</dt><dd>更新フラグが立っている場合true。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>フラグは保持される。ある時点以降の更新を待つにはclearUpdateFlag()を先に呼ぶ。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_a1f199cb885443cfadc0c6a4c741b963b_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_a1f199cb885443cfadc0c6a4c741b963b_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_a1f199cb885443cfadc0c6a4c741b963b_icgraph" id="adc/de1/classPWM__Mgr_a1f199cb885443cfadc0c6a4c741b963b_icgraph">
+<area shape="rect" title="指定出力のタイマの更新フラグを読み取る。" alt="" coords="213,5,372,31"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a2194c4fcdcffefb69c897ead422040d3" title="mainループで指令を反映し、途絶時はPWMとENを停止する。" alt="" coords="5,5,165,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="afb02873d89ba371b26f8de5c9e2c7a61" name="afb02873d89ba371b26f8de5c9e2c7a61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb02873d89ba371b26f8de5c9e2c7a61">&#9670;&#160;</a></span>logstate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::logstate </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>stream</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acb52f840a0af5c6b22c00fe934f88296" name="acb52f840a0af5c6b22c00fe934f88296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb52f840a0af5c6b22c00fe934f88296">&#9670;&#160;</a></span>same_timer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::same_timer </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>b</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>2つのPWM出力が使用するタイマの周辺回路を比較する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>1つ目の出力の配列添字。 </td></tr>
+    <tr><td class="paramname">b</td><td>2つ目の出力の配列添字。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>両方が同じタイマのインスタンスを参照する場合true。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_acb52f840a0af5c6b22c00fe934f88296_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_acb52f840a0af5c6b22c00fe934f88296_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_acb52f840a0af5c6b22c00fe934f88296_icgraph" id="adc/de1/classPWM__Mgr_acb52f840a0af5c6b22c00fe934f88296_icgraph">
+<area shape="rect" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="441,31,599,56"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954" title="制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。" alt="" coords="5,5,177,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#abafbbf5e389afad58e00487d31517cce" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="225,31,393,56"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="252,80,367,105"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abafbbf5e389afad58e00487d31517cce" name="abafbbf5e389afad58e00487d31517cce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abafbbf5e389afad58e00487d31517cce">&#9670;&#160;</a></span>sameChannel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::sameChannel </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>a</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>b</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>2つの設定が同じ物理PWM出力を指すか判定する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>1つ目の出力の配列添字。 </td></tr>
+    <tr><td class="paramname">b</td><td>2つ目の出力の配列添字。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>タイマとチャンネルの両方が一致する場合true。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_cgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_cgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_cgraph" id="adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_cgraph">
+<area shape="rect" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="5,5,173,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="221,5,379,31"/>
+</map>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_icgraph" id="adc/de1/classPWM__Mgr_abafbbf5e389afad58e00487d31517cce_icgraph">
+<area shape="rect" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="225,5,393,31"/>
+<area shape="rect" href="../../d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954" title="制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。" alt="" coords="5,5,177,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a35725d31f1c0420bbb38d4b0196975bf" name="a35725d31f1c0420bbb38d4b0196975bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35725d31f1c0420bbb38d4b0196975bf">&#9670;&#160;</a></span>set_compare()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::set_compare </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>pin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>compare</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定チャンネルのCCRに比較値を書き込む。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pin</td><td>チャンネル配列の添字。 </td></tr>
+    <tr><td class="paramname">compare</td><td>CCRに書き込む比較値。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>事前条件</dt><dd>添字と比較値が対象チャンネルの有効範囲にあること。 </dd></dl>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_a35725d31f1c0420bbb38d4b0196975bf_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_a35725d31f1c0420bbb38d4b0196975bf_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_a35725d31f1c0420bbb38d4b0196975bf_icgraph" id="adc/de1/classPWM__Mgr_a35725d31f1c0420bbb38d4b0196975bf_icgraph">
+<area shape="rect" title="指定チャンネルのCCRに比較値を書き込む。" alt="" coords="335,31,499,56"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="168,5,287,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="5,31,120,56"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a876f2ec07e3550f36afad9fe61cc05da" name="a876f2ec07e3550f36afad9fe61cc05da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a876f2ec07e3550f36afad9fe61cc05da">&#9670;&#160;</a></span>setPercent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::setPercent </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>percent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>デューティ比を比較値に変換して保存する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pin</td><td>出力の配列添字。 </td></tr>
+    <tr><td class="paramname">percent</td><td>デューティ比[%]。有限値は0〜100に制限する。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>比較値を保存できた場合true。設定が不正または非有限値の場合false。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>比較値の上限が16ビットに収まる場合は単精度、それを超える場合は倍精度で計算する。 タイマへの書き込みはapply()が行う。 </dd></dl>
+
+</div>
+</div>
+<a id="a61b8cc59163ef7edf19214c5a35db8f6" name="a61b8cc59163ef7edf19214c5a35db8f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61b8cc59163ef7edf19214c5a35db8f6">&#9670;&#160;</a></span>setRaw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::setRaw </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pin</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>0～max_valueの整数値でPWMを設定 </p>
+<dl class="section warning"><dt>警告</dt><dd>戻り値(false)を無視すると、設定不正時にPWM停止/ゼロ化失敗のまま動く </dd></dl>
+
+</div>
+</div>
+<a id="aca9901fcd6f9757eebf9b5c1ce3d99d5" name="aca9901fcd6f9757eebf9b5c1ce3d99d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca9901fcd6f9757eebf9b5c1ce3d99d5">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::start </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>latchBeforeStart</em> = <code>false</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>設定を検証し、全チャンネルのPWMを開始する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">latchBeforeStart</td><td>出力が無効な状態でタイマ更新を発生させ、比較値を先に反映する。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>全チャンネルの開始に成功した場合true。</dd></dl>
+<p>実際に使用する最大比較値がタイマのCCR幅に収まることを確認する。 開始途中で失敗した場合は、開始済みチャンネルの停止を試みる。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_aca9901fcd6f9757eebf9b5c1ce3d99d5_cgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_aca9901fcd6f9757eebf9b5c1ce3d99d5_cgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_aca9901fcd6f9757eebf9b5c1ce3d99d5_cgraph" id="adc/de1/classPWM__Mgr_aca9901fcd6f9757eebf9b5c1ce3d99d5_cgraph">
+<area shape="rect" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="5,81,120,107"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="187,5,306,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#a35725d31f1c0420bbb38d4b0196975bf" title="指定チャンネルのCCRに比較値を書き込む。" alt="" coords="373,31,537,56"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="168,107,325,132"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#ae21d779a8b5ae53b2243c9a1f0b8d7cd" title="指定チャンネルのPWMを停止" alt="" coords="189,156,304,181"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae21d779a8b5ae53b2243c9a1f0b8d7cd" name="ae21d779a8b5ae53b2243c9a1f0b8d7cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae21d779a8b5ae53b2243c9a1f0b8d7cd">&#9670;&#160;</a></span>stop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::stop </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pin</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定チャンネルのPWMを停止 </p>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_ae21d779a8b5ae53b2243c9a1f0b8d7cd_icgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_ae21d779a8b5ae53b2243c9a1f0b8d7cd_icgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_ae21d779a8b5ae53b2243c9a1f0b8d7cd_icgraph" id="adc/de1/classPWM__Mgr_ae21d779a8b5ae53b2243c9a1f0b8d7cd_icgraph">
+<area shape="rect" title="指定チャンネルのPWMを停止" alt="" coords="188,31,303,56"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="15,5,130,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#abd504b026bbf3cb75a634c260bd82e2e" title="全PWMチャンネルを停止" alt="" coords="5,55,140,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abd504b026bbf3cb75a634c260bd82e2e" name="abd504b026bbf3cb75a634c260bd82e2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd504b026bbf3cb75a634c260bd82e2e">&#9670;&#160;</a></span>stop_all()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt;::stop_all </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>全PWMチャンネルを停止 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/de1/classPWM__Mgr_abd504b026bbf3cb75a634c260bd82e2e_cgraph.png" border="0" usemap="#adc/de1/classPWM__Mgr_abd504b026bbf3cb75a634c260bd82e2e_cgraph" alt=""/></div>
+<map name="adc/de1/classPWM__Mgr_abd504b026bbf3cb75a634c260bd82e2e_cgraph" id="adc/de1/classPWM__Mgr_abd504b026bbf3cb75a634c260bd82e2e_cgraph">
+<area shape="rect" title="全PWMチャンネルを停止" alt="" coords="5,5,140,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#ae21d779a8b5ae53b2243c9a1f0b8d7cd" title="指定チャンネルのPWMを停止" alt="" coords="188,5,303,31"/>
+</map>
+</div>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>modules/logic/<a class="el" href="../../d4/dc7/pwm_8hpp.html">pwm.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

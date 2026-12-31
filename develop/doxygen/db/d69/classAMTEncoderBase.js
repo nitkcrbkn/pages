@@ -10,7 +10,7 @@ var classAMTEncoderBase =
     [ "angle", "db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7", null ],
     [ "cancelIndexCorrection", "db/d69/classAMTEncoderBase.html#ab4d28bd6d3c2b7d271b98a842d3cfa07", null ],
     [ "correctionIsBlocked", "db/d69/classAMTEncoderBase.html#a4205ab6a6f06dad42e03c25bff3febd8", null ],
-    [ "countsPerRevolution", "db/d69/classAMTEncoderBase.html#ae14dfc3adf99244a727b055eb71a420b", null ],
+    [ "countsPerRevolution", "db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332", null ],
     [ "direction", "db/d69/classAMTEncoderBase.html#a7275e4644b586318587c2a876e9c3e21", null ],
     [ "handleIndex", "db/d69/classAMTEncoderBase.html#af6fc3eed2c5862cf14d963cf5ad3db4c", null ],
     [ "isIndexCorrectionPending", "db/d69/classAMTEncoderBase.html#ab979961943c1d6d0d295d600aeecbb70", null ],

@@ -145,7 +145,7 @@ Quick Start</h1>
 <div class="line"> </div>
 <div class="line">}  <span class="comment">// namespace proto_can</span></div>
 <div class="ttc" id="anamespaceproto__can_html"><div class="ttname"><a href="../../dc/d65/namespaceproto__can.html">proto_can</a></div><div class="ttdef"><b>Definition:</b> device_api.hpp:21</div></div>
-<div class="ttc" id="anamespaceproto__can_html_ad0abaf53719eff1c05379fec43e5c983"><div class="ttname"><a href="../../dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983">proto_can::DeviceType</a></div><div class="ttdeci">DeviceType</div><div class="ttdef"><b>Definition:</b> protocol_types.hpp:41</div></div>
+<div class="ttc" id="anamespaceproto__can_html_ad0abaf53719eff1c05379fec43e5c983"><div class="ttname"><a href="../../dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983">proto_can::DeviceType</a></div><div class="ttdeci">DeviceType</div><div class="ttdef"><b>Definition:</b> protocol_types.hpp:48</div></div>
 <div class="ttc" id="anamespaceproto__can_html_ad0abaf53719eff1c05379fec43e5c983a5e4c01f166d4563e75575db113664c8a"><div class="ttname"><a href="../../dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983a5e4c01f166d4563e75575db113664c8a">proto_can::DeviceType::MOTOR</a></div><div class="ttdeci">@ MOTOR</div></div>
 <div class="ttc" id="anamespaceproto__can_html_ad0abaf53719eff1c05379fec43e5c983a72700b6ac14b90435377dcbaeb77e908"><div class="ttname"><a href="../../dc/d65/namespaceproto__can.html#ad0abaf53719eff1c05379fec43e5c983a72700b6ac14b90435377dcbaeb77e908">proto_can::DeviceType::SENSOR</a></div><div class="ttdeci">@ SENSOR</div></div>
 </div><!-- fragment --><h1><a class="anchor" id="autotoc_md35"></a>
@@ -156,7 +156,7 @@ Quick Start</h1>
 <p >**API層**は、デバイス種類(DeviceType)とメッセージ種類(MessageType)の2つの情報からスキーマを特定します。DataとCommandはデバイスカタログを参照してコンパイル時に型を決定し、RequestやReplyなど他のメッセージ種類は全デバイス共通スキーマとしてハードコードされています。スキーマ型とメッセージオブジェクトをそのままMessenger層へ渡します。</p>
 <p >**Messenger層**は、受け取った型付きメッセージオブジェクトをProtocol Buffersでシリアライズし、rawバイトデータに変換してFrameLayer層へ渡します。受信時は逆に、FrameLayer層から受け取ったrawバイトデータを指定された型でデシリアライズします。<code>send&lt;T&gt;(MessageID, T data)</code>と<code>read&lt;T&gt;(MessageID, T&amp; data)</code>というテンプレート関数により、型安全性を保ちながらシリアライゼーションを完全にProtocol Buffersへ委譲しています。</p>
 <p >**FrameLayer層**は、rawバイトデータとCAN拡張IDから実際のCANフレームを構築します。送信時は最大フレームサイズ(8/64byte)に応じてデータを分割し、header-flagを設定してCanSystemへ渡します。受信時は複数フレームを同一メッセージIDでキャッシュし、size分のデータが揃ったら結合してMessenger層へ返します。フレーム欠損検出も担当し、新しいheaderフレームが来た際に前のメッセージが未完成なら破棄します。現在はフレーム未完は握りつぶしています。</p>
-<p >CAN拡張ID(29bit)に全てのルーティング情報を詰め込むことで、データ部分は純粋なProtocol Buffersのシリアライズデータのみになります。この分離により、シリアライズ/デシリアライズの詳細はProtocol Buffersに完全に委譲され、スキーマ変更への対応が容易です。フレーム分割も自動的に処理されるため、アプリケーションコードは最大1024byteまでのメッセージを単一の送受信として扱えます。</p>
+<p >CAN拡張ID(29bit)に全てのルーティング情報を詰め込むことで、データ部分は純粋なProtocol Buffersのシリアライズデータのみになります。この分離により、シリアライズ/デシリアライズの詳細はProtocol Buffersに完全に委譲され、スキーマ変更への対応が容易です。フレーム分割も自動的に処理されるため、アプリケーションコードは最大1023byteまでのメッセージを単一の送受信として扱えます。</p>
 <h2><a class="anchor" id="autotoc_md37"></a>
 フォルダ構造</h2>
 <div class="fragment"><div class="line">.</div>
@@ -210,7 +210,7 @@ Quick Start</h1>
 <p >CAN メッセージ受信時のコールバック呼び出しは以下の順序で実行されます：</p><ul>
 <li>CanSystem::FdCanManager::fdcanOnMsg</li>
 <li>proto_can::FrameLayer::read_cb</li>
-<li><a class="el" href="../../d8/dd9/classproto__can_1_1Messenger.html#afbd22ac1c12ea9dd10d93c8e3c37e8bb">proto_can::Messenger::frame_receive_cb</a></li>
+<li><a class="el" href="../../d8/dd9/classproto__can_1_1Messenger.html#a407291867568778cc115470ebb06d8f7" title="受信メッセージをキャッシュし、登録済みコールバックに渡す。">proto_can::Messenger::frame_receive_cb</a></li>
 <li>proto_can::API::多数、(reset,reply,invoke_cbs等)</li>
 </ul>
 <h1><a class="anchor" id="autotoc_md39"></a>
@@ -250,7 +250,7 @@ DeviceID定義</h3>
 <td class="markdownTableBodyNone"><b>flags</b>   </td><td class="markdownTableBodyNone">4bit   </td><td class="markdownTableBodyNone">6つ   </td><td class="markdownTableBodyNone">制御フラグ<br  />
 - bit0: header   </td><td class="markdownTableBodyNone">3bit    </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><b>size</b>   </td><td class="markdownTableBodyNone">10bit   </td><td class="markdownTableBodyNone">0-1024   </td><td class="markdownTableBodyNone">protobufメッセージ全体のバイト数   </td><td class="markdownTableBodyNone">-   </td></tr>
+<td class="markdownTableBodyNone"><b>size</b>   </td><td class="markdownTableBodyNone">10bit   </td><td class="markdownTableBodyNone">0-1023   </td><td class="markdownTableBodyNone">protobufメッセージ全体のバイト数   </td><td class="markdownTableBodyNone">-   </td></tr>
 </table>
 <h2><a class="anchor" id="autotoc_md44"></a>
 3. メッセージ種類</h2>
@@ -293,7 +293,7 @@ DeviceID定義</h3>
 <li>header-flag=0のフレームは継続データを示す</li>
 <li>メッセージIDが異なるフレームは独立したメッセージとして扱われる</li>
 </ul>
-<p >このフレーム分割より最大1024Byteまで送信可能になる。(sizeが10bitのため)</p>
+<p >このフレーム分割より最大1023Byteまで送信可能になる。(sizeが10bitのため)</p>
 <h3><a class="anchor" id="autotoc_md48"></a>
 欠損検出</h3>
 <p >同一メッセージIDで、受信データ量がsize未満の状態で新たにheader-flag=1のフレームを受信したとき、前のメッセージ欠損したことになる。 <br  />

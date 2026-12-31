@@ -1,0 +1,4 @@
+<map id="PWM_Mgr::sameChannel" name="PWM_Mgr::sameChannel">
+<area shape="rect" id="node1" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="225,5,393,31"/>
+<area shape="rect" id="node2" href="$d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954" title="制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。" alt="" coords="5,5,177,31"/>
+</map>

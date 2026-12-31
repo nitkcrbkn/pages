@@ -1,0 +1,10 @@
+<map id="AMTEncoderExti::to_str" name="AMTEncoderExti::to_str">
+<area shape="rect" id="node1" title=" " alt="" coords="5,134,163,159"/>
+<area shape="rect" id="node2" href="$db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="223,77,387,102"/>
+<area shape="rect" id="node5" href="$db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="704,133,883,173"/>
+<area shape="rect" id="node8" href="$db/d69/classAMTEncoderBase.html#af0976e5639b34434d80ba396dd34151b" title="有効なX相で位置を確定済みか返す。" alt="" coords="211,185,399,210"/>
+<area shape="rect" id="node3" href="$db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="697,5,889,45"/>
+<area shape="rect" id="node4" href="$db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="447,77,649,102"/>
+<area shape="rect" id="node7" href="$db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="704,69,883,109"/>
+<area shape="rect" id="node6" href="$db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="937,141,1148,166"/>
+</map>

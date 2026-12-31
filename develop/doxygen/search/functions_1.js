@@ -10,6 +10,6 @@ var searchData=
   ['angle_7',['angle',['../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7',1,'AMTEncoderBase']]],
   ['angledeg_8',['angleDeg',['../d2/d69/classAS5600.html#a07d55936efe6a4adf244febdec98c9de',1,'AS5600']]],
   ['anglerad_9',['angleRad',['../d2/d69/classAS5600.html#a035f91f222546f397c87eea570103a7b',1,'AS5600']]],
-  ['apply_10',['apply',['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply(uint32_t bitmap)'],['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply(uint32_t bitmap)']]],
+  ['apply_10',['apply',['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply()'],['../dc/de1/classPWM__Mgr.html#a0372a517faf658e76f708e9ac84396da',1,'PWM_Mgr::apply()'],['../d6/d4e/classGPIO__Mgr.html#a6a665bae20e3b10841f08659b1cc315b',1,'GPIO_Mgr::apply()']]],
   ['as5600_11',['AS5600',['../d2/d69/classAS5600.html#ae1b025654f8720f496ecd1aa4b1cbbc1',1,'AS5600']]]
 ];

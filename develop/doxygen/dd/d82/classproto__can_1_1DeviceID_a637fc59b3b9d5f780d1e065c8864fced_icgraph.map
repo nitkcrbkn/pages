@@ -1,0 +1,7 @@
+<map id="proto_can::DeviceID::setNumber" name="proto_can::DeviceID::setNumber">
+<area shape="rect" id="node1" title="デバイスの番号を決定する。" alt="" coords="483,63,621,103"/>
+<area shape="rect" id="node2" href="$dd/d82/classproto__can_1_1DeviceID.html#af42117401bf67dbff87fe8b715dde4f3" title="デバイスIDを種類と番号で構成。" alt="" coords="270,5,409,45"/>
+<area shape="rect" id="node3" href="$d3/dc7/classNode_1_1md__slave.html#a66fbcd440279234aa15ad06309d88281" title="デバイス番号を設定する。" alt="" coords="261,70,417,95"/>
+<area shape="rect" id="node4" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a62dfbee59be5fd849c13f14ee83b00f0" title="DIPスイッチを読み直してデバイスIDを更新する" alt="" coords="244,120,435,160"/>
+<area shape="rect" id="node5" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a3d0c269cb62f65a1ba90a967d0142161" title=" " alt="" coords="5,120,196,160"/>
+</map>

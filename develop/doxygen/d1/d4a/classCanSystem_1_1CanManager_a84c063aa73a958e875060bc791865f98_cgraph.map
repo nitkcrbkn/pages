@@ -1,10 +1,13 @@
 <map id="CanSystem::CanManager::newStatePrint" name="CanSystem::CanManager::newStatePrint">
-<area shape="rect" id="node1" title="状態表示を更新する" alt="" coords="5,37,173,77"/>
-<area shape="rect" id="node2" href="$d9/d7c/classCanSystem_1_1CanErrorTracker.html#a6ba238e148d013c9b8b68badb2915c82" title=" " alt="" coords="221,5,411,45"/>
-<area shape="rect" id="node3" href="$d9/d7c/classCanSystem_1_1CanErrorTracker.html#af77f922989c606967f141348e4a0faf6" title=" " alt="" coords="221,69,411,109"/>
-<area shape="rect" id="node4" href="$d7/db6/structCanSystem_1_1CANStatus.html#a6302c8a8d667fb3295b5f976543668c4" title=" " alt="" coords="459,69,620,109"/>
-<area shape="rect" id="node5" href="$d7/db6/structCanSystem_1_1CANStatus.html#ac01b6952f6ddfb80f71d50dbf2cae40f" title=" " alt="" coords="675,5,836,45"/>
-<area shape="rect" id="node6" href="$d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#a44ce40a29e398ed7476c0cf667c8912f" title=" " alt="" coords="668,69,843,109"/>
-<area shape="rect" id="node7" href="$d7/db6/structCanSystem_1_1CANStatus.html#aac1fd74b4e58796d385dc72ce593ab4b" title=" " alt="" coords="675,133,836,173"/>
-<area shape="rect" id="node8" href="$df/d6b/structCanSystem_1_1ErrorCounters.html#a72b1b35ebb67efebaf9582756d441d08" title=" " alt="" coords="891,133,1065,173"/>
+<area shape="rect" id="node1" title="状態表示を更新する" alt="" coords="5,97,173,137"/>
+<area shape="rect" id="node2" href="$d9/d7c/classCanSystem_1_1CanErrorTracker.html#ae443ebaa8a3c205781a9f826f9834f43" title=" " alt="" coords="221,33,411,73"/>
+<area shape="rect" id="node10" href="$d9/d7c/classCanSystem_1_1CanErrorTracker.html#a6ba238e148d013c9b8b68badb2915c82" title=" " alt="" coords="221,97,411,137"/>
+<area shape="rect" id="node11" href="$d9/d7c/classCanSystem_1_1CanErrorTracker.html#af77f922989c606967f141348e4a0faf6" title=" " alt="" coords="221,161,411,201"/>
+<area shape="rect" id="node3" href="$d7/db6/structCanSystem_1_1CANStatus.html#a8540657749c09357e60faa34f5e5c52f" title=" " alt="" coords="459,5,620,45"/>
+<area shape="rect" id="node5" href="$d7/db6/structCanSystem_1_1CANStatus.html#a6302c8a8d667fb3295b5f976543668c4" title=" " alt="" coords="459,127,620,167"/>
+<area shape="rect" id="node9" href="$d2/dc4/namespaceCanSystem.html#a717f07a6582dbbbdd0dfed404e4f054a" title=" " alt="" coords="467,70,612,95"/>
+<area shape="rect" id="node4" href="$df/d6b/structCanSystem_1_1ErrorCounters.html#a72b1b35ebb67efebaf9582756d441d08" title=" " alt="" coords="891,99,1065,139"/>
+<area shape="rect" id="node6" href="$d7/db6/structCanSystem_1_1CANStatus.html#ac01b6952f6ddfb80f71d50dbf2cae40f" title=" " alt="" coords="675,63,836,103"/>
+<area shape="rect" id="node7" href="$d0/d5e/structCanSystem_1_1SoftwareErrorFlags.html#a44ce40a29e398ed7476c0cf667c8912f" title=" " alt="" coords="668,127,843,167"/>
+<area shape="rect" id="node8" href="$d7/db6/structCanSystem_1_1CANStatus.html#aac1fd74b4e58796d385dc72ce593ab4b" title=" " alt="" coords="675,191,836,231"/>
 </map>

@@ -16,7 +16,7 @@ var searchData=
   ['print_13',['print',['../d6/d4e/classGPIO__Mgr.html#afcb2f26704071085754db9489a4d90c1',1,'GPIO_Mgr::print() const'],['../d6/d4e/classGPIO__Mgr.html#afcb2f26704071085754db9489a4d90c1',1,'GPIO_Mgr::print() const'],['../da/de0/classPS5_1_1DualSenseMonitor.html#a368b05d50b8085c8bb5807d53443e776',1,'PS5::DualSenseMonitor::print()']]],
   ['print_5fcache_14',['print_cache',['../d8/dd9/classproto__can_1_1Messenger.html#a19183173ecbdb5bfb9556602aa2fef47',1,'proto_can::Messenger']]],
   ['print_5fhistory_15',['print_history',['../d9/d76/classCanSystem_1_1MockCanProfile.html#a053624d059da405b53696553494556e0',1,'CanSystem::MockCanProfile']]],
-  ['print_5fstate_16',['print_state',['../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5',1,'AMTEncoderExti::print_state()'],['../dd/d48/classsolenoid__ctrl_1_1SolenoidMaster.html#aa95e930a0df79ae14e39ed7d68224ec6',1,'solenoid_ctrl::SolenoidMaster::print_state()']]],
+  ['print_5fstate_16',['print_state',['../dd/d48/classsolenoid__ctrl_1_1SolenoidMaster.html#aa95e930a0df79ae14e39ed7d68224ec6',1,'solenoid_ctrl::SolenoidMaster::print_state()'],['../df/d9b/classAMTEncoderExti.html#a821a846903de62f562c2d8331ac6c6d5',1,'AMTEncoderExti::print_state()']]],
   ['printbutton_17',['printButton',['../da/de0/classPS5_1_1DualSenseMonitor.html#a71395cfe1420c25630f7e2b02c93b13f',1,'PS5::DualSenseMonitor']]],
   ['printf_18',['printf',['../dd/d1a/classUartManager.html#a9b04fc7dc8fd05fa11985ea28571f2b1',1,'UartManager']]],
   ['printhex_19',['printHex',['../d2/d4a/structCanSystem_1_1CANMessage.html#acbeac53465dce1d757def3f131ef6c3c',1,'CanSystem::CANMessage::printHex()'],['../df/d58/structproto__can_1_1RawMessage.html#abcd6b708fe175025714bd388aa697102',1,'proto_can::RawMessage::printHex()']]],
@@ -24,6 +24,7 @@ var searchData=
   ['process_21',['process',['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#aafd4c5bfcf885af20fc2d9de48c0495f',1,'IM920sL::BaseIM920sL']]],
   ['processpending_22',['processPending',['../d7/dd8/classIM920sL_1_1BaseIM920sL.html#abec594a344e1a70e1f1e3717da599c1b',1,'IM920sL::BaseIM920sL']]],
   ['protocolheader_23',['ProtocolHeader',['../df/db1/classproto__can_1_1ProtocolHeader.html#a1a71ff4f819f26f30c12f9d82efb7208',1,'proto_can::ProtocolHeader::ProtocolHeader()'],['../df/db1/classproto__can_1_1ProtocolHeader.html#a8f6a018a208a63a2bef250c705c016f1',1,'proto_can::ProtocolHeader::ProtocolHeader(uint8_t version, DeviceType deviceType, uint8_t deviceNumber, MessageType messageType, uint8_t flags, uint16_t size)']]],
-  ['pwm_24',['pwm',['../d6/d4e/classGPIO__Mgr.html#ad0b6295086faf11c826f718c076bc64b',1,'GPIO_Mgr::pwm(int duty_width, int period, int duration_ms, uint8_t index=0)'],['../d6/d4e/classGPIO__Mgr.html#ad0b6295086faf11c826f718c076bc64b',1,'GPIO_Mgr::pwm(int duty_width, int period, int duration_ms, uint8_t index=0)']]],
-  ['pwm_5fdebug_5finfo_25',['PWM_Debug_Info',['../d5/db3/classTimerMgr.html#a5d8972a089fd6741ce6dcc4990cce266',1,'TimerMgr::PWM_Debug_Info(void)'],['../d5/db3/classTimerMgr.html#a5d8972a089fd6741ce6dcc4990cce266',1,'TimerMgr::PWM_Debug_Info(void)']]]
+  ['pwm_24',['pwm',['../d6/d4e/classGPIO__Mgr.html#ad0b6295086faf11c826f718c076bc64b',1,'GPIO_Mgr::pwm()'],['../d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041',1,'Node::md_slave::pwm()'],['../d6/d4e/classGPIO__Mgr.html#ad0b6295086faf11c826f718c076bc64b',1,'GPIO_Mgr::pwm()']]],
+  ['pwm_5fdebug_5finfo_25',['PWM_Debug_Info',['../d5/db3/classTimerMgr.html#a5d8972a089fd6741ce6dcc4990cce266',1,'TimerMgr::PWM_Debug_Info(void)'],['../d5/db3/classTimerMgr.html#a5d8972a089fd6741ce6dcc4990cce266',1,'TimerMgr::PWM_Debug_Info(void)']]],
+  ['pwm_5fmgr_26',['PWM_Mgr',['../dc/de1/classPWM__Mgr.html#ad0dba6c808ec41c2a461e8df17a7d430',1,'PWM_Mgr']]]
 ];

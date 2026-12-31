@@ -1,6 +1,9 @@
 <map id="proto_can::DeviceID::getNumber" name="proto_can::DeviceID::getNumber">
-<area shape="rect" id="node1" title=" " alt="" coords="483,37,621,77"/>
-<area shape="rect" id="node2" href="$d9/d34/classproto__can_1_1MessageID.html#ace01390d4e5bd244852f0e9a9fcdcf96" title=" " alt="" coords="264,5,415,45"/>
-<area shape="rect" id="node3" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a62dfbee59be5fd849c13f14ee83b00f0" title="DIPスイッチを読み直してデバイスIDを更新する" alt="" coords="244,69,435,109"/>
-<area shape="rect" id="node4" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a3d0c269cb62f65a1ba90a967d0142161" title=" " alt="" coords="5,69,196,109"/>
+<area shape="rect" id="node1" title=" " alt="" coords="483,127,621,167"/>
+<area shape="rect" id="node2" href="$d3/d94/classNode_1_1md__master.html#a3b2e103c63f09e2357b0793605413917" title="保存済みの指令・送受信状態・AMT状態を1行に表示する。" alt="" coords="254,5,425,45"/>
+<area shape="rect" id="node3" href="$d9/d34/classproto__can_1_1MessageID.html#ace01390d4e5bd244852f0e9a9fcdcf96" title=" " alt="" coords="264,69,415,109"/>
+<area shape="rect" id="node4" href="$d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="249,134,430,159"/>
+<area shape="rect" id="node5" href="$d3/dc7/classNode_1_1md__slave.html#afb368cb9fe3132b6bfe4deca411e192d" title="mainから呼び、次の有効な指令で駆動できるようにする。" alt="" coords="266,183,413,209"/>
+<area shape="rect" id="node6" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a62dfbee59be5fd849c13f14ee83b00f0" title="DIPスイッチを読み直してデバイスIDを更新する" alt="" coords="244,233,435,273"/>
+<area shape="rect" id="node7" href="$dd/d8e/classsolenoid__ctrl_1_1SolenoidDevice.html#a3d0c269cb62f65a1ba90a967d0142161" title=" " alt="" coords="5,233,196,273"/>
 </map>

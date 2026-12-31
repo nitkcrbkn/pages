@@ -1,0 +1,6 @@
+<map id="PWM_Mgr::same_timer" name="PWM_Mgr::same_timer">
+<area shape="rect" id="node1" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="441,31,599,56"/>
+<area shape="rect" id="node2" href="$d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954" title="制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。" alt="" coords="5,5,177,31"/>
+<area shape="rect" id="node3" href="$dc/de1/classPWM__Mgr.html#abafbbf5e389afad58e00487d31517cce" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="225,31,393,56"/>
+<area shape="rect" id="node4" href="$dc/de1/classPWM__Mgr.html#aca9901fcd6f9757eebf9b5c1ce3d99d5" title="設定を検証し、全チャンネルのPWMを開始する。" alt="" coords="252,80,367,105"/>
+</map>

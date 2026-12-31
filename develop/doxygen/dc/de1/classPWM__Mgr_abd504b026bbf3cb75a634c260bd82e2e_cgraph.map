@@ -1,0 +1,4 @@
+<map id="PWM_Mgr::stop_all" name="PWM_Mgr::stop_all">
+<area shape="rect" id="node1" title="全PWMチャンネルを停止" alt="" coords="5,5,140,31"/>
+<area shape="rect" id="node2" href="$dc/de1/classPWM__Mgr.html#ae21d779a8b5ae53b2243c9a1f0b8d7cd" title="指定チャンネルのPWMを停止" alt="" coords="188,5,303,31"/>
+</map>

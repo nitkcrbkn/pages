@@ -1,6 +1,8 @@
 <map id="constrain" name="constrain">
-<area shape="rect" id="node1" title=" " alt="" coords="223,55,297,80"/>
-<area shape="rect" id="node2" href="$dc/d22/classstdr_1_1PID.html#a44884cd03a2a9a68e58d5cef61e35854" title=" " alt="" coords="42,5,138,31"/>
-<area shape="rect" id="node3" href="$d4/d2e/classDJI_1_1ESC.html#a40d5586fcd956a45de51dfe6a88dd556" title="指定したモーター番号のモーターに速度を設定する。" alt="" coords="20,55,160,80"/>
-<area shape="rect" id="node4" href="$d4/d2e/classDJI_1_1ESC.html#af8743d810f2c99d3a937a0a4225514d4" title="電流のソフト上下限(mA)を設定。setCurrent()のクランプに使用。" alt="" coords="5,104,175,129"/>
+<area shape="rect" id="node1" title=" " alt="" coords="240,104,315,129"/>
+<area shape="rect" id="node2" href="$d3/d94/classNode_1_1md__master.html#ac058ef87b6c84bb97c3017f0a4afc8c1" title="PWM指令を送信する。有限値は&#45;100〜100に制限する。" alt="" coords="5,5,192,31"/>
+<area shape="rect" id="node3" href="$d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041" title="PWM指令を制限範囲内に収め、受信時刻とともに保存する。" alt="" coords="24,55,173,80"/>
+<area shape="rect" id="node4" href="$dc/d22/classstdr_1_1PID.html#a44884cd03a2a9a68e58d5cef61e35854" title=" " alt="" coords="51,104,147,129"/>
+<area shape="rect" id="node5" href="$d4/d2e/classDJI_1_1ESC.html#a40d5586fcd956a45de51dfe6a88dd556" title="指定したモーター番号のモーターに速度を設定する。" alt="" coords="29,153,169,179"/>
+<area shape="rect" id="node6" href="$d4/d2e/classDJI_1_1ESC.html#af8743d810f2c99d3a937a0a4225514d4" title="電流のソフト上下限(mA)を設定。setCurrent()のクランプに使用。" alt="" coords="14,203,183,228"/>
 </map>

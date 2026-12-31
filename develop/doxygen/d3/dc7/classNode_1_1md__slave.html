@@ -1,0 +1,704 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.5"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>STM32System: Node::md_slave&lt; PWM_COUNT &gt; クラステンプレート</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../resize.js"></script>
+<script type="text/javascript" src="../../navtreedata.js"></script>
+<script type="text/javascript" src="../../navtree.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+<link href="../../doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">STM32System
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.5 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "../../search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('../../',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('d3/dc7/classNode_1_1md__slave.html','../../'); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="#pub-static-attribs">静的公開変数類</a> &#124;
+<a href="../../dd/de0/classNode_1_1md__slave-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">Node::md_slave&lt; PWM_COUNT &gt; クラステンプレート</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>MD側。ROHMはPWM+DIR、DCMDは正逆2チャンネルのPWMを使う。  
+ <a href="../../d3/dc7/classNode_1_1md__slave.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;md_slave.hpp&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a07bd43fad9dd62e79fc047570b79e095"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a07bd43fad9dd62e79fc047570b79e095">md_slave</a> (<a class="el" href="../../d8/dd9/classproto__can_1_1Messenger.html">proto_can::Messenger</a> &amp;messenger, <a class="el" href="../../df/d9b/classAMTEncoderExti.html">AMTEncoderExti</a> &amp;amt, <a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt; &amp;<a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041">pwm</a>, <a class="el" href="../../d6/d4e/classGPIO__Mgr.html">GPIO_Mgr</a>&lt; 3 &gt; &amp;gpio)</td></tr>
+<tr class="memdesc:a07bd43fad9dd62e79fc047570b79e095"><td class="mdescLeft">&#160;</td><td class="mdescRight">共通の機器を登録する。駆動方式と制御GPIOは初期化関数で指定する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a07bd43fad9dd62e79fc047570b79e095">[詳解]</a><br /></td></tr>
+<tr class="separator:a07bd43fad9dd62e79fc047570b79e095"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeabc33f6db808278605440cc19966cd6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#aeabc33f6db808278605440cc19966cd6">md_slave</a> (const <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a> &amp;)=delete</td></tr>
+<tr class="separator:aeabc33f6db808278605440cc19966cd6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e011e28f9f12075c7e3830828a51181"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a1e011e28f9f12075c7e3830828a51181">operator=</a> (const <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a> &amp;)=delete</td></tr>
+<tr class="separator:a1e011e28f9f12075c7e3830828a51181"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c34a9888af252bbe581314506c71f30"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a5c34a9888af252bbe581314506c71f30">initRohm</a> (const <a class="el" href="../../d6/d4e/classGPIO__Mgr.html">GPIO_Mgr</a>&lt; 2 &gt; &amp;control)</td></tr>
+<tr class="memdesc:a5c34a9888af252bbe581314506c71f30"><td class="mdescLeft">&#160;</td><td class="mdescRight">ROHMとして初期化する。制御GPIOの設定をコピーし、ENはLowにする。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a5c34a9888af252bbe581314506c71f30">[詳解]</a><br /></td></tr>
+<tr class="separator:a5c34a9888af252bbe581314506c71f30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e13a4a59f0dc0af99db1a2e197a8954"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954">initDcmd</a> ()</td></tr>
+<tr class="memdesc:a1e13a4a59f0dc0af99db1a2e197a8954"><td class="mdescLeft">&#160;</td><td class="mdescRight">制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a1e13a4a59f0dc0af99db1a2e197a8954">[詳解]</a><br /></td></tr>
+<tr class="separator:a1e13a4a59f0dc0af99db1a2e197a8954"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb368cb9fe3132b6bfe4deca411e192d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#afb368cb9fe3132b6bfe4deca411e192d">start</a> ()</td></tr>
+<tr class="memdesc:afb368cb9fe3132b6bfe4deca411e192d"><td class="mdescLeft">&#160;</td><td class="mdescRight">mainから呼び、次の有効な指令で駆動できるようにする。  <a href="../../d3/dc7/classNode_1_1md__slave.html#afb368cb9fe3132b6bfe4deca411e192d">[詳解]</a><br /></td></tr>
+<tr class="separator:afb368cb9fe3132b6bfe4deca411e192d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4572b3b59b4c88a41d3a1e9aa9b5e5c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a4572b3b59b4c88a41d3a1e9aa9b5e5c6">stop</a> ()</td></tr>
+<tr class="memdesc:a4572b3b59b4c88a41d3a1e9aa9b5e5c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">mainから呼び、出力をゼロにして次のstart()まで指令を破棄する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a4572b3b59b4c88a41d3a1e9aa9b5e5c6">[詳解]</a><br /></td></tr>
+<tr class="separator:a4572b3b59b4c88a41d3a1e9aa9b5e5c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9b51c8e09929017681a9c04accfe041"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041">pwm</a> (float percent)</td></tr>
+<tr class="memdesc:ad9b51c8e09929017681a9c04accfe041"><td class="mdescLeft">&#160;</td><td class="mdescRight">PWM指令を制限範囲内に収め、受信時刻とともに保存する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#ad9b51c8e09929017681a9c04accfe041">[詳解]</a><br /></td></tr>
+<tr class="separator:ad9b51c8e09929017681a9c04accfe041"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae99096c3fd6770f61fb07e87178aac5c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#ae99096c3fd6770f61fb07e87178aac5c">get_last_order</a> () const</td></tr>
+<tr class="memdesc:ae99096c3fd6770f61fb07e87178aac5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">mainから最後に反映した符号付きPWM指令値[%]を取得する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#ae99096c3fd6770f61fb07e87178aac5c">[詳解]</a><br /></td></tr>
+<tr class="separator:ae99096c3fd6770f61fb07e87178aac5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66fbcd440279234aa15ad06309d88281"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a66fbcd440279234aa15ad06309d88281">set_id</a> (uint32_t id=0)</td></tr>
+<tr class="memdesc:a66fbcd440279234aa15ad06309d88281"><td class="mdescLeft">&#160;</td><td class="mdescRight">デバイス番号を設定する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a66fbcd440279234aa15ad06309d88281">[詳解]</a><br /></td></tr>
+<tr class="separator:a66fbcd440279234aa15ad06309d88281"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2194c4fcdcffefb69c897ead422040d3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a2194c4fcdcffefb69c897ead422040d3">update</a> ()</td></tr>
+<tr class="memdesc:a2194c4fcdcffefb69c897ead422040d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">mainループで指令を反映し、途絶時はPWMとENを停止する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a2194c4fcdcffefb69c897ead422040d3">[詳解]</a><br /></td></tr>
+<tr class="separator:a2194c4fcdcffefb69c897ead422040d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48491879cab675104d4c98686f94f717"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717">send_data</a> (uint32_t interval=10)</td></tr>
+<tr class="memdesc:a48491879cab675104d4c98686f94f717"><td class="mdescLeft">&#160;</td><td class="mdescRight">指定間隔を経過していれば、現在のAMT状態を送信する。  <a href="../../d3/dc7/classNode_1_1md__slave.html#a48491879cab675104d4c98686f94f717">[詳解]</a><br /></td></tr>
+<tr class="separator:a48491879cab675104d4c98686f94f717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:adf617965b25813c72daf4e9f24ce3370"><td class="memItemLeft" align="right" valign="top">static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#adf617965b25813c72daf4e9f24ce3370">COMMAND_TIMEOUT_MS</a></td></tr>
+<tr class="memdesc:adf617965b25813c72daf4e9f24ce3370"><td class="mdescLeft">&#160;</td><td class="mdescRight">COMMAND途絶を検知するフェイルセーフのタイムアウト[ms]。  <a href="../../d3/dc7/classNode_1_1md__slave.html#adf617965b25813c72daf4e9f24ce3370">[詳解]</a><br /></td></tr>
+<tr class="separator:adf617965b25813c72daf4e9f24ce3370"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;size_t PWM_COUNT = 1&gt;<br />
+class Node::md_slave&lt; PWM_COUNT &gt;</div><p >MD側。ROHMはPWM+DIR、DCMDは正逆2チャンネルのPWMを使う。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">PWM_COUNT</td><td>PWMチャンネル数。DCMDでは2以上が必要。</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>ROHMはPWMの絶対値とDIRで駆動し、ENで停止する。DCMDは指令の 符号で正逆のPWMチャンネルを選び、停止時は両方をゼロにする。 </p><dl class="section note"><dt>覚え書き</dt><dd>初期化後にmainからstart()を呼び、メインループでupdate()を定期実行する。 </dd></dl>
+</div><h2 class="groupheader">構築子と解体子</h2>
+<a id="a07bd43fad9dd62e79fc047570b79e095" name="a07bd43fad9dd62e79fc047570b79e095"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07bd43fad9dd62e79fc047570b79e095">&#9670;&#160;</a></span>md_slave() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::md_slave </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d8/dd9/classproto__can_1_1Messenger.html">proto_can::Messenger</a> &amp;&#160;</td>
+          <td class="paramname"><em>messenger</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../df/d9b/classAMTEncoderExti.html">AMTEncoderExti</a> &amp;&#160;</td>
+          <td class="paramname"><em>amt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/de1/classPWM__Mgr.html">PWM_Mgr</a>&lt; PWM_COUNT &gt; &amp;&#160;</td>
+          <td class="paramname"><em>pwm</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d4e/classGPIO__Mgr.html">GPIO_Mgr</a>&lt; 3 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>gpio</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>共通の機器を登録する。駆動方式と制御GPIOは初期化関数で指定する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">messenger</td><td>送受信に使用するメッセンジャー。 </td></tr>
+    <tr><td class="paramname">amt</td><td>状態送信に使用するAMTエンコーダー。 </td></tr>
+    <tr><td class="paramname">pwm</td><td>ROHMでは1チャンネル、DCMDでは正逆2チャンネルのPWM。 </td></tr>
+    <tr><td class="paramname">gpio</td><td>デバイス番号を読み取るDIPスイッチのGPIO。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aeabc33f6db808278605440cc19966cd6" name="aeabc33f6db808278605440cc19966cd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeabc33f6db808278605440cc19966cd6">&#9670;&#160;</a></span>md_slave() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::md_slave </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a>&lt; PWM_COUNT &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="ae99096c3fd6770f61fb07e87178aac5c" name="ae99096c3fd6770f61fb07e87178aac5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae99096c3fd6770f61fb07e87178aac5c">&#9670;&#160;</a></span>get_last_order()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::get_last_order </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>mainから最後に反映した符号付きPWM指令値[%]を取得する。 </p>
+
+</div>
+</div>
+<a id="a1e13a4a59f0dc0af99db1a2e197a8954" name="a1e13a4a59f0dc0af99db1a2e197a8954"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e13a4a59f0dc0af99db1a2e197a8954">&#9670;&#160;</a></span>initDcmd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::initDcmd </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>成功時true。チャンネル設定が不正か初期化失敗時はfalse。 </dd></dl>
+<dl class="section pre"><dt>事前条件</dt><dd>正逆のPWMには別チャンネルを使う。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>別タイマの反転制御では各PWMタイマの更新フラグを使用する。 AMT初期化に失敗しても継続する。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_a1e13a4a59f0dc0af99db1a2e197a8954_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_a1e13a4a59f0dc0af99db1a2e197a8954_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_a1e13a4a59f0dc0af99db1a2e197a8954_cgraph" id="ad3/dc7/classNode_1_1md__slave_a1e13a4a59f0dc0af99db1a2e197a8954_cgraph">
+<area shape="rect" title="制御ピンを持たないDCMDとして初期化する。PWMはゼロで開始する。" alt="" coords="5,5,177,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#acb52f840a0af5c6b22c00fe934f88296" title="2つのPWM出力が使用するタイマの周辺回路を比較する。" alt="" coords="441,5,599,31"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#abafbbf5e389afad58e00487d31517cce" title="2つの設定が同じ物理PWM出力を指すか判定する。" alt="" coords="225,31,393,56"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a5c34a9888af252bbe581314506c71f30" name="a5c34a9888af252bbe581314506c71f30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c34a9888af252bbe581314506c71f30">&#9670;&#160;</a></span>initRohm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::initRohm </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d4e/classGPIO__Mgr.html">GPIO_Mgr</a>&lt; 2 &gt; &amp;&#160;</td>
+          <td class="paramname"><em>control</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ROHMとして初期化する。制御GPIOの設定をコピーし、ENはLowにする。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">control</td><td>0番がDIR、1番がENのGPIO。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>成功時true。DCMDとして初期化済みの場合はfalse。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>AMT初期化に失敗しても継続する。初期化後の制御GPIO変更は行わない。 </dd></dl>
+
+</div>
+</div>
+<a id="a1e011e28f9f12075c7e3830828a51181" name="a1e011e28f9f12075c7e3830828a51181"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e011e28f9f12075c7e3830828a51181">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a> &amp; <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a>&lt; PWM_COUNT &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad9b51c8e09929017681a9c04accfe041" name="ad9b51c8e09929017681a9c04accfe041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9b51c8e09929017681a9c04accfe041">&#9670;&#160;</a></span>pwm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::pwm </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>percent</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>PWM指令を制限範囲内に収め、受信時刻とともに保存する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">percent</td><td>正逆の符号を含むPWM指令値[%]。範囲は-100〜100。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>覚え書き</dt><dd>停止中や非有限値の指令は無視する。出力反映はupdate()が行う。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_ad9b51c8e09929017681a9c04accfe041_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_ad9b51c8e09929017681a9c04accfe041_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_ad9b51c8e09929017681a9c04accfe041_cgraph" id="ad3/dc7/classNode_1_1md__slave_ad9b51c8e09929017681a9c04accfe041_cgraph">
+<area shape="rect" title="PWM指令を制限範囲内に収め、受信時刻とともに保存する。" alt="" coords="5,31,155,56"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#af51f77ee2a344560d736adf48c3a0c55" title=" " alt="" coords="203,5,277,31"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="214,55,266,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a48491879cab675104d4c98686f94f717" name="a48491879cab675104d4c98686f94f717"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48491879cab675104d4c98686f94f717">&#9670;&#160;</a></span>send_data()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::send_data </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>interval</em> = <code>10</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>指定間隔を経過していれば、現在のAMT状態を送信する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">interval</td><td>前回の送信成功からの最小間隔[ms]。0の場合は間隔を設けない。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>送信処理が成功した場合true。未初期化や間隔未経過の場合はfalse。 </dd></dl>
+<dl class="section note"><dt>覚え書き</dt><dd>AMT初期化の成否によらず送信を試み、成功時のみ送信時刻を更新する。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_a48491879cab675104d4c98686f94f717_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_a48491879cab675104d4c98686f94f717_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_a48491879cab675104d4c98686f94f717_cgraph" id="ad3/dc7/classNode_1_1md__slave_a48491879cab675104d4c98686f94f717_cgraph">
+<area shape="rect" title="指定間隔を経過していれば、現在のAMT状態を送信する。" alt="" coords="5,198,187,223"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#adfc765f8d461644c810cac685298d1d7" title="Position Count基準の角度を返す。" alt="" coords="247,47,411,73"/>
+<area shape="rect" href="../../dd/d82/classproto__can_1_1DeviceID.html#ac6d236665a12f504dfab33faffb126b6" title=" " alt="" coords="259,97,398,137"/>
+<area shape="rect" href="../../df/d9b/classAMTEncoderExti.html#abc1c6685e4661057012b8b412bec6c64" title=" " alt="" coords="237,161,420,201"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#af0976e5639b34434d80ba396dd34151b" title="有効なX相で位置を確定済みか返す。" alt="" coords="235,226,423,251"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="303,275,355,301"/>
+<area shape="rect" href="../../d2/deb/classproto__can_1_1Device.html#aea37529ec65085915e3c62c0a4f0652e" title="自デバイスの状態データを送信する" alt="" coords="263,325,394,365"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a648bc85b7ae3cd02bce643e331286332" title="Quadrature x4後の1回転当たりカウントを返す。" alt="" coords="721,5,913,45"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a654571a2feca11fd0162001a7d1ba4d0" title="Position Countを1回転内のphaseへ変換して返す。" alt="" coords="471,74,673,99"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#ab5e8195146be5110c3d0eeeda1735776" title="補正後のPosition Countを原子的に返す。" alt="" coords="728,69,907,109"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6c2fbb99f62ed34cd6676350ad25349d" title=" " alt="" coords="728,133,907,173"/>
+<area shape="rect" href="../../db/d69/classAMTEncoderBase.html#a6a1523d65ca792eaaf9eb32ea02824c4" title=" " alt="" coords="961,77,1172,102"/>
+<area shape="rect" href="../../d8/dd9/classproto__can_1_1Messenger.html#a73496e6553cc62d298c07b963cad55db" title=" " alt="" coords="497,325,647,365"/>
+<area shape="rect" href="../../d9/d34/classproto__can_1_1MessageID.html#a4799569f7bee21b100e0e7e2804ee1e4" title=" " alt="" coords="742,261,893,301"/>
+<area shape="rect" href="../../d6/d2e/classproto__can_1_1FrameLayer.html#ae6b7acaba683fa57ad448b3cbe2c1b10" title=" " alt="" coords="740,325,895,365"/>
+<area shape="rect" href="../../d9/d34/classproto__can_1_1MessageID.html#a5e9e515a937a9a4bbe18fff4b18b32ab" title=" " alt="" coords="742,417,893,457"/>
+<area shape="rect" href="../../d6/dca/classCanSystem_1_1ICanController.html#a7cce95936f3abb54916401062daa9103" title="send()で使用可能なデータサイズ一覧を取得する" alt="" coords="978,197,1155,237"/>
+<area shape="rect" href="../../d6/dca/classCanSystem_1_1ICanController.html#a8ea0009f60e51e971a3f3a1b70762343" title="送信する" alt="" coords="978,261,1155,301"/>
+<area shape="rect" href="../../df/db1/classproto__can_1_1ProtocolHeader.html#ad9369f977263ee8e6eb14e5c118821ab" title=" " alt="" coords="979,325,1154,365"/>
+<area shape="rect" href="../../df/db1/classproto__can_1_1ProtocolHeader.html#ac890ac50b7d8dda0d82af01a3ec629e4" title=" " alt="" coords="979,389,1154,429"/>
+<area shape="rect" href="../../df/db1/classproto__can_1_1ProtocolHeader.html#aecc7e5a9c66d59abae7e425614d42d96" title=" " alt="" coords="1220,293,1395,333"/>
+<area shape="rect" href="../../df/db1/classproto__can_1_1ProtocolHeader.html#a7b32acb2310d563695f00d2d025ba624" title=" " alt="" coords="1220,357,1395,397"/>
+<area shape="rect" href="../../dc/d65/namespaceproto__can.html#aaa9b2a7eca25af5dac27895170131e60" title=" " alt="" coords="1443,333,1593,358"/>
+<area shape="rect" href="../../dc/d65/namespaceproto__can.html#acd877652e7007b1e567f85448bc1a4cb" title=" " alt="" coords="999,454,1134,479"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a66fbcd440279234aa15ad06309d88281" name="a66fbcd440279234aa15ad06309d88281"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66fbcd440279234aa15ad06309d88281">&#9670;&#160;</a></span>set_id()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::set_id </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>id</em> = <code>0</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>デバイス番号を設定する。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>デバイス番号。0の場合はDIPスイッチから読み取る。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>デバイス番号の設定に成功した場合true。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_a66fbcd440279234aa15ad06309d88281_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_a66fbcd440279234aa15ad06309d88281_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_a66fbcd440279234aa15ad06309d88281_cgraph" id="ad3/dc7/classNode_1_1md__slave_a66fbcd440279234aa15ad06309d88281_cgraph">
+<area shape="rect" title="デバイス番号を設定する。" alt="" coords="5,80,161,105"/>
+<area shape="rect" href="../../dd/d82/classproto__can_1_1DeviceID.html#a637fc59b3b9d5f780d1e065c8864fced" title="デバイスの番号を決定する。" alt="" coords="209,43,348,83"/>
+<area shape="rect" href="../../d6/d4e/classGPIO__Mgr.html#a38e64fd7fc78cc4161e8e7a8a5179c04" title="管理している全GPIOピンの状態を0/1ビットに詰めて返す" alt="" coords="219,108,338,133"/>
+<area shape="rect" href="../../d0/d31/namespaceBitUtil.html#aa71923663b7ba4db1575ec5b10a02ca5" title="値が指定されたビット幅に収まるか確認します (32bit)" alt="" coords="403,5,539,31"/>
+<area shape="rect" href="../../dc/d65/namespaceproto__can.html#aaa9b2a7eca25af5dac27895170131e60" title=" " alt="" coords="396,55,547,80"/>
+<area shape="rect" href="../../d6/d4e/classGPIO__Mgr.html#a5810a79006aa77eb942825e4068ccdb0" title="指定インデックスのGPIOピンの状態を読み取る" alt="" coords="414,108,529,133"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="afb368cb9fe3132b6bfe4deca411e192d" name="afb368cb9fe3132b6bfe4deca411e192d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb368cb9fe3132b6bfe4deca411e192d">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::start </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>mainから呼び、次の有効な指令で駆動できるようにする。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_afb368cb9fe3132b6bfe4deca411e192d_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_afb368cb9fe3132b6bfe4deca411e192d_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_afb368cb9fe3132b6bfe4deca411e192d_cgraph" id="ad3/dc7/classNode_1_1md__slave_afb368cb9fe3132b6bfe4deca411e192d_cgraph">
+<area shape="rect" title="mainから呼び、次の有効な指令で駆動できるようにする。" alt="" coords="5,13,152,38"/>
+<area shape="rect" href="../../dd/d82/classproto__can_1_1DeviceID.html#ac6d236665a12f504dfab33faffb126b6" title=" " alt="" coords="200,5,339,45"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a4572b3b59b4c88a41d3a1e9aa9b5e5c6" name="a4572b3b59b4c88a41d3a1e9aa9b5e5c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4572b3b59b4c88a41d3a1e9aa9b5e5c6">&#9670;&#160;</a></span>stop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::stop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>mainから呼び、出力をゼロにして次のstart()まで指令を破棄する。 </p>
+
+</div>
+</div>
+<a id="a2194c4fcdcffefb69c897ead422040d3" name="a2194c4fcdcffefb69c897ead422040d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2194c4fcdcffefb69c897ead422040d3">&#9670;&#160;</a></span>update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::update </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>mainループで指令を反映し、途絶時はPWMとENを停止する。 </p>
+<dl class="section note"><dt>覚え書き</dt><dd>DCMDで別タイマを使う場合は、旧方向のゼロが反映されるまで逆方向の指令を保留する。 待機中も新しい指令を受け付け、期限切れの指令は破棄する。 タイムアウト後は新しい有効な指令で復帰する。 <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html#a4572b3b59b4c88a41d3a1e9aa9b5e5c6" title="mainから呼び、出力をゼロにして次のstart()まで指令を破棄する。">stop()</a>を呼んだ場合はstart()と新しい指令が必要。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/dc7/classNode_1_1md__slave_a2194c4fcdcffefb69c897ead422040d3_cgraph.png" border="0" usemap="#ad3/dc7/classNode_1_1md__slave_a2194c4fcdcffefb69c897ead422040d3_cgraph" alt=""/></div>
+<map name="ad3/dc7/classNode_1_1md__slave_a2194c4fcdcffefb69c897ead422040d3_cgraph" id="ad3/dc7/classNode_1_1md__slave_a2194c4fcdcffefb69c897ead422040d3_cgraph">
+<area shape="rect" title="mainループで指令を反映し、途絶時はPWMとENを停止する。" alt="" coords="5,31,165,56"/>
+<area shape="rect" href="../../dc/de1/classPWM__Mgr.html#a1f199cb885443cfadc0c6a4c741b963b" title="指定出力のタイマの更新フラグを読み取る。" alt="" coords="213,5,372,31"/>
+<area shape="rect" href="../../d5/d60/utils_8h.html#adb94fbd930038e1510574dd4bcf07fe1" title=" " alt="" coords="267,55,319,80"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">メンバ詳解</h2>
+<a id="adf617965b25813c72daf4e9f24ce3370" name="adf617965b25813c72daf4e9f24ce3370"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf617965b25813c72daf4e9f24ce3370">&#9670;&#160;</a></span>COMMAND_TIMEOUT_MS</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t PWM_COUNT = 1&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint32_t <a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">Node::md_slave</a>&lt; PWM_COUNT &gt;::COMMAND_TIMEOUT_MS</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>初期値:</b><div class="fragment"><div class="line">=</div>
+<div class="line">        <a class="code hl_variable" href="../../d8/dd9/classproto__can_1_1Messenger.html#a8ef2bf7a47b20756a6b56d6cc14afa1d">proto_can::Messenger::COMMAND_TIMEOUT_MS</a></div>
+<div class="ttc" id="aclassproto__can_1_1Messenger_html_a8ef2bf7a47b20756a6b56d6cc14afa1d"><div class="ttname"><a href="../../d8/dd9/classproto__can_1_1Messenger.html#a8ef2bf7a47b20756a6b56d6cc14afa1d">proto_can::Messenger::COMMAND_TIMEOUT_MS</a></div><div class="ttdeci">static constexpr uint32_t COMMAND_TIMEOUT_MS</div><div class="ttdoc">受信済みCOMMANDの最大有効期間[ms]。</div><div class="ttdef"><b>Definition:</b> messenger.hpp:85</div></div>
+</div><!-- fragment -->
+<p>COMMAND途絶を検知するフェイルセーフのタイムアウト[ms]。 </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>modules/node/<a class="el" href="../../d0/d58/md__slave_8hpp.html">md_slave.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="../../d5/d2d/namespaceNode.html">Node</a></li><li class="navelem"><a class="el" href="../../d3/dc7/classNode_1_1md__slave.html">md_slave</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.5 </li>
+  </ul>
+</div>
+</body>
+</html>

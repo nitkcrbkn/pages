@@ -11,9 +11,10 @@ var searchData=
   ['has_5ferror_8',['has_error',['../d0/d45/classCommandReceiver.html#a9c1d5f61a9592c4888eeb72d8361911e',1,'CommandReceiver']]],
   ['has_5fwhite_9',['has_white',['../d9/d83/namespaceled.html#a275f183c28c3ae78b038403b4c6ea16b',1,'led']]],
   ['has_5fwriter_10',['has_writer',['../d9/d24/classLogLite.html#ad097dea5854ab3755ba776bac08c2780',1,'LogLite']]],
-  ['hcan_11',['hCAN',['../d1/d4a/classCanSystem_1_1CanManager.html#a2ad911ae880c339884b3d642aef50109',1,'CanSystem::CanManager']]],
-  ['header_12',['HEADER',['../dc/d65/namespaceproto__can.html#a294eb959cdcd1d2626a32ade4184e698a7ad4905b4543ab4a1637dd23c50e36ce',1,'proto_can']]],
-  ['header_5fsize_13',['HEADER_SIZE',['../df/db1/classproto__can_1_1ProtocolHeader.html#ab70bdd4f0c032b1249104825666319e0',1,'proto_can::ProtocolHeader']]],
-  ['heapused_14',['heapUsed',['../d7/d0b/structRamMonitor_1_1Stats.html#a538b989e1208f3f87581421c8c707b22',1,'RamMonitor::Stats']]],
-  ['hsv_15',['hsv',['../d9/d83/namespaceled.html#a0fc9533e2faa0bd43845d94000f03220',1,'led']]]
+  ['hasupdated_11',['hasUpdated',['../dc/de1/classPWM__Mgr.html#a1f199cb885443cfadc0c6a4c741b963b',1,'PWM_Mgr']]],
+  ['hcan_12',['hCAN',['../d1/d4a/classCanSystem_1_1CanManager.html#a2ad911ae880c339884b3d642aef50109',1,'CanSystem::CanManager']]],
+  ['header_13',['HEADER',['../dc/d65/namespaceproto__can.html#a294eb959cdcd1d2626a32ade4184e698a7ad4905b4543ab4a1637dd23c50e36ce',1,'proto_can']]],
+  ['header_5fsize_14',['HEADER_SIZE',['../df/db1/classproto__can_1_1ProtocolHeader.html#ab70bdd4f0c032b1249104825666319e0',1,'proto_can::ProtocolHeader']]],
+  ['heapused_15',['heapUsed',['../d7/d0b/structRamMonitor_1_1Stats.html#a538b989e1208f3f87581421c8c707b22',1,'RamMonitor::Stats']]],
+  ['hsv_16',['hsv',['../d9/d83/namespaceled.html#a0fc9533e2faa0bd43845d94000f03220',1,'led']]]
 ];

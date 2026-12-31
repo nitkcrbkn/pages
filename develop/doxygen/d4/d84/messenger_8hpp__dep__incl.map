@@ -1,7 +1,9 @@
 <map id="modules/ProtoCAN/core/messenger.hpp" name="modules/ProtoCAN/core/messenger.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="91,5,253,45"/>
-<area shape="rect" id="node2" href="$d2/d68/device__api_8hpp.html" title=" " alt="" coords="5,93,160,133"/>
-<area shape="rect" id="node5" href="$d8/d47/master__api_8hpp.html" title=" " alt="" coords="184,93,339,133"/>
-<area shape="rect" id="node3" href="$df/d58/proto__can_8hpp.html" title=" " alt="" coords="89,181,255,221"/>
-<area shape="rect" id="node4" href="$dc/d07/solenoid_8h.html" title=" " alt="" coords="80,269,264,295"/>
+<area shape="rect" id="node1" title=" " alt="" coords="238,5,401,45"/>
+<area shape="rect" id="node2" href="$d2/d68/device__api_8hpp.html" title=" " alt="" coords="153,93,307,133"/>
+<area shape="rect" id="node7" href="$d8/d47/master__api_8hpp.html" title=" " alt="" coords="331,93,486,133"/>
+<area shape="rect" id="node3" href="$df/d58/proto__can_8hpp.html" title=" " alt="" coords="236,181,403,221"/>
+<area shape="rect" id="node4" href="$d2/dc2/md__master_8hpp.html" title=" " alt="" coords="5,269,201,295"/>
+<area shape="rect" id="node5" href="$d0/d58/md__slave_8hpp.html" title=" " alt="" coords="226,269,413,295"/>
+<area shape="rect" id="node6" href="$dc/d07/solenoid_8h.html" title=" " alt="" coords="437,269,621,295"/>
 </map>

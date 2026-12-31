@@ -163,6 +163,11 @@ CanSystem::MockCanProfile 連携図</div>
 <tr class="memitem:aeb424593781756c2edef6c2a7e22a146"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#aeb424593781756c2edef6c2a7e22a146">enableLoopback</a> (bool enable=true)</td></tr>
 <tr class="memdesc:aeb424593781756c2edef6c2a7e22a146"><td class="mdescLeft">&#160;</td><td class="mdescRight">ループバック有効化  <a href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#aeb424593781756c2edef6c2a7e22a146">[詳解]</a><br /></td></tr>
 <tr class="separator:aeb424593781756c2edef6c2a7e22a146"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad84daa2d99121b1151dd1b9faf66ef5f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#ad84daa2d99121b1151dd1b9faf66ef5f">setHistoryEnabled</a> (bool enable)</td></tr>
+<tr class="separator:ad84daa2d99121b1151dd1b9faf66ef5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08a510b539fb3eea5df3c368d21bccb9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a08a510b539fb3eea5df3c368d21bccb9">set_max_size</a> (size_t new_max_size)</td></tr>
+<tr class="memdesc:a08a510b539fb3eea5df3c368d21bccb9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a04d4b4c7e3e9ba993547398beeebb2f2" title="データ送信">send()</a>が許容する最大データサイズを設定する  <a href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a08a510b539fb3eea5df3c368d21bccb9">[詳解]</a><br /></td></tr>
+<tr class="separator:a08a510b539fb3eea5df3c368d21bccb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aec13fc6994c012e77fe3315b56d47553"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#aec13fc6994c012e77fe3315b56d47553">isLoopbackEnabled</a> () const</td></tr>
 <tr class="memdesc:aec13fc6994c012e77fe3315b56d47553"><td class="mdescLeft">&#160;</td><td class="mdescRight">ループバック状態取得  <a href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#aec13fc6994c012e77fe3315b56d47553">[詳解]</a><br /></td></tr>
 <tr class="separator:aec13fc6994c012e77fe3315b56d47553"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -399,15 +404,6 @@ CanSystem::MockCanProfile 連携図</div>
 <dl class="section return"><dt>戻り値</dt><dd>昇順に並んだ有効サイズ（バイト）のビュー </dd></dl>
 
 <p><a class="el" href="../../d6/dca/classCanSystem_1_1ICanController.html#a7cce95936f3abb54916401062daa9103">CanSystem::ICanController</a>を実装しています。</p>
-<div class="dynheader">
-被呼び出し関係図:</div>
-<div class="dyncontent">
-<div class="center"><img src="../../d9/d76/classCanSystem_1_1MockCanProfile_a47c97485b9c49c6785514f7778887971_icgraph.png" border="0" usemap="#ad9/d76/classCanSystem_1_1MockCanProfile_a47c97485b9c49c6785514f7778887971_icgraph" alt=""/></div>
-<map name="ad9/d76/classCanSystem_1_1MockCanProfile_a47c97485b9c49c6785514f7778887971_icgraph" id="ad9/d76/classCanSystem_1_1MockCanProfile_a47c97485b9c49c6785514f7778887971_icgraph">
-<area shape="rect" title="send()で使用可能なデータサイズ一覧を取得する" alt="" coords="240,5,427,45"/>
-<area shape="rect" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a04d4b4c7e3e9ba993547398beeebb2f2" title="データ送信" alt="" coords="5,5,192,45"/>
-</map>
-</div>
 
 </div>
 </div>
@@ -692,11 +688,39 @@ false 再初期化失敗 </dd></dl>
 <div class="dyncontent">
 <div class="center"><img src="../../d9/d76/classCanSystem_1_1MockCanProfile_a04d4b4c7e3e9ba993547398beeebb2f2_cgraph.png" border="0" usemap="#ad9/d76/classCanSystem_1_1MockCanProfile_a04d4b4c7e3e9ba993547398beeebb2f2_cgraph" alt=""/></div>
 <map name="ad9/d76/classCanSystem_1_1MockCanProfile_a04d4b4c7e3e9ba993547398beeebb2f2_cgraph" id="ad9/d76/classCanSystem_1_1MockCanProfile_a04d4b4c7e3e9ba993547398beeebb2f2_cgraph">
-<area shape="rect" title="データ送信" alt="" coords="5,37,192,77"/>
-<area shape="rect" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a47c97485b9c49c6785514f7778887971" title="send()で使用可能なデータサイズ一覧を取得する" alt="" coords="240,5,427,45"/>
-<area shape="rect" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a405c0b5625e22b099d72f5879e1ac565" title="登録済みコールバックを全て呼び出す" alt="" coords="240,69,427,109"/>
+<area shape="rect" title="データ送信" alt="" coords="5,5,192,45"/>
+<area shape="rect" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a405c0b5625e22b099d72f5879e1ac565" title="登録済みコールバックを全て呼び出す" alt="" coords="240,5,427,45"/>
 </map>
 </div>
+
+</div>
+</div>
+<a id="a08a510b539fb3eea5df3c368d21bccb9" name="a08a510b539fb3eea5df3c368d21bccb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08a510b539fb3eea5df3c368d21bccb9">&#9670;&#160;</a></span>set_max_size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CanSystem::MockCanProfile::set_max_size </td>
+          <td>(</td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>new_max_size</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d9/d76/classCanSystem_1_1MockCanProfile.html#a04d4b4c7e3e9ba993547398beeebb2f2" title="データ送信">send()</a>が許容する最大データサイズを設定する </p>
+<p >既定値は64B(FDCAN相当)。Classic CAN(8B)相当の検証時などに変更する。 </p>
 
 </div>
 </div>
@@ -756,6 +780,32 @@ false 再初期化失敗 </dd></dl>
 <p>フィルタ・送信ヘッダを設定する。fdcanもcan互換にしてある。 </p>
 
 <p><a class="el" href="../../d6/dca/classCanSystem_1_1ICanController.html#a01b91465b42d2d03caae190f40aaa98f">CanSystem::ICanController</a>を実装しています。</p>
+
+</div>
+</div>
+<a id="ad84daa2d99121b1151dd1b9faf66ef5f" name="ad84daa2d99121b1151dd1b9faf66ef5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad84daa2d99121b1151dd1b9faf66ef5f">&#9670;&#160;</a></span>setHistoryEnabled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CanSystem::MockCanProfile::setHistoryEnabled </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>enable</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

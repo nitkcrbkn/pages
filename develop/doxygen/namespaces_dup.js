@@ -12,6 +12,7 @@ var namespaces_dup =
     [ "IM920sL", "da/d22/namespaceIM920sL.html", "da/d22/namespaceIM920sL" ],
     [ "led", "d9/d83/namespaceled.html", "d9/d83/namespaceled" ],
     [ "Motoron", "d5/d02/namespaceMotoron.html", "d5/d02/namespaceMotoron" ],
+    [ "Node", "d5/d2d/namespaceNode.html", "d5/d2d/namespaceNode" ],
     [ "pid_detail", "d6/dc7/namespacepid__detail.html", [
       [ "clamp", "d6/dc7/namespacepid__detail.html#a7a736862e14bda8fc92798fddbb07d10", null ]
     ] ],

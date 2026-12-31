@@ -1,0 +1,4 @@
+<map id="PWM_Mgr::apply" name="PWM_Mgr::apply">
+<area shape="rect" id="node1" title="保持中の比較値を全チャンネルのCCRに書き込む。" alt="" coords="5,5,124,31"/>
+<area shape="rect" id="node2" href="$dc/de1/classPWM__Mgr.html#a35725d31f1c0420bbb38d4b0196975bf" title="指定チャンネルのCCRに比較値を書き込む。" alt="" coords="172,5,336,31"/>
+</map>

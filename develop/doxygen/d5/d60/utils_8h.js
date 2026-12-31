@@ -1,5 +1,6 @@
 var utils_8h =
 [
+    [ "ReverseCriticalSection", "d0/daa/classReverseCriticalSection.html", "d0/daa/classReverseCriticalSection" ],
     [ "CriticalSection", "d2/dd9/classCriticalSection.html", "d2/dd9/classCriticalSection" ],
     [ "constrain", "d5/d60/utils_8h.html#af51f77ee2a344560d736adf48c3a0c55", null ],
     [ "delay", "d5/d60/utils_8h.html#a7f2dfce1046bdd2a2b753643726c2346", null ],

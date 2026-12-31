@@ -1,12 +1,13 @@
 <map id="modules/ProtoCAN/common/protocol_types.hpp" name="modules/ProtoCAN/common/protocol_types.hpp">
-<area shape="rect" id="node1" title=" " alt="" coords="147,5,335,45"/>
-<area shape="rect" id="node2" title=" " alt="" coords="244,240,305,265"/>
-<area shape="rect" id="node3" title=" " alt="" coords="26,93,105,119"/>
-<area shape="rect" id="node4" title=" " alt="" coords="129,93,186,119"/>
-<area shape="rect" id="node5" title=" " alt="" coords="211,93,272,119"/>
-<area shape="rect" id="node6" href="$d2/d9c/bitwise__ops_8hpp.html" title=" " alt="" coords="185,167,364,192"/>
-<area shape="rect" id="node7" href="$d3/d09/frame__field_8hpp.html" title=" " alt="" coords="347,93,520,119"/>
-<area shape="rect" id="node10" title=" " alt="" coords="545,93,698,119"/>
-<area shape="rect" id="node8" title=" " alt="" coords="439,167,489,192"/>
-<area shape="rect" id="node9" title=" " alt="" coords="514,167,579,192"/>
+<area shape="rect" id="node1" title=" " alt="" coords="186,5,374,45"/>
+<area shape="rect" id="node2" title=" " alt="" coords="249,240,311,265"/>
+<area shape="rect" id="node3" title=" " alt="" coords="31,93,110,119"/>
+<area shape="rect" id="node4" title=" " alt="" coords="134,93,191,119"/>
+<area shape="rect" id="node5" title=" " alt="" coords="216,93,277,119"/>
+<area shape="rect" id="node6" href="$d2/d9c/bitwise__ops_8hpp.html" title=" " alt="" coords="191,167,369,192"/>
+<area shape="rect" id="node7" href="$d3/d09/frame__field_8hpp.html" title=" " alt="" coords="352,93,525,119"/>
+<area shape="rect" id="node10" title=" " alt="" coords="549,93,643,119"/>
+<area shape="rect" id="node11" title=" " alt="" coords="667,93,821,119"/>
+<area shape="rect" id="node8" title=" " alt="" coords="444,167,495,192"/>
+<area shape="rect" id="node9" title=" " alt="" coords="519,167,585,192"/>
 </map>

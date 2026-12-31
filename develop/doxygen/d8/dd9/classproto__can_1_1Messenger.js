@@ -1,12 +1,15 @@
 var classproto__can_1_1Messenger =
 [
     [ "Messenger", "d8/dd9/classproto__can_1_1Messenger.html#a650dfe22dfcf40ed7dbb18fb5980bba5", null ],
-    [ "frame_receive_cb", "d8/dd9/classproto__can_1_1Messenger.html#afbd22ac1c12ea9dd10d93c8e3c37e8bb", null ],
-    [ "invoke_cbs", "d8/dd9/classproto__can_1_1Messenger.html#a45d40c87968a1f7b21e2be9846f2ee9c", null ],
+    [ "frame_receive_cb", "d8/dd9/classproto__can_1_1Messenger.html#a407291867568778cc115470ebb06d8f7", null ],
+    [ "getCacheReplacements", "d8/dd9/classproto__can_1_1Messenger.html#a83f73a1fd8de1e1301c8731cbbfaf58a", null ],
+    [ "invoke_cbs", "d8/dd9/classproto__can_1_1Messenger.html#a670f61d1b754e777c3b118a7b4ecf2db", null ],
+    [ "log_cbs", "d8/dd9/classproto__can_1_1Messenger.html#a72403c1336cc216b5e9029847ecbc5f8", null ],
+    [ "logCacheReplacements", "d8/dd9/classproto__can_1_1Messenger.html#a5885db97ed3fc351d773aebf84be485d", null ],
     [ "print_cache", "d8/dd9/classproto__can_1_1Messenger.html#a19183173ecbdb5bfb9556602aa2fef47", null ],
-    [ "read", "d8/dd9/classproto__can_1_1Messenger.html#a93a9ec79a718432ac0c0246673def142", null ],
-    [ "read_cache", "d8/dd9/classproto__can_1_1Messenger.html#a94797500a0fb16a3da9de568d9baf3a3", null ],
-    [ "register_cb", "d8/dd9/classproto__can_1_1Messenger.html#a0ed151c59c57169e7f21e214f0f4223d", null ],
-    [ "register_cb", "d8/dd9/classproto__can_1_1Messenger.html#a5285ff394f71b62a307f421ba0ed1036", null ],
-    [ "send", "d8/dd9/classproto__can_1_1Messenger.html#a4cba9af15dbb805fa77e7d028cc82afa", null ]
+    [ "read", "d8/dd9/classproto__can_1_1Messenger.html#ae96219d4b4b083781583df2c696b00e4", null ],
+    [ "read_cache", "d8/dd9/classproto__can_1_1Messenger.html#a464d36d1c7dab18fb7a3a2a8bb291946", null ],
+    [ "register_cb", "d8/dd9/classproto__can_1_1Messenger.html#a289757e85cd6f8870b23eed122f83748", null ],
+    [ "register_cb", "d8/dd9/classproto__can_1_1Messenger.html#a1f98b928bd0fbc9a376b818097c82993", null ],
+    [ "send", "d8/dd9/classproto__can_1_1Messenger.html#a73496e6553cc62d298c07b963cad55db", null ]
 ];

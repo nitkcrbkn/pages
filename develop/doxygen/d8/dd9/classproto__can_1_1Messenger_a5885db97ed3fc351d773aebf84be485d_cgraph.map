@@ -1,0 +1,4 @@
+<map id="proto_can::Messenger::logCacheReplacements" name="proto_can::Messenger::logCacheReplacements">
+<area shape="rect" id="node1" title="main側で受信メッセージキャッシュの累積置換回数を表示する。" alt="" coords="5,5,171,45"/>
+<area shape="rect" id="node2" href="$d8/dd9/classproto__can_1_1Messenger.html#a83f73a1fd8de1e1301c8731cbbfaf58a" title="受信メッセージキャッシュの累積置換回数を取得する。" alt="" coords="219,5,385,45"/>
+</map>
