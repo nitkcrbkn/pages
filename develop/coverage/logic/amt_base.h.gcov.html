@@ -37,7 +37,7 @@
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-30 08:47:37</td>
+            <td class="headerValue">2026-12-31 08:42:11</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">93.3&nbsp;%</td>
@@ -189,7 +189,7 @@
 <span id="L111"><span class="lineNum">     111</span>                 :             :         }</span>
 <span id="L112"><span class="lineNum">     112</span>                 :             : </span>
 <span id="L113"><span class="lineNum">     113</span>                 :<span class="tlaGNC">          39 :         const int32_t raw = raw_count_;</span></span>
-<span id="L114"><span class="lineNum">     114</span>                 :<span class="tlaGNC">          39 :         const int32_t cpr = static_cast&lt;int32_t&gt;(countsPerRevolution());</span></span>
+<span id="L114"><span class="lineNum">     114</span>                 :<span class="tlaGNC">          39 :         const int32_t cpr = countsPerRevolution();</span></span>
 <span id="L115"><span class="lineNum">     115</span>         [<span class="tlaGBC" title="Branch 0 was taken 32 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 7 times"> + </span>]:<span class="tlaGNC">          39 :         if(!indexed_) {</span></span>
 <span id="L116"><span class="lineNum">     116</span>                 :<span class="tlaGNC">          32 :             const int64_t correction_extended = -static_cast&lt;int64_t&gt;(raw);</span></span>
 <span id="L117"><span class="lineNum">     117</span>   [<span class="tlaGBC" title="Branch 0 was taken 32 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 31 times"> + </span>]:<span class="tlaGNC">          32 :             if(correction_extended &lt; INT32_MIN ||</span></span>
@@ -248,7 +248,7 @@
 <span id="L170"><span class="lineNum">     170</span>                 :             :      * @return Position Countをcounts per revolutionで剰余した値。</span>
 <span id="L171"><span class="lineNum">     171</span>                 :             :      */</span>
 <span id="L172"><span class="lineNum">     172</span>                 :<span class="tlaGNC">          27 :     int32_t phaseCount() const {</span></span>
-<span id="L173"><span class="lineNum">     173</span>                 :<span class="tlaGNC">          27 :         const int32_t cpr = static_cast&lt;int32_t&gt;(countsPerRevolution());</span></span>
+<span id="L173"><span class="lineNum">     173</span>                 :<span class="tlaGNC">          27 :         const int32_t cpr = countsPerRevolution();</span></span>
 <span id="L174"><span class="lineNum">     174</span>         [<span class="tlaGBC" title="Branch 0 was taken 27 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          27 :         return cpr == 0 ? 0 : positiveModulo(positionCount(), cpr);</span></span>
 <span id="L175"><span class="lineNum">     175</span>                 :             :     }</span>
 <span id="L176"><span class="lineNum">     176</span>                 :             :     /**</span>
@@ -371,8 +371,8 @@
 <span id="L292"><span class="lineNum">     292</span>                 :             :      * @brief Quadrature x4後の1回転当たりカウントを返す。</span>
 <span id="L293"><span class="lineNum">     293</span>                 :             :      * @return 1回転当たりのカウント数。</span>
 <span id="L294"><span class="lineNum">     294</span>                 :             :      */</span>
-<span id="L295"><span class="lineNum">     295</span>                 :<span class="tlaGNC">         128 :     uint32_t countsPerRevolution() const {</span></span>
-<span id="L296"><span class="lineNum">     296</span>                 :<span class="tlaGNC">         128 :         return static_cast&lt;uint32_t&gt;(ppr_) * 4U;</span></span>
+<span id="L295"><span class="lineNum">     295</span>                 :<span class="tlaGNC">         128 :     int32_t countsPerRevolution() const {</span></span>
+<span id="L296"><span class="lineNum">     296</span>                 :<span class="tlaGNC">         128 :         return ppr_ * 4;</span></span>
 <span id="L297"><span class="lineNum">     297</span>                 :             :     }</span>
 <span id="L298"><span class="lineNum">     298</span>                 :             :     /**</span>
 <span id="L299"><span class="lineNum">     299</span>                 :             :      * @brief 共通状態とbackend固有状態を初期化する。</span>

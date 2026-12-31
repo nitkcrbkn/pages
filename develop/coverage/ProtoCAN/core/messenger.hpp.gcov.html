@@ -31,18 +31,18 @@
             <td class="headerValue">coverage_filtered.info</td>
             <td></td>
             <td class="headerItem">Lines:</td>
-            <td class="headerCovTableEntryHi">92.3&nbsp;%</td>
-            <td class="headerCovTableEntry">52</td>
-            <td class="headerCovTableEntry">48</td>
+            <td class="headerCovTableEntryHi">91.8&nbsp;%</td>
+            <td class="headerCovTableEntry">110</td>
+            <td class="headerCovTableEntry">101</td>
           </tr>
           <tr>
             <td class="headerItem">Test Date:</td>
-            <td class="headerValue">2026-12-30 08:47:37</td>
+            <td class="headerValue">2026-12-31 08:42:11</td>
             <td></td>
             <td class="headerItem">Functions:</td>
             <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
-            <td class="headerCovTableEntry">17</td>
-            <td class="headerCovTableEntry">17</td>
+            <td class="headerCovTableEntry">23</td>
+            <td class="headerCovTableEntry">23</td>
           </tr>
           <tr>
             <td class="headerItem">Legend:</td>
@@ -56,9 +56,9 @@
 </td>
             <td></td>
             <td class="headerItem">Branches:</td>
-            <td class="headerCovTableEntryLo">48.7&nbsp;%</td>
-            <td class="headerCovTableEntry">78</td>
-            <td class="headerCovTableEntry">38</td>
+            <td class="headerCovTableEntryLo">57.4&nbsp;%</td>
+            <td class="headerCovTableEntry">148</td>
+            <td class="headerCovTableEntry">85</td>
           </tr>
                   <tr><td><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
                 </table>
@@ -78,162 +78,304 @@
 <pre class="source">
 <span id="L1"><span class="lineNum">       1</span>                 :             : #pragma once</span>
 <span id="L2"><span class="lineNum">       2</span>                 :             : </span>
-<span id="L3"><span class="lineNum">       3</span>                 :             : #include &lt;list&gt;</span>
-<span id="L4"><span class="lineNum">       4</span>                 :             : #include &lt;cstring&gt;</span>
-<span id="L5"><span class="lineNum">       5</span>                 :             : #include &lt;WriteBufferFixedSize.h&gt;</span>
-<span id="L6"><span class="lineNum">       6</span>                 :             : #include &lt;ReadBufferFixedSize.h&gt;</span>
-<span id="L7"><span class="lineNum">       7</span>                 :             : #include &lt;platform/utils.h&gt;</span>
-<span id="L8"><span class="lineNum">       8</span>                 :             : #include &lt;CanSystem/core/CanInterfaces.hpp&gt;</span>
-<span id="L9"><span class="lineNum">       9</span>                 :             : </span>
-<span id="L10"><span class="lineNum">      10</span>                 :             : #include &quot;../common/protocol_types.hpp&quot;</span>
-<span id="L11"><span class="lineNum">      11</span>                 :             : #include &quot;../common/bitwise_ops.hpp&quot;</span>
-<span id="L12"><span class="lineNum">      12</span>                 :             : #include &quot;../core/frame_builder.hpp&quot;</span>
+<span id="L3"><span class="lineNum">       3</span>                 :             : #include &lt;algorithm&gt;</span>
+<span id="L4"><span class="lineNum">       4</span>                 :             : #include &lt;list&gt;</span>
+<span id="L5"><span class="lineNum">       5</span>                 :             : #include &lt;array&gt;</span>
+<span id="L6"><span class="lineNum">       6</span>                 :             : #include &lt;cstring&gt;</span>
+<span id="L7"><span class="lineNum">       7</span>                 :             : #include &lt;optional&gt;</span>
+<span id="L8"><span class="lineNum">       8</span>                 :             : #include &lt;WriteBufferFixedSize.h&gt;</span>
+<span id="L9"><span class="lineNum">       9</span>                 :             : #include &lt;ReadBufferFixedSize.h&gt;</span>
+<span id="L10"><span class="lineNum">      10</span>                 :             : #include &lt;platform/utils.h&gt;</span>
+<span id="L11"><span class="lineNum">      11</span>                 :             : #include &lt;CanSystem/core/CanInterfaces.hpp&gt;</span>
+<span id="L12"><span class="lineNum">      12</span>                 :             : #include &lt;Clog/util/util_string.hpp&gt;</span>
 <span id="L13"><span class="lineNum">      13</span>                 :             : </span>
-<span id="L14"><span class="lineNum">      14</span>                 :             : namespace EP = EmbeddedProto;</span>
-<span id="L15"><span class="lineNum">      15</span>                 :             : </span>
-<span id="L16"><span class="lineNum">      16</span>                 :             : namespace proto_can {</span>
+<span id="L14"><span class="lineNum">      14</span>                 :             : #include &quot;../common/protocol_types.hpp&quot;</span>
+<span id="L15"><span class="lineNum">      15</span>                 :             : #include &quot;../common/bitwise_ops.hpp&quot;</span>
+<span id="L16"><span class="lineNum">      16</span>                 :             : #include &quot;../core/frame_builder.hpp&quot;</span>
 <span id="L17"><span class="lineNum">      17</span>                 :             : </span>
-<span id="L18"><span class="lineNum">      18</span>                 :             : class Messenger {</span>
-<span id="L19"><span class="lineNum">      19</span>                 :             : private:</span>
-<span id="L20"><span class="lineNum">      20</span>                 :             :     std::map&lt;uint16_t, RawMessage&gt; message_cache;</span>
-<span id="L21"><span class="lineNum">      21</span>                 :             :     std::list&lt;MessageCB&gt; callbacks;</span>
-<span id="L22"><span class="lineNum">      22</span>                 :             :     FrameLayer frameLayer;</span>
-<span id="L23"><span class="lineNum">      23</span>                 :             : </span>
-<span id="L24"><span class="lineNum">      24</span>                 :             : public:</span>
-<span id="L25"><span class="lineNum">      25</span>                 :<span class="tlaGNC">           4 :     Messenger(CanSystem::ICanController&amp; canmgr)</span></span>
-<span id="L26"><span class="lineNum">      26</span>         [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           4 :         : frameLayer(canmgr), callbacks(), message_cache() {</span></span>
-<span id="L27"><span class="lineNum">      27</span>         [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           4 :         frameLayer.register_cb([this](MessageID id, RawMessage msg) {</span></span>
-<span id="L28"><span class="lineNum">      28</span>                 :<span class="tlaGNC">           5 :             return this-&gt;frame_receive_cb(id, msg);</span></span>
-<span id="L29"><span class="lineNum">      29</span>                 :             :         });</span>
-<span id="L30"><span class="lineNum">      30</span>                 :<span class="tlaGNC">           4 :     }</span></span>
-<span id="L31"><span class="lineNum">      31</span>                 :             : </span>
-<span id="L32"><span class="lineNum">      32</span>                 :             :     /**</span>
-<span id="L33"><span class="lineNum">      33</span>                 :             :      * @brief 簡単に登録できる</span>
-<span id="L34"><span class="lineNum">      34</span>                 :             :      * </span>
-<span id="L35"><span class="lineNum">      35</span>                 :             :      * @tparam T </span>
-<span id="L36"><span class="lineNum">      36</span>                 :             :      * @param obj </span>
-<span id="L37"><span class="lineNum">      37</span>                 :             :      * @param method </span>
-<span id="L38"><span class="lineNum">      38</span>                 :             :      */</span>
-<span id="L39"><span class="lineNum">      39</span>                 :             :     template &lt;typename T&gt;</span>
-<span id="L40"><span class="lineNum">      40</span>                 :<span class="tlaGNC">           8 :     void register_cb(T* obj, bool (T::*method)(MessageID, RawMessage)) {</span></span>
-<span id="L41"><span class="lineNum">      41</span>   [<span class="tlaGBC" title="Branch 0 was taken 8 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 8 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">          18 :         callbacks.push_back([obj, method](MessageID id, RawMessage msg) {</span></span>
-<span id="L42"><span class="lineNum">      42</span>   [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 5 times"> + </span>]:<span class="tlaGNC">          10 :             return (obj-&gt;*method)(id, msg);</span></span>
-<span id="L43"><span class="lineNum">      43</span>                 :             :         });</span>
-<span id="L44"><span class="lineNum">      44</span>                 :<span class="tlaGNC">           8 :     }</span></span>
-<span id="L45"><span class="lineNum">      45</span>                 :             : </span>
-<span id="L46"><span class="lineNum">      46</span>                 :             :     /**</span>
-<span id="L47"><span class="lineNum">      47</span>                 :             :      * @brief ラムダ式で登録</span>
-<span id="L48"><span class="lineNum">      48</span>                 :             :      * </span>
-<span id="L49"><span class="lineNum">      49</span>                 :             :      * @param callback </span>
-<span id="L50"><span class="lineNum">      50</span>                 :             :      */</span>
-<span id="L51"><span class="lineNum">      51</span>                 :             :     void register_cb(MessageCB callback) {</span>
-<span id="L52"><span class="lineNum">      52</span>                 :             :         callbacks.push_back(std::move(callback));</span>
-<span id="L53"><span class="lineNum">      53</span>                 :             :     }</span>
-<span id="L54"><span class="lineNum">      54</span>                 :             : </span>
-<span id="L55"><span class="lineNum">      55</span>                 :<span class="tlaGNC">           5 :     void invoke_cbs(MessageID msg_id, RawMessage message) {</span></span>
-<span id="L56"><span class="lineNum">      56</span>         [<span class="tlaGBC" title="Branch 0 was taken 10 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">          15 :         for(auto&amp; cb : callbacks) {</span></span>
-<span id="L57"><span class="lineNum">      57</span>         [<span class="tlaGBC" title="Branch 0 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          10 :             bool result = cb(msg_id, message);</span></span>
-<span id="L58"><span class="lineNum">      58</span>                 :             :         }</span>
-<span id="L59"><span class="lineNum">      59</span>                 :<span class="tlaGNC">           5 :     }</span></span>
-<span id="L60"><span class="lineNum">      60</span>                 :             : </span>
-<span id="L61"><span class="lineNum">      61</span>                 :             :     template &lt;typename T&gt;</span>
-<span id="L62"><span class="lineNum">      62</span>                 :<span class="tlaGNC">           5 :     bool send(MessageID msg_id, T msg) {</span></span>
-<span id="L63"><span class="lineNum">      63</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">           5 :         if(msg_id.getDeviceNumber() == 0) {</span></span>
-<span id="L64"><span class="lineNum">      64</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span> :<span class="tlaUNC">           0 :             LOGW(&quot;msg_id:%s number not set. not sending&quot;,</span></span>
-<span class="lineNum">        </span>          <span class="tlaUNC" title="Branch 4 was not executed"> # </span><span class="tlaUNC" title="Branch 5 was not executed"> # </span>]
-<span id="L65"><span class="lineNum">      65</span>                 :             :                  msg_id.to_str().c_str());</span>
-<span id="L66"><span class="lineNum">      66</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
-<span id="L67"><span class="lineNum">      67</span>                 :             :         }</span>
-<span id="L68"><span class="lineNum">      68</span>                 :             :         uint8_t data[BUFF_SIZE];</span>
-<span id="L69"><span class="lineNum">      69</span>                 :<span class="tlaGNC">           5 :         EP::WriteBufferFixedSize&lt;BUFF_SIZE&gt; write_buffer;</span></span>
-<span id="L70"><span class="lineNum">      70</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           5 :         msg.serialize(write_buffer);</span></span>
-<span id="L71"><span class="lineNum">      71</span>         [<span class="tlaGBC" title="Branch 0 was taken 16 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 5 times"> + </span>]:<span class="tlaGNC">          21 :         for(uint32_t i = 0; i &lt; write_buffer.get_size(); i++) {</span></span>
-<span id="L72"><span class="lineNum">      72</span>                 :<span class="tlaGNC">          16 :             data[i] = write_buffer.get_data()[i];</span></span>
-<span id="L73"><span class="lineNum">      73</span>                 :             :         }</span>
-<span id="L74"><span class="lineNum">      74</span>                 :<span class="tlaGNC">           5 :         RawMessage raw = {data, write_buffer.get_size()};</span></span>
-<span id="L75"><span class="lineNum">      75</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           5 :         return frameLayer.send(msg_id, raw);</span></span>
-<span id="L76"><span class="lineNum">      76</span>                 :<span class="tlaGNC">           5 :     }</span></span>
-<span id="L77"><span class="lineNum">      77</span>                 :             : </span>
-<span id="L78"><span class="lineNum">      78</span>                 :<span class="tlaGNC">           5 :     bool frame_receive_cb(MessageID msg_id, RawMessage raw) {</span></span>
-<span id="L79"><span class="lineNum">      79</span>         [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           5 :         message_cache[msg_id.to_raw()] = raw;</span></span>
-<span id="L80"><span class="lineNum">      80</span>   [<span class="tlaGBC" title="Branch 0 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           5 :         LOGD(&quot;got %s. invoking cbs&quot;, msg_id.to_str().c_str());</span></span>
-<span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 5 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
-<span id="L81"><span class="lineNum">      81</span>                 :<span class="tlaGNC">           5 :         invoke_cbs(msg_id, raw);</span></span>
-<span id="L82"><span class="lineNum">      82</span>                 :<span class="tlaGNC">           5 :         return true;</span></span>
-<span id="L83"><span class="lineNum">      83</span>                 :             :     }</span>
-<span id="L84"><span class="lineNum">      84</span>                 :             : </span>
-<span id="L85"><span class="lineNum">      85</span>                 :             :     /**</span>
-<span id="L86"><span class="lineNum">      86</span>                 :             :      * @brief キャッシュからメッセージを検索して返す</span>
-<span id="L87"><span class="lineNum">      87</span>                 :             :      * @todo timeout をきちんとつける。</span>
-<span id="L88"><span class="lineNum">      88</span>                 :             :      * @tparam T </span>
-<span id="L89"><span class="lineNum">      89</span>                 :             :      * @param msg_id </span>
-<span id="L90"><span class="lineNum">      90</span>                 :             :      * @param msg </span>
-<span id="L91"><span class="lineNum">      91</span>                 :             :      * @return true </span>
-<span id="L92"><span class="lineNum">      92</span>                 :             :      * @return false </span>
-<span id="L93"><span class="lineNum">      93</span>                 :             :      */</span>
-<span id="L94"><span class="lineNum">      94</span>                 :             :     template &lt;typename T&gt;</span>
-<span id="L95"><span class="lineNum">      95</span>                 :<span class="tlaGNC">           3 :     bool read_cache(MessageID msg_id, T&amp; msg) {</span></span>
-<span id="L96"><span class="lineNum">      96</span>                 :<span class="tlaGNC">           3 :         uint16_t raw_id = msg_id.to_raw();</span></span>
-<span id="L97"><span class="lineNum">      97</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         auto it = message_cache.find(raw_id);</span></span>
-<span id="L98"><span class="lineNum">      98</span>                 :             : </span>
-<span id="L99"><span class="lineNum">      99</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">           3 :         if(it == message_cache.end()) return false;</span></span>
-<span id="L100"><span class="lineNum">     100</span>                 :             : </span>
-<span id="L101"><span class="lineNum">     101</span>                 :<span class="tlaGNC">           3 :         const RawMessage&amp; raw_msg = it-&gt;second;</span></span>
-<span id="L102"><span class="lineNum">     102</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         raw_msg.printHex();</span></span>
-<span id="L103"><span class="lineNum">     103</span>                 :             : </span>
-<span id="L104"><span class="lineNum">     104</span>                 :<span class="tlaGNC">           3 :         EP::ReadBufferFixedSize&lt;BUFF_SIZE&gt; read_buffer;</span></span>
-<span id="L105"><span class="lineNum">     105</span>   [<span class="tlaGBC" title="Branch 0 was taken 12 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 12 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">          15 :         for(uint32_t i = 0; i &lt; raw_msg.size &amp;&amp; i &lt; BUFF_SIZE; i++) {</span></span>
-<span id="L106"><span class="lineNum">     106</span>                 :<span class="tlaGNC">          12 :             read_buffer.push(raw_msg.data[i]);</span></span>
-<span id="L107"><span class="lineNum">     107</span>                 :             :         }</span>
-<span id="L108"><span class="lineNum">     108</span>                 :             : </span>
-<span id="L109"><span class="lineNum">     109</span>         [<span class="tlaGBC" title="Branch 0 was taken 3 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           3 :         return msg.deserialize(read_buffer) == EP::Error::NO_ERRORS;</span></span>
-<span id="L110"><span class="lineNum">     110</span>                 :<span class="tlaGNC">           3 :     }</span></span>
+<span id="L18"><span class="lineNum">      18</span>                 :             : namespace EP = EmbeddedProto;</span>
+<span id="L19"><span class="lineNum">      19</span>                 :             : using namespace CLog::Utils;</span>
+<span id="L20"><span class="lineNum">      20</span>                 :             : </span>
+<span id="L21"><span class="lineNum">      21</span>                 :             : namespace proto_can {</span>
+<span id="L22"><span class="lineNum">      22</span>                 :             : </span>
+<span id="L23"><span class="lineNum">      23</span>                 :             : class Messenger {</span>
+<span id="L24"><span class="lineNum">      24</span>                 :             : private:</span>
+<span id="L25"><span class="lineNum">      25</span>                 :             :     // std::map は受信IDごとにヒープノードを作るため、組込み側では使わない。</span>
+<span id="L26"><span class="lineNum">      26</span>                 :             :     // 実運用で同時に扱うID数を固定し、線形検索でRAM使用量を決定論的にする。</span>
+<span id="L27"><span class="lineNum">      27</span>                 :             :     static constexpr size_t MESSAGE_CACHE_CAPACITY = 8;</span>
+<span id="L28"><span class="lineNum">      28</span>                 :             :     struct MessageCacheEntry {</span>
+<span id="L29"><span class="lineNum">      29</span>                 :             :         uint16_t id = 0;</span>
+<span id="L30"><span class="lineNum">      30</span>                 :             :         RawMessage message;</span>
+<span id="L31"><span class="lineNum">      31</span>                 :             :         bool used = false;</span>
+<span id="L32"><span class="lineNum">      32</span>                 :             :         uint32_t receivedAt = 0;  ///&lt; 最終受信時刻[ms]。鮮度判定と置換に使う。</span>
+<span id="L33"><span class="lineNum">      33</span>                 :             :     };</span>
+<span id="L34"><span class="lineNum">      34</span>                 :             :     std::array&lt;MessageCacheEntry, MESSAGE_CACHE_CAPACITY&gt; message_cache;</span>
+<span id="L35"><span class="lineNum">      35</span>                 :             :     std::list&lt;CallbackEntry&gt; callbacks;</span>
+<span id="L36"><span class="lineNum">      36</span>                 :             :     FrameLayer frameLayer;</span>
+<span id="L37"><span class="lineNum">      37</span>                 :             :     uint32_t cache_replacements = 0;</span>
+<span id="L38"><span class="lineNum">      38</span>                 :             : </span>
+<span id="L39"><span class="lineNum">      39</span>                 :<span class="tlaGNC">          14 :     inline const char* baseName(const char* path) {</span></span>
+<span id="L40"><span class="lineNum">      40</span>                 :<span class="tlaGNC">          14 :         const char* base = path;</span></span>
+<span id="L41"><span class="lineNum">      41</span>         [<span class="tlaGBC" title="Branch 0 was taken 532 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 14 times"> + </span>]:<span class="tlaGNC">         546 :         for(const char* p = path; *p; ++p) {</span></span>
+<span id="L42"><span class="lineNum">      42</span>   [<span class="tlaGBC" title="Branch 0 was taken 476 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 56 times"> + </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 476 times"> + </span>]:<span class="tlaGNC">         532 :             if(*p == '/' || *p == '\\') base = p + 1;</span></span>
+<span id="L43"><span class="lineNum">      43</span>                 :             :         }</span>
+<span id="L44"><span class="lineNum">      44</span>                 :<span class="tlaGNC">          14 :         return base;</span></span>
+<span id="L45"><span class="lineNum">      45</span>                 :             :     }</span>
+<span id="L46"><span class="lineNum">      46</span>                 :<span class="tlaGNC">          14 :     void register_callback(MessageCB fn, const char* file, int line) {</span></span>
+<span id="L47"><span class="lineNum">      47</span>                 :<span class="tlaGNC">          14 :         callbacks.push_back({fn, file, line});</span></span>
+<span id="L48"><span class="lineNum">      48</span>   [<span class="tlaGBC" title="Branch 0 was taken 14 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 14 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">          28 :     }</span></span>
+<span class="lineNum">        </span>    <span class="tlaUNC" title="Branch 4 was not taken"> - </span><span class="tlaGBC" title="Branch 5 was taken 14 times"> + </span><span class="tlaUNC" title="Branch 6 was not taken"> - </span><span class="tlaUNC" title="Branch 7 was not taken"> - </span>]
+<span id="L49"><span class="lineNum">      49</span>                 :             : </span>
+<span id="L50"><span class="lineNum">      50</span>                 :<span class="tlaGNC">          19 :     MessageCacheEntry* find_cache(uint16_t id) {</span></span>
+<span id="L51"><span class="lineNum">      51</span>         [<span class="tlaGBC" title="Branch 0 was taken 131 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 16 times"> + </span>]:<span class="tlaGNC">         147 :         for(auto&amp; entry : message_cache)</span></span>
+<span id="L52"><span class="lineNum">      52</span>   [<span class="tlaGBC" title="Branch 0 was taken 40 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 91 times"> + </span><span class="tlaGBC" title="Branch 2 was taken 3 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 37 times"> + </span>]:<span class="tlaGNC">         131 :             if(entry.used &amp;&amp; entry.id == id) return &amp;entry;</span></span>
+<span id="L53"><span class="lineNum">      53</span>                 :<span class="tlaGNC">          16 :         return nullptr;</span></span>
+<span id="L54"><span class="lineNum">      54</span>                 :             :     }</span>
+<span id="L55"><span class="lineNum">      55</span>                 :             : </span>
+<span id="L56"><span class="lineNum">      56</span>                 :<span class="tlaGNC">       45816 :     const MessageCacheEntry* find_cache(uint16_t id) const {</span></span>
+<span id="L57"><span class="lineNum">      57</span>         [<span class="tlaGBC" title="Branch 0 was taken 45817 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">       45817 :         for(const auto&amp; entry : message_cache)</span></span>
+<span id="L58"><span class="lineNum">      58</span>   [<span class="tlaGBC" title="Branch 0 was taken 45817 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 45816 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 1 time"> + </span>]:<span class="tlaGNC">       45817 :             if(entry.used &amp;&amp; entry.id == id) return &amp;entry;</span></span>
+<span id="L59"><span class="lineNum">      59</span>                 :<span class="tlaUNC">           0 :         return nullptr;</span></span>
+<span id="L60"><span class="lineNum">      60</span>                 :             :     }</span>
+<span id="L61"><span class="lineNum">      61</span>                 :             : </span>
+<span id="L62"><span class="lineNum">      62</span>                 :             :     /**</span>
+<span id="L63"><span class="lineNum">      63</span>                 :             :      * @brief 割り込み保護中に指定IDを検索し、有効なペイロードをコピーする。</span>
+<span id="L64"><span class="lineNum">      64</span>                 :             :      * @param id 取得するメッセージのID。</span>
+<span id="L65"><span class="lineNum">      65</span>                 :             :      * @param maxAgeMs 受信からの有効期間[ms]。nulloptの場合は無期限。</span>
+<span id="L66"><span class="lineNum">      66</span>                 :             :      * @param[out] buffer コピー先。成功時に有効なデータ長も設定する。</span>
+<span id="L67"><span class="lineNum">      67</span>                 :             :      * @return コピーできた場合true。未受信または期限切れの場合false。</span>
+<span id="L68"><span class="lineNum">      68</span>                 :             :      * @note 復号は呼び出し側で行う。</span>
+<span id="L69"><span class="lineNum">      69</span>                 :             :      */</span>
+<span id="L70"><span class="lineNum">      70</span>                 :<span class="tlaGNC">       45816 :     bool copyCachedMessage(MessageID id, std::optional&lt;uint32_t&gt; maxAgeMs,</span></span>
+<span id="L71"><span class="lineNum">      71</span>                 :             :                            EP::ReadBufferFixedSize&lt;BUFF_SIZE&gt;&amp; buffer) const {</span>
+<span id="L72"><span class="lineNum">      72</span>                 :             :         CriticalSection cs;</span>
+<span id="L73"><span class="lineNum">      73</span>                 :<span class="tlaGNC">       45816 :         const auto* entry = find_cache(id.to_raw());</span></span>
+<span id="L74"><span class="lineNum">      74</span>   [<span class="tlaGBC" title="Branch 0 was taken 45816 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 45816 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">       45816 :         if(!entry || (maxAgeMs &amp;&amp; millis() - entry-&gt;receivedAt &gt;= *maxAgeMs)) {</span></span>
+<span class="lineNum">        </span> <span class="tlaGBC" title="Branch 4 was taken 45816 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span><span class="tlaGBC" title="Branch 6 was taken 45807 times"> + </span><span class="tlaGBC" title="Branch 7 was taken 9 times"> + </span><span class="tlaGBC" title="Branch 8 was taken 45807 times"> + </span> 
+<span class="lineNum">        </span>             <span class="tlaGBC" title="Branch 9 was taken 9 times"> + </span>]
+<span id="L75"><span class="lineNum">      75</span>                 :<span class="tlaGNC">       45807 :             return false;</span></span>
+<span id="L76"><span class="lineNum">      76</span>                 :             :         }</span>
+<span id="L77"><span class="lineNum">      77</span>                 :<span class="tlaGNC">           9 :         const auto size = std::min&lt;size_t&gt;(entry-&gt;message.size, BUFF_SIZE);</span></span>
+<span id="L78"><span class="lineNum">      78</span>                 :<span class="tlaGNC">           9 :         std::memcpy(buffer.get_data(), entry-&gt;message.data, size);</span></span>
+<span id="L79"><span class="lineNum">      79</span>         [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           9 :         buffer.set_bytes_written(size);</span></span>
+<span id="L80"><span class="lineNum">      80</span>                 :<span class="tlaGNC">           9 :         return true;</span></span>
+<span id="L81"><span class="lineNum">      81</span>                 :             :     }</span>
+<span id="L82"><span class="lineNum">      82</span>                 :             : </span>
+<span id="L83"><span class="lineNum">      83</span>                 :             : public:</span>
+<span id="L84"><span class="lineNum">      84</span>                 :             :     /** @brief 受信済みCOMMANDの最大有効期間[ms]。 */</span>
+<span id="L85"><span class="lineNum">      85</span>                 :             :     static constexpr uint32_t COMMAND_TIMEOUT_MS = 250;</span>
+<span id="L86"><span class="lineNum">      86</span>                 :             : </span>
+<span id="L87"><span class="lineNum">      87</span>                 :<span class="tlaGNC">           7 :     Messenger(CanSystem::ICanController&amp; canmgr)</span></span>
+<span id="L88"><span class="lineNum">      88</span>         [<span class="tlaGBC" title="Branch 0 was taken 7 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           7 :         : frameLayer(canmgr), callbacks(), message_cache() {</span></span>
+<span id="L89"><span class="lineNum">      89</span>         [<span class="tlaGBC" title="Branch 0 was taken 7 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           7 :         frameLayer.register_cb([this](MessageID id, RawMessage&amp; msg) {</span></span>
+<span id="L90"><span class="lineNum">      90</span>                 :<span class="tlaGNC">           9 :             return this-&gt;frame_receive_cb(id, msg);</span></span>
+<span id="L91"><span class="lineNum">      91</span>                 :             :         });</span>
+<span id="L92"><span class="lineNum">      92</span>                 :<span class="tlaGNC">           7 :     }</span></span>
+<span id="L93"><span class="lineNum">      93</span>                 :             : </span>
+<span id="L94"><span class="lineNum">      94</span>                 :             :     /**</span>
+<span id="L95"><span class="lineNum">      95</span>                 :             :      * @brief 簡単に登録できる</span>
+<span id="L96"><span class="lineNum">      96</span>                 :             :      * </span>
+<span id="L97"><span class="lineNum">      97</span>                 :             :      * @tparam T </span>
+<span id="L98"><span class="lineNum">      98</span>                 :             :      * @param obj </span>
+<span id="L99"><span class="lineNum">      99</span>                 :             :      * @param method </span>
+<span id="L100"><span class="lineNum">     100</span>                 :             :      */</span>
+<span id="L101"><span class="lineNum">     101</span>                 :             :     template &lt;typename T&gt;</span>
+<span id="L102"><span class="lineNum">     102</span>                 :<span class="tlaGNC">          14 :     void register_cb(T* obj, bool (T::*method)(MessageID, RawMessage&amp;),</span></span>
+<span id="L103"><span class="lineNum">     103</span>                 :             :                      const char* file = __builtin_FILE(),</span>
+<span id="L104"><span class="lineNum">     104</span>                 :             :                      int line = __builtin_LINE()) {</span>
+<span id="L105"><span class="lineNum">     105</span>         [<span class="tlaGBC" title="Branch 0 was taken 14 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          28 :         register_callback(</span></span>
+<span id="L106"><span class="lineNum">     106</span>         [<span class="tlaGBC" title="Branch 0 was taken 14 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          28 :             [obj, method](MessageID id, RawMessage&amp; msg) {</span></span>
+<span id="L107"><span class="lineNum">     107</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 38 times"> + </span>]:<span class="tlaGNC">          38 :                 return (obj-&gt;*method)(id, msg);</span></span>
+<span id="L108"><span class="lineNum">     108</span>                 :             :             },</span>
+<span id="L109"><span class="lineNum">     109</span>                 :             :             baseName(file), line);</span>
+<span id="L110"><span class="lineNum">     110</span>                 :<span class="tlaGNC">          14 :     }</span></span>
 <span id="L111"><span class="lineNum">     111</span>                 :             : </span>
-<span id="L112"><span class="lineNum">     112</span>                 :             :     template &lt;typename T&gt;</span>
-<span id="L113"><span class="lineNum">     113</span>                 :             :     bool read(MessageID msg_id, T&amp; msg, uint32_t timeout = 0) {</span>
-<span id="L114"><span class="lineNum">     114</span>                 :             :         uint64_t start_time = millis();</span>
-<span id="L115"><span class="lineNum">     115</span>                 :             :         uint16_t raw_id = msg_id.to_raw();</span>
-<span id="L116"><span class="lineNum">     116</span>                 :             : </span>
-<span id="L117"><span class="lineNum">     117</span>                 :             :         while(millis() - start_time &lt; timeout) {</span>
-<span id="L118"><span class="lineNum">     118</span>                 :             :             auto it = message_cache.find(raw_id);</span>
-<span id="L119"><span class="lineNum">     119</span>                 :             :             if(it != message_cache.end()) {</span>
-<span id="L120"><span class="lineNum">     120</span>                 :             :                 const RawMessage&amp; raw_msg = it-&gt;second;</span>
-<span id="L121"><span class="lineNum">     121</span>                 :             :                 raw_msg.printHex();</span>
-<span id="L122"><span class="lineNum">     122</span>                 :             : </span>
-<span id="L123"><span class="lineNum">     123</span>                 :             :                 EP::ReadBufferFixedSize&lt;BUFF_SIZE&gt; read_buffer;</span>
-<span id="L124"><span class="lineNum">     124</span>                 :             :                 for(uint32_t i = 0; i &lt; raw_msg.size &amp;&amp; i &lt; BUFF_SIZE; i++) {</span>
-<span id="L125"><span class="lineNum">     125</span>                 :             :                     read_buffer.push(raw_msg.data[i]);</span>
-<span id="L126"><span class="lineNum">     126</span>                 :             :                 }</span>
-<span id="L127"><span class="lineNum">     127</span>                 :             : </span>
-<span id="L128"><span class="lineNum">     128</span>                 :             :                 return msg.deserialize(read_buffer) == EP::Error::NO_ERRORS;</span>
-<span id="L129"><span class="lineNum">     129</span>                 :             :             }</span>
-<span id="L130"><span class="lineNum">     130</span>                 :             :         }</span>
-<span id="L131"><span class="lineNum">     131</span>                 :             : </span>
-<span id="L132"><span class="lineNum">     132</span>                 :             :         return false;</span>
-<span id="L133"><span class="lineNum">     133</span>                 :             :     }</span>
-<span id="L134"><span class="lineNum">     134</span>                 :             : </span>
-<span id="L135"><span class="lineNum">     135</span>                 :<span class="tlaGNC">           1 :     void print_cache() const {</span></span>
-<span id="L136"><span class="lineNum">     136</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           1 :         LOGD(&quot;=== Message Cache ===&quot;);</span></span>
-<span id="L137"><span class="lineNum">     137</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           1 :         LOGD(&quot;Total entries: %d&quot;, message_cache.size());</span></span>
+<span id="L112"><span class="lineNum">     112</span>                 :             :     /**</span>
+<span id="L113"><span class="lineNum">     113</span>                 :             :      * @brief ラムダ式で登録</span>
+<span id="L114"><span class="lineNum">     114</span>                 :             :      * </span>
+<span id="L115"><span class="lineNum">     115</span>                 :             :      * @param callback </span>
+<span id="L116"><span class="lineNum">     116</span>                 :             :      */</span>
+<span id="L117"><span class="lineNum">     117</span>                 :             :     void register_cb(MessageCB callback, const char* file = __builtin_FILE(),</span>
+<span id="L118"><span class="lineNum">     118</span>                 :             :                      int line = __builtin_LINE()) {</span>
+<span id="L119"><span class="lineNum">     119</span>                 :             :         register_callback(std::move(callback), baseName(file), line);</span>
+<span id="L120"><span class="lineNum">     120</span>                 :             :     }</span>
+<span id="L121"><span class="lineNum">     121</span>                 :             : </span>
+<span id="L122"><span class="lineNum">     122</span>                 :<span class="tlaGNC">          19 :     bool invoke_cbs(MessageID msg_id, RawMessage&amp; message) {</span></span>
+<span id="L123"><span class="lineNum">     123</span>         [<span class="tlaGBC" title="Branch 0 was taken 38 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 19 times"> + </span>]:<span class="tlaGNC">          57 :         for(auto&amp; cb_entry : callbacks) {</span></span>
+<span id="L124"><span class="lineNum">     124</span>         [<span class="tlaGBC" title="Branch 0 was taken 38 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          38 :             bool success = cb_entry.fn(msg_id, message);</span></span>
+<span id="L125"><span class="lineNum">     125</span>                 :             :             // LOGD(&quot;cb &lt;%s:%d&gt; -&gt; %s&quot;, cb_entry.file, cb_entry.line,</span>
+<span id="L126"><span class="lineNum">     126</span>                 :             :             //      success ? &quot;true&quot; : &quot;false&quot;);</span>
+<span id="L127"><span class="lineNum">     127</span>                 :             :         }</span>
+<span id="L128"><span class="lineNum">     128</span>                 :<span class="tlaGNC">          19 :         return true;</span></span>
+<span id="L129"><span class="lineNum">     129</span>                 :             :     }</span>
+<span id="L130"><span class="lineNum">     130</span>                 :             : </span>
+<span id="L131"><span class="lineNum">     131</span>                 :             :     void log_cbs() {</span>
+<span id="L132"><span class="lineNum">     132</span>                 :             :         LOG(&quot;CB LIST[%d]:[&quot;, callbacks.size());</span>
+<span id="L133"><span class="lineNum">     133</span>                 :             :         for(auto&amp; cb_entry : callbacks) {</span>
+<span id="L134"><span class="lineNum">     134</span>                 :             :             LOG(&quot;%s:%d, &quot;, cb_entry.file, cb_entry.line);</span>
+<span id="L135"><span class="lineNum">     135</span>                 :             :         }</span>
+<span id="L136"><span class="lineNum">     136</span>                 :             :         LOG(&quot;]\n\r&quot;);</span>
+<span id="L137"><span class="lineNum">     137</span>                 :             :     }</span>
 <span id="L138"><span class="lineNum">     138</span>                 :             : </span>
-<span id="L139"><span class="lineNum">     139</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           1 :         if(message_cache.empty()) {</span></span>
-<span id="L140"><span class="lineNum">     140</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC">           0 :             LOGD(&quot;(cache is empty)&quot;);</span></span>
-<span id="L141"><span class="lineNum">     141</span>                 :<span class="tlaUNC">           0 :             return;</span></span>
-<span id="L142"><span class="lineNum">     142</span>                 :             :         }</span>
-<span id="L143"><span class="lineNum">     143</span>                 :             : </span>
-<span id="L144"><span class="lineNum">     144</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           3 :         for(const auto&amp; entry : message_cache) {</span></span>
-<span id="L145"><span class="lineNum">     145</span>                 :<span class="tlaGNC">           2 :             MessageID msg_id;</span></span>
-<span id="L146"><span class="lineNum">     146</span>                 :<span class="tlaGNC">           2 :             msg_id.from_raw(entry.first);</span></span>
-<span id="L147"><span class="lineNum">     147</span>                 :             : </span>
-<span id="L148"><span class="lineNum">     148</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           2 :             LOG(&quot;%s -&gt; &quot;, msg_id.to_str().c_str());</span></span>
-<span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
-<span id="L149"><span class="lineNum">     149</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           2 :             entry.second.printHex();</span></span>
-<span id="L150"><span class="lineNum">     150</span>                 :             :         }</span>
-<span id="L151"><span class="lineNum">     151</span>   [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           1 :         LOGD(&quot;====================&quot;);</span></span>
-<span id="L152"><span class="lineNum">     152</span>                 :             :     }</span>
-<span id="L153"><span class="lineNum">     153</span>                 :             : };</span>
-<span id="L154"><span class="lineNum">     154</span>                 :             : </span>
-<span id="L155"><span class="lineNum">     155</span>                 :             : }  // namespace proto_can</span>
+<span id="L139"><span class="lineNum">     139</span>                 :             :     template &lt;typename T&gt;</span>
+<span id="L140"><span class="lineNum">     140</span>                 :<span class="tlaGNC">           9 :     bool send(MessageID msg_id, const T msg) {</span></span>
+<span id="L141"><span class="lineNum">     141</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 9 times"> + </span>]:<span class="tlaGNC">           9 :         if(msg_id.getDeviceNumber() == 0) {</span></span>
+<span id="L142"><span class="lineNum">     142</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span> :<span class="tlaUNC">           0 :             LOGW(&quot;msg_id:%s number not set. not sending&quot;,</span></span>
+<span class="lineNum">        </span>          <span class="tlaUNC" title="Branch 4 was not executed"> # </span><span class="tlaUNC" title="Branch 5 was not executed"> # </span>]
+<span id="L143"><span class="lineNum">     143</span>                 :             :                  msg_id.to_str().c_str());</span>
+<span id="L144"><span class="lineNum">     144</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
+<span id="L145"><span class="lineNum">     145</span>                 :             :         }</span>
+<span id="L146"><span class="lineNum">     146</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 9 times"> + </span>]:<span class="tlaGNC">           9 :         if(msg_id.dType == DeviceType::INVALID) {</span></span>
+<span id="L147"><span class="lineNum">     147</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span> :<span class="tlaUNC">           0 :             LOGW(&quot;msg_id:%s INVALID DeviceType&quot;, msg_id.to_str().c_str());</span></span>
+<span class="lineNum">        </span>          <span class="tlaUNC" title="Branch 4 was not executed"> # </span><span class="tlaUNC" title="Branch 5 was not executed"> # </span>]
+<span id="L148"><span class="lineNum">     148</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
+<span id="L149"><span class="lineNum">     149</span>                 :             :         }</span>
+<span id="L150"><span class="lineNum">     150</span>                 :             :         uint8_t data[BUFF_SIZE];</span>
+<span id="L151"><span class="lineNum">     151</span>                 :<span class="tlaGNC">           9 :         EP::WriteBufferFixedSize&lt;BUFF_SIZE&gt; write_buffer;</span></span>
+<span id="L152"><span class="lineNum">     152</span>   [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaUNC" title="Branch 2 was not taken"> - </span><span class="tlaGBC" title="Branch 3 was taken 9 times"> + </span>]:<span class="tlaGNC">           9 :         if(msg.serialize(write_buffer) != EP::Error::NO_ERRORS) {</span></span>
+<span id="L153"><span class="lineNum">     153</span>   [<span class="tlaUNC" title="Branch 0 was not executed"> # </span><span class="tlaUNC" title="Branch 1 was not executed"> # </span><span class="tlaUNC" title="Branch 2 was not executed"> # </span><span class="tlaUNC" title="Branch 3 was not executed"> # </span>]:<span class="tlaUNC">           0 :             LOGE(&quot;ProtoCAN serialization failed&quot;);</span></span>
+<span id="L154"><span class="lineNum">     154</span>                 :<span class="tlaUNC">           0 :             return false;</span></span>
+<span id="L155"><span class="lineNum">     155</span>                 :             :         }</span>
+<span id="L156"><span class="lineNum">     156</span>         [<span class="tlaGBC" title="Branch 0 was taken 25 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 9 times"> + </span>]:<span class="tlaGNC">          34 :         for(uint32_t i = 0; i &lt; write_buffer.get_size(); i++) {</span></span>
+<span id="L157"><span class="lineNum">     157</span>                 :<span class="tlaGNC">          25 :             data[i] = write_buffer.get_data()[i];</span></span>
+<span id="L158"><span class="lineNum">     158</span>                 :             :         }</span>
+<span id="L159"><span class="lineNum">     159</span>         [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           9 :         RawMessage raw = {data, write_buffer.get_size()};</span></span>
+<span id="L160"><span class="lineNum">     160</span>         [<span class="tlaGBC" title="Branch 0 was taken 9 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           9 :         return frameLayer.send(msg_id, raw);</span></span>
+<span id="L161"><span class="lineNum">     161</span>                 :<span class="tlaGNC">           9 :     }</span></span>
+<span id="L162"><span class="lineNum">     162</span>                 :             : </span>
+<span id="L163"><span class="lineNum">     163</span>                 :             :     /**</span>
+<span id="L164"><span class="lineNum">     164</span>                 :             :      * @brief 受信メッセージキャッシュの累積置換回数を取得する。</span>
+<span id="L165"><span class="lineNum">     165</span>                 :             :      * @return キャッシュ満杯で既存エントリを置換した回数。</span>
+<span id="L166"><span class="lineNum">     166</span>                 :             :      * @note main側から呼び出せる。読み出し後もカウンタは累積する。</span>
+<span id="L167"><span class="lineNum">     167</span>                 :             :      */</span>
+<span id="L168"><span class="lineNum">     168</span>                 :<span class="tlaGNC">           3 :     uint32_t getCacheReplacements() const {</span></span>
+<span id="L169"><span class="lineNum">     169</span>                 :             :         CriticalSection cs;</span>
+<span id="L170"><span class="lineNum">     170</span>                 :<span class="tlaGNC">           3 :         return cache_replacements;</span></span>
+<span id="L171"><span class="lineNum">     171</span>                 :             :     }</span>
+<span id="L172"><span class="lineNum">     172</span>                 :             : </span>
+<span id="L173"><span class="lineNum">     173</span>                 :             :     /** @brief main側で受信メッセージキャッシュの累積置換回数を表示する。 */</span>
+<span id="L174"><span class="lineNum">     174</span>                 :             :     void logCacheReplacements() const {</span>
+<span id="L175"><span class="lineNum">     175</span>                 :             :         LOGI(&quot;Message cache replacements: %lu&quot;,</span>
+<span id="L176"><span class="lineNum">     176</span>                 :             :              static_cast&lt;unsigned long&gt;(getCacheReplacements()));</span>
+<span id="L177"><span class="lineNum">     177</span>                 :             :     }</span>
+<span id="L178"><span class="lineNum">     178</span>                 :             : </span>
+<span id="L179"><span class="lineNum">     179</span>                 :             :     /**</span>
+<span id="L180"><span class="lineNum">     180</span>                 :             :      * @brief 受信メッセージをキャッシュし、登録済みコールバックに渡す。</span>
+<span id="L181"><span class="lineNum">     181</span>                 :             :      * @param msg_id 受信メッセージの識別子。</span>
+<span id="L182"><span class="lineNum">     182</span>                 :             :      * @param raw 受信ペイロード。</span>
+<span id="L183"><span class="lineNum">     183</span>                 :             :      * @return キャッシュ更新とコールバック呼び出しの処理が完了した場合true。</span>
+<span id="L184"><span class="lineNum">     184</span>                 :             :      * @note CAN受信割り込みから呼ばれる。</span>
+<span id="L185"><span class="lineNum">     185</span>                 :             :      */</span>
+<span id="L186"><span class="lineNum">     186</span>                 :<span class="tlaGNC">          19 :     bool frame_receive_cb(MessageID msg_id, RawMessage&amp; raw) {</span></span>
+<span id="L187"><span class="lineNum">     187</span>                 :             :         {</span>
+<span id="L188"><span class="lineNum">     188</span>                 :             :             CriticalSection cs;</span>
+<span id="L189"><span class="lineNum">     189</span>         [<span class="tlaGBC" title="Branch 0 was taken 19 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          19 :             const uint32_t now = millis();</span></span>
+<span id="L190"><span class="lineNum">     190</span>                 :<span class="tlaGNC">          19 :             const uint16_t raw_id = msg_id.to_raw();</span></span>
+<span id="L191"><span class="lineNum">     191</span>                 :<span class="tlaGNC">          19 :             auto* entry = find_cache(raw_id);</span></span>
+<span id="L192"><span class="lineNum">     192</span>         [<span class="tlaGBC" title="Branch 0 was taken 16 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 3 times"> + </span>]:<span class="tlaGNC">          19 :             if(!entry) {</span></span>
+<span id="L193"><span class="lineNum">     193</span>         [<span class="tlaGBC" title="Branch 0 was taken 52 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">          53 :                 for(auto&amp; candidate : message_cache) {</span></span>
+<span id="L194"><span class="lineNum">     194</span>         [<span class="tlaGBC" title="Branch 0 was taken 15 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 37 times"> + </span>]:<span class="tlaGNC">          52 :                     if(!candidate.used) {</span></span>
+<span id="L195"><span class="lineNum">     195</span>                 :<span class="tlaGNC">          15 :                         entry = &amp;candidate;</span></span>
+<span id="L196"><span class="lineNum">     196</span>                 :<span class="tlaGNC">          15 :                         break;</span></span>
+<span id="L197"><span class="lineNum">     197</span>                 :             :                     }</span>
+<span id="L198"><span class="lineNum">     198</span>                 :             :                 }</span>
+<span id="L199"><span class="lineNum">     199</span>                 :             :             }</span>
+<span id="L200"><span class="lineNum">     200</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 1 was taken 18 times"> + </span>]:<span class="tlaGNC">          19 :             if(!entry) {</span></span>
+<span id="L201"><span class="lineNum">     201</span>                 :             :                 // 満杯なら受信が最も古いエントリを置換する。</span>
+<span id="L202"><span class="lineNum">     202</span>                 :<span class="tlaGNC">           1 :                 entry = &amp;message_cache[0];</span></span>
+<span id="L203"><span class="lineNum">     203</span>         [<span class="tlaGBC" title="Branch 0 was taken 8 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 1 time"> + </span>]:<span class="tlaGNC">           9 :                 for(auto&amp; candidate : message_cache) {</span></span>
+<span id="L204"><span class="lineNum">     204</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 8 times"> + </span>]:<span class="tlaGNC">           8 :                     if(now - candidate.receivedAt &gt; now - entry-&gt;receivedAt) {</span></span>
+<span id="L205"><span class="lineNum">     205</span>                 :<span class="tlaUNC">           0 :                         entry = &amp;candidate;</span></span>
+<span id="L206"><span class="lineNum">     206</span>                 :             :                     }</span>
+<span id="L207"><span class="lineNum">     207</span>                 :             :                 }</span>
+<span id="L208"><span class="lineNum">     208</span>                 :<span class="tlaGNC">           1 :                 ++cache_replacements;</span></span>
+<span id="L209"><span class="lineNum">     209</span>                 :             :             }</span>
+<span id="L210"><span class="lineNum">     210</span>                 :<span class="tlaGNC">          19 :             entry-&gt;used = true;</span></span>
+<span id="L211"><span class="lineNum">     211</span>                 :<span class="tlaGNC">          19 :             entry-&gt;id = raw_id;</span></span>
+<span id="L212"><span class="lineNum">     212</span>                 :<span class="tlaGNC">          19 :             entry-&gt;message = raw;</span></span>
+<span id="L213"><span class="lineNum">     213</span>                 :<span class="tlaGNC">          19 :             entry-&gt;receivedAt = now;</span></span>
+<span id="L214"><span class="lineNum">     214</span>                 :             :         }</span>
+<span id="L215"><span class="lineNum">     215</span>                 :<span class="tlaGNC">          19 :         return invoke_cbs(msg_id, raw);</span></span>
+<span id="L216"><span class="lineNum">     216</span>                 :             :     }</span>
+<span id="L217"><span class="lineNum">     217</span>                 :             : </span>
+<span id="L218"><span class="lineNum">     218</span>                 :             :     /**</span>
+<span id="L219"><span class="lineNum">     219</span>                 :             :      * @brief 受信キャッシュから指定IDのメッセージを復号する。</span>
+<span id="L220"><span class="lineNum">     220</span>                 :             :      * @param msg_id 取得するメッセージのID。</span>
+<span id="L221"><span class="lineNum">     221</span>                 :             :      * @tparam T EmbeddedProtoのメッセージ型。</span>
+<span id="L222"><span class="lineNum">     222</span>                 :             :      * @param[out] msg 復号先。</span>
+<span id="L223"><span class="lineNum">     223</span>                 :             :      * @param maxAgeMs 受信からの有効期間[ms]。既定値は250。-1は無期限。</span>
+<span id="L224"><span class="lineNum">     224</span>                 :             :      * @return 有効なキャッシュがあり、復号に成功した場合true。</span>
+<span id="L225"><span class="lineNum">     225</span>                 :             :      */</span>
+<span id="L226"><span class="lineNum">     226</span>                 :             :     template &lt;typename T&gt;</span>
+<span id="L227"><span class="lineNum">     227</span>                 :<span class="tlaGNC">          10 :     bool read_cache(MessageID msg_id, T&amp; msg, int32_t maxAgeMs = 250) {</span></span>
+<span id="L228"><span class="lineNum">     228</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 10 times"> + </span>]:<span class="tlaGNC">          10 :         if(maxAgeMs &lt; -1) return false;</span></span>
+<span id="L229"><span class="lineNum">     229</span>                 :<span class="tlaGNC">          10 :         std::optional&lt;uint32_t&gt; ageLimitMs;</span></span>
+<span id="L230"><span class="lineNum">     230</span>         [<span class="tlaGBC" title="Branch 0 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">          10 :         if(maxAgeMs &gt;= 0) ageLimitMs = static_cast&lt;uint32_t&gt;(maxAgeMs);</span></span>
+<span id="L231"><span class="lineNum">     231</span>   [<span class="tlaGBC" title="Branch 0 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">          10 :         LOGD(&quot;reading %s&quot;, msg_id.to_str().c_str());</span></span>
+<span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
+<span id="L232"><span class="lineNum">     232</span>                 :<span class="tlaGNC">          10 :         EP::ReadBufferFixedSize&lt;BUFF_SIZE&gt; read_buffer;</span></span>
+<span id="L233"><span class="lineNum">     233</span>   [<span class="tlaGBC" title="Branch 0 was taken 10 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 8 times"> + </span>]:<span class="tlaGNC">          10 :         if(!copyCachedMessage(msg_id, ageLimitMs, read_buffer)) return false;</span></span>
+<span id="L234"><span class="lineNum">     234</span>         [<span class="tlaGBC" title="Branch 0 was taken 8 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           8 :         return msg.deserialize(read_buffer) == EP::Error::NO_ERRORS;</span></span>
+<span id="L235"><span class="lineNum">     235</span>                 :<span class="tlaGNC">          10 :     }</span></span>
+<span id="L236"><span class="lineNum">     236</span>                 :             : </span>
+<span id="L237"><span class="lineNum">     237</span>                 :             :     /**</span>
+<span id="L238"><span class="lineNum">     238</span>                 :             :      * @brief 有効なキャッシュが見つかるまで検索し、見つかったメッセージを復号する。</span>
+<span id="L239"><span class="lineNum">     239</span>                 :             :      * @tparam T EmbeddedProtoのメッセージ型。</span>
+<span id="L240"><span class="lineNum">     240</span>                 :             :      * @param msg_id 取得するメッセージのID。</span>
+<span id="L241"><span class="lineNum">     241</span>                 :             :      * @param[out] msg 復号先。</span>
+<span id="L242"><span class="lineNum">     242</span>                 :             :      * @param timeout 検索を続ける時間[ms]。0の場合は検索せずfalseを返す。</span>
+<span id="L243"><span class="lineNum">     243</span>                 :             :      * @param maxAgeMs 受信からの有効期間[ms]。省略時はCOMMANDのみ期限を適用する。</span>
+<span id="L244"><span class="lineNum">     244</span>                 :             :      * @return 待機時間内に有効なキャッシュが見つかり、復号に成功した場合true。</span>
+<span id="L245"><span class="lineNum">     245</span>                 :             :      * @note COMMANDには最大COMMAND_TIMEOUT_MSを適用する。</span>
+<span id="L246"><span class="lineNum">     246</span>                 :             :      */</span>
+<span id="L247"><span class="lineNum">     247</span>                 :             :     template &lt;typename T&gt;</span>
+<span id="L248"><span class="lineNum">     248</span>                 :<span class="tlaGNC">           2 :     bool read(MessageID msg_id, T&amp; msg, uint32_t timeout = 0,</span></span>
+<span id="L249"><span class="lineNum">     249</span>                 :<span class="tlaGNC">           1 :               std::optional&lt;uint32_t&gt; maxAgeMs = std::nullopt) {</span></span>
+<span id="L250"><span class="lineNum">     250</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           2 :         if(msg_id.mType == MessageType::COMMAND) {</span></span>
+<span id="L251"><span class="lineNum">     251</span>                 :<span class="tlaGNC">           2 :             maxAgeMs = std::min(maxAgeMs.value_or(COMMAND_TIMEOUT_MS),</span></span>
+<span id="L252"><span class="lineNum">     252</span>                 :<span class="tlaGNC">           2 :                                 COMMAND_TIMEOUT_MS);</span></span>
+<span id="L253"><span class="lineNum">     253</span>                 :             :         }</span>
+<span id="L254"><span class="lineNum">     254</span>         [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           2 :         const uint32_t start_time = millis();</span></span>
+<span id="L255"><span class="lineNum">     255</span>                 :<span class="tlaGNC">           2 :         EP::ReadBufferFixedSize&lt;BUFF_SIZE&gt; read_buffer;</span></span>
+<span id="L256"><span class="lineNum">     256</span>   [<span class="tlaGBC" title="Branch 0 was taken 45807 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 45806 times"> + </span><span class="tlaGBC" title="Branch 3 was taken 1 time"> + </span>]:<span class="tlaGNC">       45807 :         while(millis() - start_time &lt; timeout) {</span></span>
+<span id="L257"><span class="lineNum">     257</span>   [<span class="tlaGBC" title="Branch 0 was taken 45806 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 1 time"> + </span><span class="tlaGBC" title="Branch 3 was taken 45805 times"> + </span>]:<span class="tlaGNC">       45806 :             if(copyCachedMessage(msg_id, maxAgeMs, read_buffer)) {</span></span>
+<span id="L258"><span class="lineNum">     258</span>         [<span class="tlaGBC" title="Branch 0 was taken 1 time"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           1 :                 return msg.deserialize(read_buffer) == EP::Error::NO_ERRORS;</span></span>
+<span id="L259"><span class="lineNum">     259</span>                 :             :             }</span>
+<span id="L260"><span class="lineNum">     260</span>                 :             :         }</span>
+<span id="L261"><span class="lineNum">     261</span>                 :             : </span>
+<span id="L262"><span class="lineNum">     262</span>                 :<span class="tlaGNC">           1 :         return false;</span></span>
+<span id="L263"><span class="lineNum">     263</span>                 :<span class="tlaGNC">           2 :     }</span></span>
+<span id="L264"><span class="lineNum">     264</span>                 :             : </span>
+<span id="L265"><span class="lineNum">     265</span>                 :             :     /**</span>
+<span id="L266"><span class="lineNum">     266</span>                 :             :      * @brief 受信キャッシュの使用中スロットを表示する。</span>
+<span id="L267"><span class="lineNum">     267</span>                 :             :      * @note 各スロットを割り込み保護中にコピーし、表示は保護区間の外で行う。</span>
+<span id="L268"><span class="lineNum">     268</span>                 :             :      */</span>
+<span id="L269"><span class="lineNum">     269</span>                 :<span class="tlaGNC">           2 :     void print_cache() const {</span></span>
+<span id="L270"><span class="lineNum">     270</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           4 :         LOGI(&quot;=== Message Cache[%d]===&quot;, message_cache.size());</span></span>
+<span id="L271"><span class="lineNum">     271</span>                 :             : </span>
+<span id="L272"><span class="lineNum">     272</span>         [<span class="tlaUNC" title="Branch 0 was not taken"> - </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">           4 :         if(message_cache.empty()) {</span></span>
+<span id="L273"><span class="lineNum">     273</span>                 :<span class="tlaUNC">           0 :             return;</span></span>
+<span id="L274"><span class="lineNum">     274</span>                 :             :         }</span>
+<span id="L275"><span class="lineNum">     275</span>                 :             : </span>
+<span id="L276"><span class="lineNum">     276</span>         [<span class="tlaGBC" title="Branch 0 was taken 16 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 2 times"> + </span>]:<span class="tlaGNC">          18 :         for(const auto&amp; slot : message_cache) {</span></span>
+<span id="L277"><span class="lineNum">     277</span>                 :<span class="tlaGNC">          16 :             MessageCacheEntry entry;</span></span>
+<span id="L278"><span class="lineNum">     278</span>                 :             :             {</span>
+<span id="L279"><span class="lineNum">     279</span>                 :             :                 CriticalSection cs;</span>
+<span id="L280"><span class="lineNum">     280</span>                 :<span class="tlaGNC">          16 :                 entry = slot;</span></span>
+<span id="L281"><span class="lineNum">     281</span>                 :             :             }</span>
+<span id="L282"><span class="lineNum">     282</span>         [<span class="tlaGBC" title="Branch 0 was taken 12 times"> + </span><span class="tlaGBC" title="Branch 1 was taken 4 times"> + </span>]:<span class="tlaGNC">          16 :             if(!entry.used) continue;</span></span>
+<span id="L283"><span class="lineNum">     283</span>                 :<span class="tlaGNC">           4 :             MessageID msg_id;</span></span>
+<span id="L284"><span class="lineNum">     284</span>                 :<span class="tlaGNC">           4 :             msg_id.from_raw(entry.id);</span></span>
+<span id="L285"><span class="lineNum">     285</span>                 :             : </span>
+<span id="L286"><span class="lineNum">     286</span>   [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span> :<span class="tlaGNC">           4 :             LOG(&quot;%s : &quot;, msg_id.to_str().c_str());</span></span>
+<span class="lineNum">        </span>          <span class="tlaGBC" title="Branch 4 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 5 was not taken"> - </span>]
+<span id="L287"><span class="lineNum">     287</span>         [<span class="tlaGBC" title="Branch 0 was taken 4 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span>]:<span class="tlaGNC">           4 :             entry.message.printHex();</span></span>
+<span id="L288"><span class="lineNum">     288</span>                 :             :         }</span>
+<span id="L289"><span class="lineNum">     289</span>   [<span class="tlaGBC" title="Branch 0 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 1 was not taken"> - </span><span class="tlaGBC" title="Branch 2 was taken 2 times"> + </span><span class="tlaUNC" title="Branch 3 was not taken"> - </span>]:<span class="tlaGNC">           2 :         LOGI(&quot;====================&quot;);</span></span>
+<span id="L290"><span class="lineNum">     290</span>                 :             :     }</span>
+<span id="L291"><span class="lineNum">     291</span>                 :             : };</span>
+<span id="L292"><span class="lineNum">     292</span>                 :             : </span>
+<span id="L293"><span class="lineNum">     293</span>                 :             : }  // namespace proto_can</span>
         </pre>
               </td>
             </tr>
